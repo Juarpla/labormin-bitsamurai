@@ -12,7 +12,12 @@ import { guideGroups } from '../../lib/editorial-guides';
 
 const catalog = await openCatalog('guides');
 const guides = catalog.entries;
-const sections = guideGroups.map(group => ({ group, page: paginate(guides.filter(guide => guide.metadata.group === group.id), Astro.url, 4, group.id) }));
+const topic = guideGroups.find(group => group.id === Astro.url.searchParams.get('tema'));
+const ordered = guideGroups.flatMap(group => guides.filter(guide => guide.metadata.group === group.id));
+const page = paginate(topic ? ordered.filter(guide => guide.metadata.group === topic.id) : ordered, Astro.url, 8);
+const sections = guideGroups.map(group => ({ group, items: page.items.filter(guide => guide.metadata.group === group.id) })).filter(section => section.items.length);
+const topicHref = (id?: string) => `/guias/${id ? `?tema=${id}` : ''}#guias-listado`;
+const topicLink = 'flex min-h-11 items-center gap-2.5 rounded-xl border px-3 py-2 text-sm font-semibold transition-colors hover:border-brand-500/60 hover:text-brand-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-400';
 ---
 <Layout title="Guías para trabajar en minería — Labormin" description="Guías de Labormin para buscar tu primer empleo minero, elegir formación y evaluar las condiciones de una vacante en Perú." path="/guias/">
   <div class="xl:grid xl:grid-cols-[160px_56rem_160px] xl:justify-center xl:gap-4">
@@ -21,36 +26,41 @@ const sections = guideGroups.map(group => ({ group, page: paginate(guides.filter
       <header class="grid items-center gap-5 sm:grid-cols-[1.25fr_1fr]">
         <div>
           <h1 class="text-balance font-display text-4xl font-semibold leading-tight text-graphite-100 sm:text-5xl">Guías para trabajar en minería</h1>
-          <p class="mt-4 max-w-prose leading-relaxed text-graphite-200">Prepara tu primera postulación, elige dónde estudiar y confirma las condiciones de una oferta antes de aceptarla.</p>
+          <p class="mt-4 max-w-prose leading-relaxed text-graphite-200">Prepara tu postulación, refuerza habilidades y explora tu siguiente paso en minería. Elige un tema y encuentra una guía para empezar.</p>
         </div>
         <EditorialRoute steps={['Busca tu puesto', 'Refuerza habilidades', 'Compara ofertas']} />
       </header>
 
-      <nav class="mt-7 grid gap-2 sm:grid-cols-3" aria-label="Temas de las guías">
+      <nav class="mt-7" aria-label="Temas de las guías">
+        <a class="mb-3 inline-flex min-h-11 items-center gap-2 rounded-full px-3 text-sm font-semibold text-brand-400 hover:text-brand-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-400" href={topicHref()} aria-current={!topic ? 'page' : undefined}>Todos los temas <span class="text-graphite-200">({guides.length})</span></a>
+        <div class="grid gap-2 sm:grid-cols-3">
         {guideGroups.map(group => (
-          <a class="flex min-h-11 items-center gap-2.5 rounded-xl border border-graphite-700 bg-graphite-900 px-3 py-2 text-sm font-semibold text-graphite-100 transition-colors hover:border-brand-500/60 hover:text-brand-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-400" href={`#${group.id}`}>
+          <a class:list={[topicLink, topic?.id === group.id ? 'border-brand-500/60 bg-brand-500/10 text-brand-400' : 'border-graphite-700 bg-graphite-900 text-graphite-100']} href={topicHref(group.id)} aria-current={topic?.id === group.id ? 'page' : undefined}>
             <span class="shrink-0 text-brand-400 [&_svg]:size-5"><GuideIcon kind={group.icon} /></span>
             <span class="flex-1">{group.title}</span>
-            <span class="text-brand-400" aria-hidden="true">→</span>
+            <span class="tabular-nums text-graphite-200">{guides.filter(guide => guide.metadata.group === group.id).length}</span>
           </a>
         ))}
+        </div>
       </nav>
 
       <AdSlot slotId="guias-top-1" size={{w:320,h:50}} media="(max-width: 1023.98px)" class="guide-mobile-ad mx-auto w-fit lg:hidden" />
 
-      {sections.map(({group, page}) => <section class="mt-10 scroll-mt-32" id={group.id} aria-labelledby={`heading-${group.id}`}>
+      <div id="guias-listado" class="scroll-mt-24">
+      <p class="mt-8 text-sm tabular-nums text-graphite-200">{resultRange(page)} guías{topic ? ` · ${topic.title}` : ''}</p>
+      {sections.map(({group, items}) => <section class="mt-8 scroll-mt-32" id={group.id} aria-labelledby={`heading-${group.id}`}>
         <h2 id={`heading-${group.id}`} class="flex items-center gap-3 font-display text-2xl font-semibold text-graphite-100 sm:text-3xl">
           <span class="shrink-0 text-brand-400 [&_svg]:size-6"><GuideIcon kind={group.icon} /></span>
           {group.title}
         </h2>
-        {page.pages > 1 && <p class="mt-2 text-sm text-graphite-300">Guías: {resultRange(page)}</p>}
         <ul class="mt-5 grid gap-4 sm:grid-cols-2" role="list">
-          {page.items.map(guide => <li class="min-w-0">
+          {items.map(guide => <li class="min-w-0">
             <GuideCard {...guide} />
           </li>)}
         </ul>
-        <CatalogPagination page={page} anchor={group.id} key={group.id} label={`Páginas de ${group.title}`} />
       </section>)}
+      <CatalogPagination page={page} anchor="guias-listado" label="Páginas de guías" />
+      </div>
     </div>
     <AdSlot slotId="guias-side-2" size={{w:160,h:600}} media="(min-width: 1280px)" class="sticky top-24 hidden w-fit self-start xl:col-start-3 xl:row-start-1 xl:block" />
   </div>
@@ -59,12 +69,3 @@ const sections = guideGroups.map(group => ({ group, page: paginate(guides.filter
     <AdSlot slotId="guias-bottom-mobile-1" size={{w:320,h:100}} media="(max-width: 1023.98px)" class="guide-mobile-ad mx-auto w-fit lg:hidden" />
   </div>
 </Layout>
-
-<style>
-  :global(body:has(#primer-empleo:target)) a[href="#primer-empleo"],
-  :global(body:has(#formacion:target)) a[href="#formacion"],
-  :global(body:has(#evaluar:target)) a[href="#evaluar"] {
-    border-color: var(--color-brand-600);
-    color: var(--color-brand-400);
-  }
-</style>

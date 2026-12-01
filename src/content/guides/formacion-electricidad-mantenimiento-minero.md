@@ -56,6 +56,20 @@ Con esas respuestas, elige una opción que puedas completar y prepara un ejemplo
 
 Si ya tienes un horario de trabajo, pide ver un cronograma real antes de matricularte. A veces las evaluaciones de taller se fijan en días distintos de las clases. Pregunta quién presta el equipo durante esas sesiones y si hay cupos por grupo. La posibilidad de completar la práctica pesa tanto como el contenido anunciado.
 
+## Revisa una práctica antes de elegir el siguiente curso
+
+<figure class="editorial-figure" aria-hidden="true"><svg viewBox="0 0 112 112" focusable="false"><use href="/icons/guide-illustrations.svg#tools"></use></svg></figure>
+
+Pide al centro un ejemplo del tipo de entrega que deberá completar un estudiante. Puede ser un informe de taller, una interpretación de un documento o un registro de observaciones bajo supervisión. Comprueba qué conocimientos previos requiere y cómo recibirá comentarios. Una **evidencia verificable** del aprendizaje debe permitir reconocer el objetivo, la participación del estudiante y los criterios con que se revisó la entrega.
+
+Compara ese ejercicio con una vacante que te interese. Si el anuncio pide registrar órdenes de trabajo y el programa se concentra en otro tema, conserva la diferencia. Pregunta qué parte del temario aborda documentación y uso de herramientas. Así podrás evaluar la pertinencia del curso con más información que el nombre comercial o una fotografía de los equipos disponibles en el taller.
+
+Organiza tus notas por habilidad. Para lectura de planos, registra qué documentos estudiaste y qué referencias aprendiste a identificar. Para reportes, conserva un ejemplo académico autorizado y la revisión recibida. Mantén las tareas prácticas dentro del entorno y la supervisión del centro. La [guía de documentación técnica](/guias/lectura-planos-documentacion-tecnica/) propone una forma de ordenar esa evidencia y las consultas pendientes.
+
+Después de una clase, escribe qué puedes explicar con claridad y qué necesitas volver a practicar. Lleva esas preguntas al docente antes de acumular nuevos contenidos. Si el programa utiliza una evaluación final, pide los criterios con anticipación y revisa cómo se recupera una sesión. La posibilidad de completar la práctica con acompañamiento forma parte de la comparación del programa.
+
+Al terminar, actualiza el CV con el nombre real del curso, emisor y fecha. Describe las herramientas utilizadas con su contexto académico. Puedes preparar un [portafolio técnico](/guias/portafolio-tecnico-mineria/) que reúna una muestra breve y autorizada. La credencial y el ejercicio se complementan cuando permiten entender qué aprendiste, qué hiciste y qué nivel de supervisión recibiste.
+
 ### Fuentes consultadas
 
 - [MTPE, portal de orientación Mi Carrera](https://www.gob.pe/institucion/mtpe/campa%C3%B1as/126655-mi-carrera)

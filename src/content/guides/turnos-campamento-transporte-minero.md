@@ -53,6 +53,20 @@ Consulta la [guía de requisitos de ingreso](/guias/requisitos-medicos-seguridad
 
 Si tu contrato empezaría a mitad de una rotación, pregunta cómo se organiza el primer tramo y cuándo inicia tu descanso. Usa ese primer calendario para confirmar compromisos personales. Si el empleador ofrece varias sedes, pide el itinerario de la unidad asignada a tu puesto. Las distancias, conexiones y servicios disponibles pueden cambiar entre operaciones incluso dentro de una misma región.
 
+## Prepara el itinerario completo y sus pendientes
+
+<figure class="editorial-figure" aria-hidden="true"><svg viewBox="0 0 112 112" focusable="false"><use href="/icons/guide-illustrations.svg#route"></use></svg></figure>
+
+Dibuja el recorrido desde tu domicilio hasta el punto de presentación indicado. Separa el viaje por tu cuenta, el transporte coordinado por la empresa y cualquier tramo pendiente de confirmar. Anota horarios, contactos y fecha de la instrucción. La **trazabilidad** de esas respuestas te permitirá reconocer qué cambió si el equipo comunica una sede o un punto de recojo diferente.
+
+Calcula el tiempo completo, incluyendo esperas y conexiones. Evita usar únicamente la distancia del mapa para decidir si podrás llegar. Si el primer transporte sale antes de que llegue tu conexión, pregunta por la alternativa prevista. Registra qué gasto asumirías y qué cobertura confirmó la empresa. Una estimación personal puede ayudarte a preparar preguntas, con sus supuestos claramente identificados.
+
+Consulta cómo se comunica una demora o un cambio de itinerario. Guarda el contacto del responsable del traslado por el canal autorizado. Si la convocatoria menciona campamento, pregunta por horarios de llegada, documentación y servicios incluidos durante la permanencia. Las experiencias de otras personas pueden sugerir preguntas, mientras la respuesta aplicable debe corresponder a tu puesto y a esa operación.
+
+Para organizar tus asuntos personales, ubica fechas de salida, retorno y descansos en un calendario. Revisa compromisos de estudio, cuidado familiar y trámites. Si un horario todavía es provisional, indícalo antes de hacer arreglos que dependan de él. La conversación con selección debe permitir entender las condiciones que necesitas confirmar para decidir si puedes asumir el régimen ofrecido.
+
+Al incorporarte revisa cómo funciona el relevo y qué información debes transmitir. La [guía del primer mes](/guias/primer-mes-trabajo-mineria/) propone preguntas sobre supervisión y pendientes. Conserva el itinerario confirmado y actualízalo cuando cambie la instrucción. Esa organización te permitirá preparar cada desplazamiento con referencias concretas y concentrarte en las tareas del puesto durante tu permanencia.
+
 ### Fuentes consultadas
 
 - [MINEM, Reglamento de Seguridad y Salud Ocupacional en Minería](https://www.gob.pe/institucion/minem/informes-publicaciones/5631689-reglamento-de-seguridad-y-salud-ocupacional-en-mineria-ed-2024)

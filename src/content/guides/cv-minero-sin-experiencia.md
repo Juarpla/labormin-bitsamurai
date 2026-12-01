@@ -53,6 +53,20 @@ Evita publicar junto con el CV tu dirección exacta, números de documentos o da
 
 Si el aviso está escrito con palabras que nunca usaste, verifica si describen la misma tarea antes de incorporarlas a tu CV. Por ejemplo, «conciliación de inventario» supone comparar registros y revisar diferencias. Si solo ingresaste datos, describe ese aporte. Una frase precisa también te permite responder sin improvisar cuando te pidan reconstruir el ejercicio en la entrevista.
 
+## Adapta una versión y comprueba su evidencia
+
+<figure class="editorial-figure" aria-hidden="true"><svg viewBox="0 0 112 112" focusable="false"><use href="/icons/guide-illustrations.svg#evidence"></use></svg></figure>
+
+Prepara una copia de tu CV para una vacante concreta y conserva el archivo anterior. Haz una tabla privada con requisito, frase del CV y respaldo. Para una herramienta, el respaldo puede ser un proyecto que puedas explicar. Para una fecha de estudios, utiliza el documento de tu institución. Esta revisión permite reconocer qué afirmaciones tienen una **evidencia verificable** y cuáles necesitan una redacción más precisa.
+
+Imagina un caso ilustrativo de una persona que busca apoyo de almacén. En su primer borrador escribe que sabe controlar inventarios. Al revisar el respaldo descubre que solo participó en un proyecto de clase y que se encargó de registrar entradas. Puede mejorar la frase indicando ese contexto, las fechas y la revisión recibida. La nueva versión ofrece información concreta sobre una tarea que realmente hizo.
+
+Pide a alguien que lea el archivo durante un minuto y te diga qué puesto buscas, qué estás estudiando y cuál es tu ejemplo más relacionado. Si esas respuestas no se encuentran con facilidad, revisa el orden. Conserva una presentación sencilla que permita identificar encabezados, fechas y funciones. La claridad del documento se comprueba con la lectura de otra persona y con su funcionamiento en distintos dispositivos.
+
+También ensaya las preguntas que podría generar cada línea. Si mencionas una tabla dinámica, prepara un ejemplo de cómo organizaste el origen y revisaste el total. Si nombras un proyecto grupal, explica tu aporte y quién validó la entrega. El CV sirve para abrir esa conversación, por lo que conviene que sus afirmaciones coincidan con los ejemplos que puedes mostrar durante la entrevista.
+
+Al terminar, guarda la versión enviada, el enlace de la vacante y la fecha. Si te contactan después, podrás revisar exactamente qué recibió la empresa. Puedes complementar la candidatura con un [portafolio técnico](/guias/portafolio-tecnico-mineria/) breve y autorizado. Comprueba que su acceso funcione y que cada muestra mantenga el contexto académico, personal o laboral que le corresponde.
+
 ### Fuentes consultadas
 
 - [MTPE, buscar trabajo en Empleos Perú](https://www.gob.pe/23475-buscar-trabajo-en-el-portal-empleos-peru)

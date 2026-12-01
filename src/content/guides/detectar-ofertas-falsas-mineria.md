@@ -54,6 +54,20 @@ Si ya enviaste dinero o información financiera, usa los canales oficiales de tu
 
 Si la empresa confirma que el anuncio es auténtico, verifica también que el contacto que te escribió pertenece a ese proceso. Una persona puede copiar los datos de una convocatoria real y dirigir a los candidatos hacia otro formulario. Compara el destino donde se recibe la postulación. Si la empresa utiliza una bolsa, usa el vínculo que publica o confirma la mesa de ayuda.
 
+## Reconstruye el proceso antes de enviar más información
+
+<figure class="editorial-figure" aria-hidden="true"><svg viewBox="0 0 112 112" focusable="false"><use href="/icons/guide-illustrations.svg#shield"></use></svg></figure>
+
+Haz una lista con el lugar donde viste la vacante, el formulario utilizado y las personas que te contactaron. Guarda fecha y destino de cada envío. La **trazabilidad** del proceso ayuda a reconocer cuándo aparece un canal nuevo o una instrucción que no corresponde a lo que la empresa publicó. Conserva los registros de forma privada y comparte solo lo pertinente al solicitar una verificación.
+
+Una convocatoria auténtica puede ser copiada por una persona ajena. Por eso conviene comprobar también el destino de los enlaces y la relación del contacto con el proceso. Escribe al canal que hayas localizado por tu cuenta en la página institucional, indicando el código de la vacante. Formula una pregunta concreta sobre el remitente o el formulario que necesitas validar.
+
+Si un mensaje solicita urgencia y un pago, revisa la instrucción antes de actuar. Evita usar como único respaldo un número o un enlace incluido en el mismo mensaje que genera la duda. Si ya compartiste datos, registra cuáles y por qué medio. Esa información te permitirá pedir instrucciones al canal oficial adecuado para la situación, sin publicar documentos personales en redes sociales.
+
+Cuando informes una posible suplantación, describe hechos observables. Puedes indicar que el correo no coincide con el canal confirmado o que se solicitó un cobro para reservar la plaza. Adjunta el enlace y la fecha de manera privada. Evita afirmar motivos o identidades que no puedes verificar. La empresa o la plataforma podrán revisar el caso con la información concreta que les proporciones.
+
+Para continuar la búsqueda utiliza las [vacantes vigentes](/jobs/) y conserva un registro de candidaturas. La [guía para contactar a selección](/guias/contactar-reclutadores-mineria/) ofrece una forma de preparar preguntas y reconocer las respuestas. Revisar el proceso con calma te ayuda a mantener los documentos organizados y a distinguir una nueva etapa legítima de un mensaje que necesita comprobación.
+
 ### Fuentes consultadas
 
 - [Sunafil, alerta sobre ofertas de trabajo engañosas](https://www.gob.pe/institucion/sunafil/noticias/1214284-sunafil-alerta-sobre-ofertas-de-trabajo-enganosas-con-fines-de-explotacion-laboral)

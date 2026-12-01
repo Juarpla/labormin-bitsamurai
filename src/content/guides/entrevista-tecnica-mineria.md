@@ -54,6 +54,20 @@ Después de la entrevista, anota la pregunta más difícil y qué evidencia te h
 
 Para entrevistas con un caso escrito, reserva unos minutos para revisar supuestos antes de presentar una respuesta. Indica qué datos recibiste, cuál es tu conclusión preliminar y qué observación podría cambiarla. Si te piden escoger entre dos alternativas, explica cómo comparaste su impacto y qué decisión corresponde al responsable del área. Así dejas claro el alcance de tu razonamiento.
 
+## Revisa una respuesta antes de memorizarla
+
+<figure class="editorial-figure" aria-hidden="true"><svg viewBox="0 0 112 112" focusable="false"><use href="/icons/guide-illustrations.svg#conversation"></use></svg></figure>
+
+Graba una explicación breve de un caso propio y escucha dónde falta contexto. Comprueba si mencionaste el objetivo, tu responsabilidad y la forma de revisión. Una respuesta puede sonar fluida y dejar sin resolver qué hiciste tú. Elige una **evidencia verificable** que ayude a sostener el relato, como una entrega académica autorizada o una descripción precisa de una tarea laboral.
+
+Para una entrevista sobre reportes, recorre un registro desde su origen hasta el resultado. Explica qué comprobaste y qué dato quedó pendiente. Si el entrevistador cambia una condición, piensa qué parte de tu razonamiento depende de ella. Puedes pedir un momento para ordenar la respuesta. La conversación también permite observar cómo formulas preguntas y cómo reconoces los límites de la información disponible.
+
+Pide a una persona que haga preguntas adicionales sobre fechas, herramientas y decisiones. Si aparece una parte que no recuerdas, revisa tu material antes de la entrevista. Evita completar la historia con un resultado que no ocurrió. Puedes explicar qué aprendiste y qué comprobarías hoy de otra manera. Esa reflexión debe estar vinculada con el caso que realmente realizaste.
+
+Para una prueba escrita, lee el alcance y conserva tiempo para revisar la entrega. Comprueba unidades, nombres de archivo y supuestos. Señala qué parte completaste y qué necesita validación. Si se utilizan datos empresariales, confirma las reglas de uso y conservación. El archivo de la prueba debe seguir las instrucciones recibidas y mostrar un razonamiento que puedas explicar después.
+
+Al cerrar la entrevista, pregunta por la siguiente etapa y el canal de contacto. Registra las condiciones que te confirmaron y las preguntas que siguen abiertas. La [guía para contactar a selección](/guias/contactar-reclutadores-mineria/) ayuda a organizar ese seguimiento. Usa tus notas para mejorar una respuesta concreta en la siguiente oportunidad, manteniendo la coherencia con el CV que enviaste.
+
 ### Fuentes consultadas
 
 - [MTPE, Centro de Empleo y orientación para la búsqueda laboral](https://www.gob.pe/institucion/mtpe/campa%C3%B1as/126666-centro-de-empleo)

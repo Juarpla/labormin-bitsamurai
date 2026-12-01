@@ -7,7 +7,7 @@ steps: [Elige una función, Reúne evidencias, Postula y registra]
 ---
 ## Elige una función concreta para empezar
 
-<figure class="editorial-figure" aria-hidden="true"><svg viewBox="0 0 112 112" focusable="false"><use href="/icons/guide-illustrations.svg#hardhat"></use></svg></figure>
+<figure class="editorial-cutout" aria-hidden="true"><img src="/images/guides/casco-cuaderno.webp" alt="" width="640" height="427" loading="lazy" decoding="async" /></figure>
 
 Lee vacantes de apoyo en planta, almacén, mantenimiento, logística o campamento y anota las tareas que te interesan. Explora tanto las empresas que operan la mina como las contratistas que prestan servicios. Una convocatoria de campamento y una de planta pueden compartir la ubicación, pero requieren habilidades y horarios diferentes. Si estudias una carrera técnica o universitaria, revisa también las [prácticas en Perú](/practicas/) y confirma qué estado académico admite cada programa.
 
@@ -53,6 +53,20 @@ Lleva un registro con fecha, cargo, empresa, sede, enlace, versión del CV y est
 - Revisa tu registro al final de la semana y cambia una sola cosa para evaluar qué te ayuda.
 
 Antes de ampliar tu búsqueda a otro departamento, define el tiempo de viaje y la fecha desde la que podrías empezar. Revisa si puedes llegar al punto de recojo sin depender de horarios que aún no se publican. Si dos ofertas parecen igual de accesibles, da prioridad a la que describa tareas que ya puedes demostrar y confirma si ofrece acompañamiento durante el ingreso. Anota esa respuesta en tu registro.
+
+## Convierte la búsqueda en un plan que puedas revisar
+
+<figure class="editorial-figure" aria-hidden="true"><svg viewBox="0 0 112 112" focusable="false"><use href="/icons/guide-illustrations.svg#calendar"></use></svg></figure>
+
+Prepara una tabla con tres vacantes vigentes y una fila por requisito. Identifica cuál puedes responder con una **evidencia verificable**, cuál necesita una consulta y cuál requiere formación. El objetivo es reconocer una acción concreta para cada caso. Si todavía no tienes una credencial obligatoria, conserva la vacante como referencia de aprendizaje y dedica tu candidatura inmediata a puestos cuyo alcance puedas cumplir.
+
+Para cada función elige una experiencia propia. Un proyecto académico puede mostrar que organizaste registros, mientras un trabajo anterior puede respaldar atención de pedidos o coordinación. Explica siempre su contexto. Si necesitas practicar una habilidad documental, prepara un caso con datos simulados y pide revisión. La muestra te ayudará a comprender la tarea y a contar con más precisión lo que ya puedes hacer.
+
+Anota el tiempo que demanda preparar una candidatura. Incluye leer la convocatoria, revisar documentos y completar el formulario. Una búsqueda organizada permite dedicar atención a puestos pertinentes y detectar cuándo un enlace o una condición necesitan comprobación. Si varios anuncios piden una misma capacidad, evalúa un aprendizaje que puedas demostrar con un proyecto, además de obtener una constancia.
+
+En los eventos del sector prepara una pregunta sobre funciones y formación. Pide el canal de postulación y conserva el nombre de la organización. Evita entregar documentos personales a contactos que no puedes verificar. La [guía para contactar a selección](/guias/contactar-reclutadores-mineria/) explica cómo escribir una consulta y registrar las respuestas cuando encuentras una oportunidad relacionada con tu perfil.
+
+Revisa tu plan al terminar la semana. Puedes haber mejorado una frase del CV, comprobado un documento o recibido comentarios sobre un ejercicio. Esos avances ayudan a preparar la siguiente postulación. Si vienes de otra actividad, consulta la [guía para cambiar de sector](/guias/cambiar-sector-trabajar-mineria/) y compara tareas transferibles con los requisitos específicos de la minería.
 
 ### Fuentes consultadas
 

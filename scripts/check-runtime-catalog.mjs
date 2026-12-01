@@ -16,17 +16,29 @@ const guides = [
   'formacion-minera-gratuita-economica-peru', 'verificar-oferta-remota-visa-salario',
   ...readdirSync('src/content/guides').filter(file => file.endsWith('.md')).map(file => file.slice(0, -3)),
 ];
+assert.ok(guides.length >= 24, `Se requieren al menos 24 guías; hay ${guides.length}`);
+function editorialBody(html) {
+  const start = /<div\b[^>]*data-editorial-body[^>]*>/i.exec(html);
+  if (!start) return;
+  const content = html.slice(start.index + start[0].length);
+  let depth = 1;
+  for (const tag of content.matchAll(/<\/?div\b[^>]*>/gi)) {
+    depth += tag[0].startsWith('</') ? -1 : 1;
+    if (!depth) return content.slice(0, tag.index);
+  }
+}
 for (const slug of guides) {
   const path = `/guias/${slug}/`;
   assert.ok(urls.has(path), `Guía fuera del sitemap: ${slug}`);
   const html = await get(path);
   assert.match(html, new RegExp(`href="https://labormin\\.com${path.replace(/\/$/, '/?')}"`));
-  const body = html.match(/<div[^>]*data-editorial-body[^>]*>([\s\S]*?)<footer\b/)?.[1];
+  const body = editorialBody(html);
   assert.ok(body, `Falta el cuerpo editorial: ${slug}`);
   const words = decodeHTML(body.split(/<h3[^>]*>Fuentes consultadas<\/h3>/i)[0]
+    .replace(/<span[^>]*role="tooltip"[^>]*>[\s\S]*?<\/span>\s*<\/span>/gi, ' ')
     .replace(/<(script|style|svg|nav)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' '))
     .match(/\p{L}+(?:[-’']\p{L}+)*/gu)?.length ?? 0;
-  assert.ok(words > 700, `${slug}: solo ${words} palabras editoriales`);
+  assert.ok(words >= 1000, `${slug}: solo ${words} palabras editoriales; mínimo 1000`);
 }
 
 const feed = JSON.parse(readFileSync('src/data/jobs.json', 'utf8')).jobs;

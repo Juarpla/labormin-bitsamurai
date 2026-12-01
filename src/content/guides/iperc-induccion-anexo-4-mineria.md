@@ -54,6 +54,20 @@ Si el mensaje agrega un cobro y una cuenta personal, pausa el trámite y verific
 
 Cuando prepares tu CV, separa los cursos que aprobaste de las inducciones que recibiste en una unidad. Para cada documento anota fecha, emisor, unidad cuando corresponda y alcance. Así podrás responder con precisión si selección te pregunta si el documento corresponde al ingreso a esa operación o si acredita una capacitación general recibida en otro lugar.
 
+## Lee el temario y conserva el alcance de cada credencial
+
+<figure class="editorial-figure" aria-hidden="true"><svg viewBox="0 0 112 112" focusable="false"><use href="/icons/guide-illustrations.svg#credential"></use></svg></figure>
+
+Si decides comparar un curso, pide el temario completo y el nombre de quien emite la constancia. Revisa qué evaluación existe y qué parte de la formación es práctica. Pregunta qué conocimientos previos esperan del estudiante. Incluye matrícula, materiales y emisión de documentos en el **costo total**, junto con las condiciones de asistencia y recuperación que el proveedor confirme por escrito.
+
+Después contrasta la oferta formativa con el requisito de una vacante concreta. Anota qué parte coincide y qué necesita una consulta al empleador. Si una publicidad promete aceptación en cualquier operación, pide el respaldo de esa afirmación y confirma directamente con la empresa que te interesa. La decisión debe apoyarse en una condición verificable de tu proceso y en el aprendizaje que realmente ofrece el curso.
+
+Durante la formación registra qué conceptos puedes explicar y qué dudas quedan abiertas. Usa ejemplos académicos autorizados y conserva el contexto de supervisión. Para presentar el aprendizaje, describe el objetivo del ejercicio y tu participación. Una práctica de aula no debe transformarse en una afirmación de que ya ejecutaste una tarea en una operación minera o que tienes autorización para hacerlo.
+
+Prepara una carpeta de credenciales con nombre, emisor, fecha y alcance. Si recibiste inducción en una unidad, conserva esa referencia. Cuando selección solicite información, podrás responder con precisión y preguntar qué actualización o proceso corresponde a la nueva vacante. Esa organización reduce la confusión entre documentos que comparten palabras pero se emitieron en contextos diferentes.
+
+Al revisar tu siguiente paso, identifica qué habilidad necesita práctica y qué información depende de la unidad. El [directorio de formación](/formacion/) puede ayudarte a localizar opciones para comparar. La [guía de documentos de ingreso](/guias/requisitos-medicos-seguridad-ssoma/) permite ordenar las consultas de incorporación. Utiliza ambas con la descripción del puesto y las instrucciones del canal legítimo de selección.
+
 ### Fuentes consultadas
 
 - [MINEM, Reglamento de Seguridad y Salud Ocupacional en Minería, artículos 72 y 95 y anexos 4 y 5](https://www.gob.pe/institucion/minem/informes-publicaciones/5631689-reglamento-de-seguridad-y-salud-ocupacional-en-mineria-ed-2024)

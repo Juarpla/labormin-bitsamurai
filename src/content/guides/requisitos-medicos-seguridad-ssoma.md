@@ -7,7 +7,7 @@ steps: [Lee el requisito, Confirma la evaluación, Organiza el ingreso]
 ---
 ## Distingue lo que piden al postular de lo que organizan al ingresar
 
-<figure class="editorial-figure" aria-hidden="true"><svg viewBox="0 0 112 112" focusable="false"><use href="/icons/guide-illustrations.svg#checklist"></use></svg></figure>
+<figure class="editorial-cutout" aria-hidden="true"><img src="/images/guides/casco-cuaderno.webp" alt="" width="640" height="427" loading="lazy" decoding="async" /></figure>
 
 Lee la convocatoria y marca si cada documento se solicita al postular, al pasar a una evaluación o antes de presentarte en la operación. Las palabras «disponibilidad para viajar», «curso de seguridad» y «apto para el puesto» pueden referirse a etapas diferentes. Si el anuncio indica solo un departamento, pide la unidad o sede y pregunta qué parte del trabajo se realiza allí. La evaluación y las actividades de seguridad deben corresponder a las tareas y exposiciones del puesto.
 
@@ -54,6 +54,20 @@ Lleva un registro sencillo de cada requisito y guárdalo en un lugar privado. An
 - Consulta la [guía de turnos y transporte](/guias/turnos-campamento-transporte-minero/) antes de organizar tu salida.
 
 Si el aviso dice «documentación completa», solicita la lista antes de enviar una carpeta con todos tus archivos. Distingue los documentos de selección de los que se entregan al ingresar y pregunta por los formatos aceptados. Guarda la confirmación de cada envío, especialmente cuando los documentos de salud se tramitan por un canal distinto al del CV.
+
+## Organiza documentos sin mezclar sus destinatarios
+
+<figure class="editorial-figure" aria-hidden="true"><svg viewBox="0 0 112 112" focusable="false"><use href="/icons/guide-illustrations.svg#document"></use></svg></figure>
+
+Prepara un registro privado con requisito, etapa, destinatario y confirmación de envío. Un documento académico puede ir al equipo de selección y otro tipo de información puede requerir un canal diferente. Pregunta quién debe recibir cada archivo y qué formato acepta. Conserva la **trazabilidad** de las instrucciones para reconocer cambios de sede, responsable o fecha durante el proceso de ingreso.
+
+Cuando una comunicación cambie lo acordado, identifica qué parte necesitas volver a confirmar. Puede variar el centro de evaluación, la hora o el documento solicitado. Usa el contacto legítimo del proceso y guarda la respuesta. Un mensaje reenviado por otra persona puede perder contexto. Revisar la instrucción completa te permite preparar la cita con información atribuible a quien la coordina.
+
+Si tienes una pregunta sobre salud, formula la consulta al profesional que te evalúa o al canal sanitario correspondiente. Esta guía ayuda a ordenar la logística y los documentos. Los resultados y las indicaciones personales deben revisarse con quien tiene competencia para explicarlos. Evita interpretar una experiencia de otra persona como una respuesta aplicable a tu evaluación.
+
+Antes de viajar comprueba si la evaluación y la incorporación ocurren en fechas y lugares distintos. Pregunta qué pasaría si la cita cambia y qué gastos están confirmados. Incluye esos datos en tu presupuesto de traslado. Si aún hay información pendiente, registra la pregunta y evita tratar una reserva o un itinerario provisional como parte confirmada del ingreso.
+
+Después de cada etapa actualiza el registro y conserva las comunicaciones en un lugar seguro. Comparte únicamente lo solicitado por el canal identificado. Si avanzas a la incorporación, utiliza la [guía del primer mes](/guias/primer-mes-trabajo-mineria/) para preparar preguntas sobre inducción, supervisión y documentos de trabajo. La organización inicial facilitará reconocer qué está completo y qué requiere seguimiento.
 
 ### Fuentes consultadas
 

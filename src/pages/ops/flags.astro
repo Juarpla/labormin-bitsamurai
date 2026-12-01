@@ -2,12 +2,12 @@
 // Ops panel (ruta interna) — cola de flags de ubicación del ingest.
 // Acceso: Cloudflare Access protege /ops/* al borde (OTP por email); esta
 // página no renderiza nada sensible sin él y no forma parte del sitemap.
-import jobsJson from '../../data/jobs.json';
+import { allJobs } from '../../lib/jobs';
 import flagsJson from '../../data/ingest-flags.json';
 import overridesJson from '../../data/overrides.json';
 import { miningCountries, GLOBAL, countryName } from '../../lib/i18n';
 
-const availableSlugs = new Set(jobsJson.jobs.map(job => job.slug));
+const availableSlugs = new Set(allJobs.map(job => job.slug));
 const flags = (flagsJson.flags ?? []) as Array<Record<string, unknown>>;
 const excluded = (flagsJson.excluded ?? []) as Array<Record<string, unknown>>;
 const corrections = Object.keys(overridesJson.corrections ?? {}).length;

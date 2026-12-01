@@ -5,6 +5,9 @@ export const guideGroups = [
   { id: 'primer-empleo', title: 'Primer empleo', icon: 'credential' },
   { id: 'formacion', title: 'Formación y seguridad', icon: 'materials' },
   { id: 'evaluar', title: 'Evaluar una oferta', icon: 'time' },
+  { id: 'herramientas', title: 'Herramientas y proyectos', icon: 'remote' },
+  { id: 'especialidades', title: 'Especialidades mineras', icon: 'practice' },
+  { id: 'carrera', title: 'Desarrollo profesional', icon: 'message' },
 ] as const;
 
 type Group = typeof guideGroups[number]['id'];

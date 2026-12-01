@@ -90,7 +90,7 @@ function guideSummary(guide: GuideSummary): GuideSummary {
   return { title: guide.title, description: guide.description, group: guide.group, icon: guide.icon, visual: guide.visual };
 }
 
-export const guideDate = '2026-11-12';
+export const guideDate = '2026-12-01';
 
 const snapshot = {
   jobs: () => allJobs.map(jobRow),

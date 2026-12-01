@@ -13,8 +13,8 @@ const guide = z.object({
   slug: z.string().min(2).max(100).regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
   title: z.string().trim().min(1).max(150),
   description: z.string().trim().min(1).max(300),
-  group: z.enum(['primer-empleo', 'formacion', 'evaluar']),
-  icon: z.enum(['credential', 'materials', 'time', 'map', 'remote']),
+  group: z.enum(['primer-empleo', 'formacion', 'evaluar', 'herramientas', 'especialidades', 'carrera']),
+  icon: z.enum(['credential', 'materials', 'time', 'map', 'remote', 'cost', 'practice', 'travel', 'message']),
   steps: z.tuple([z.string().min(1).max(80), z.string().min(1).max(80), z.string().min(1).max(80)]),
   updatedAt: z.iso.date(),
   html: z.string().trim().min(1).max(30000),
@@ -28,12 +28,15 @@ const summary = { title, description, group, icon };
 const temp = mkdtempSync(join(tmpdir(), 'labormin-guide-'));
 try {
   const payload = JSON.stringify({...summary, ...body, visual: false});
+  const revision = quote(new Date().toISOString());
   const sql = join(temp, 'guide.sql');
   writeFileSync(sql, `INSERT INTO catalog_guides (slug, position, metadata, payload)
     SELECT ${quote(slug)}, COALESCE(MAX(position), -1) + 1, ${quote(JSON.stringify(summary))}, ${quote(payload)}
     FROM catalog_guides WHERE EXISTS (SELECT 1 FROM catalog_ready WHERE name = 'guides')
     HAVING COUNT(*) > 0
-    ON CONFLICT(slug) DO UPDATE SET metadata = excluded.metadata, payload = excluded.payload;\n`, {mode: 0o600});
+    ON CONFLICT(slug) DO UPDATE SET metadata = excluded.metadata, payload = excluded.payload;
+    UPDATE catalog_ready SET imported_at = ${revision},
+      source_revision = ${revision} WHERE name = 'guides';\n`, {mode: 0o600});
   const wrangler = catalogWrangler({ cwd: temp, remote });
   wrangler.apply(sql);
   const [stored] = wrangler.query(`SELECT payload FROM catalog_guides WHERE slug = ${quote(slug)};`);
