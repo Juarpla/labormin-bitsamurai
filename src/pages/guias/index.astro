@@ -15,11 +15,16 @@ const guides = catalog.entries;
 const topic = guideGroups.find(group => group.id === Astro.url.searchParams.get('tema'));
 const ordered = guideGroups.flatMap(group => guides.filter(guide => guide.metadata.group === group.id));
 const page = paginate(topic ? ordered.filter(guide => guide.metadata.group === topic.id) : ordered, Astro.url, 8);
+const canonicalParams = new URLSearchParams();
+if (topic) canonicalParams.set('tema', topic.id);
+if (page.page > 1) canonicalParams.set('pagina', String(page.page));
+const canonicalPath = `/guias/${canonicalParams.size ? `?${canonicalParams}` : ''}`;
+const pageTitle = `${topic ? `${topic.title} — Guías de minería` : 'Guías para trabajar en minería'}${page.page > 1 ? ` · Página ${page.page}` : ''} — Labormin`;
 const sections = guideGroups.map(group => ({ group, items: page.items.filter(guide => guide.metadata.group === group.id) })).filter(section => section.items.length);
 const topicHref = (id?: string) => `/guias/${id ? `?tema=${id}` : ''}#guias-listado`;
 const topicLink = 'flex min-h-11 items-center gap-2.5 rounded-xl border px-3 py-2 text-sm font-semibold transition-colors hover:border-brand-500/60 hover:text-brand-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-400';
 ---
-<Layout title="Guías para trabajar en minería — Labormin" description="Guías de Labormin para buscar tu primer empleo minero, elegir formación y evaluar las condiciones de una vacante en Perú." path="/guias/">
+<Layout title={pageTitle} description="Guías de Labormin para buscar tu primer empleo minero, elegir formación y evaluar las condiciones de una vacante en Perú." path={canonicalPath}>
   <div class="xl:grid xl:grid-cols-[160px_56rem_160px] xl:justify-center xl:gap-4">
     <AdSlot slotId="guias-side-1" size={{w:160,h:600}} media="(min-width: 1280px)" class="sticky top-24 hidden w-fit self-start xl:col-start-1 xl:row-start-1 xl:block" />
     <div class="mx-auto w-full max-w-4xl min-w-0 px-4 py-12 sm:px-8 sm:py-16 xl:col-start-2 xl:row-start-1">

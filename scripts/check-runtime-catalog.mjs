@@ -32,6 +32,11 @@ for (const slug of guides) {
   assert.ok(urls.has(path), `Guía fuera del sitemap: ${slug}`);
   const html = await get(path);
   assert.match(html, new RegExp(`href="https://labormin\\.com${path.replace(/\/$/, '/?')}"`));
+  assert.ok(html.includes(`rel="canonical" href="https://labormin.com${path}"`), `Canónica distinta del sitemap: ${slug}`);
+  assert.match(html, /<title>[^<]+<\/title>/, `Falta el título: ${slug}`);
+  assert.match(html, /<meta name="description" content="[^\"]+"/, `Falta la descripción: ${slug}`);
+  assert.doesNotMatch(html.match(/<meta\b[^>]*name="robots"[^>]*>/)?.[0] ?? '', /\b(?:noindex|none)\b/i, `Guía bloqueada: ${slug}`);
+  assert.match(html, /<meta name="google-adsense-account" content="ca-pub-1972487168739114"/, `Editor ausente o distinto: ${slug}`);
   const body = editorialBody(html);
   assert.ok(body, `Falta el cuerpo editorial: ${slug}`);
   const words = decodeHTML(body.split(/<h3[^>]*>Fuentes consultadas<\/h3>/i)[0]
@@ -39,6 +44,10 @@ for (const slug of guides) {
     .replace(/<(script|style|svg|nav)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' '))
     .match(/\p{L}+(?:[-’']\p{L}+)*/gu)?.length ?? 0;
   assert.ok(words >= 1000, `${slug}: solo ${words} palabras editoriales; mínimo 1000`);
+}
+for (const query of ['?pagina=2', '?pagina=3', '?tema=herramientas']) {
+  const html = await get(`/guias/${query}`);
+  assert.ok(html.includes(`rel="canonical" href="https://labormin.com/guias/${query}"`), `Canónica del índice incorrecta: ${query}`);
 }
 
 const feed = JSON.parse(readFileSync('src/data/jobs.json', 'utf8')).jobs;

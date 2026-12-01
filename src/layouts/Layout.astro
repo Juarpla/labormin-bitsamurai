@@ -20,6 +20,9 @@ const { title, description, locale = 'es', path = '/', noindex = false, ads = tr
 const t = useTranslations(locale);
 const site = Astro.site ?? new URL('https://labormin.com');
 const canonical = new URL(localePath(locale, path), site);
+if (!canonical.pathname.endsWith('/') && !canonical.pathname.split('/').at(-1)?.includes('.')) {
+  canonical.pathname += '/';
+}
 const adsClient = adsenseClient(import.meta.env.PUBLIC_ADSENSE_CLIENT as string | undefined);
 const serveAds = adsenseServingEnabled(import.meta.env.PUBLIC_ADSENSE_ENABLED);
 

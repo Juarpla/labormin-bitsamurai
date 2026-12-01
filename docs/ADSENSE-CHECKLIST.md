@@ -1,6 +1,6 @@
 # Preparación de Labormin para AdSense
 
-Estado revisado el **11 de noviembre de 2026**. No se ha reenviado la solicitud.
+Estado revisado el **1 de diciembre de 2026**. No se ha reenviado la solicitud.
 Estas comprobaciones no identifican por sí mismas la causa del rechazo ni
 aseguran la aprobación de Google.
 
@@ -14,10 +14,19 @@ aseguran la aprobación de Google.
 
 ## Guías y retirada de convocatorias
 
-- El índice editorial reúne 12 guías originales con fuentes. La compilación verifica el volumen de texto, los enlaces internos y su presencia en el sitemap.
+- El índice editorial reúne 24 guías en seis temas, con 25.629 palabras editoriales en total y un mínimo comprobado de 1.008 por guía. El workflow 04 verifica el mínimo de 1.000 palabras, las canónicas, los metadatos, el editor de AdSense y su presencia en el sitemap.
+- Las guías se sirven completas en HTML y el índice tiene enlaces navegables por tema y por página. Cada página del índice dispone de su propia URL canónica; las canónicas de los artículos coinciden con las URLs del sitemap, incluida la barra final.
 - Al vencer una oferta sale de la portada, los listados y el sitemap. Un enlace guardado abre el aviso de Labormin con HTTP 404 y accesos a convocatorias vigentes. El aviso se sirve sin anuncios ni marcado `JobPosting`.
 - El workflow 01 sincroniza con D1 únicamente empleos y prácticas vigentes. `jobs-archive.json` conserva el slug, el identificador de origen cuando se conoce, las fechas de referencia y cierre disponibles y el motivo de retirada. El archivo se usa durante la ingestión para que una oferta que reaparece conserve su fecha de referencia.
 - El monitor 05 verifica el sitemap dinámico, los enlaces vigentes y el aviso de retirada en producción. La publicidad sigue pausada durante el proceso de admisión.
+
+## Search Console y AdSense — comprobación del 1 de diciembre
+
+- Se accedió a la propiedad de dominio `labormin.com` con la cuenta confirmada del propietario. No tenía sitemaps enviados. Se enviaron `https://labormin.com/sitemap-index.xml` y `https://labormin.com/sitemap-catalog.xml`.
+- Search Console confirmó «Sitemap processed successfully» para el catálogo y 691 páginas descubiertas. El catálogo contiene las 24 guías. Descubrir las URLs y enviarlas a rastreo no confirma que Google las haya indexado.
+- Google aceptó las solicitudes de indexación de `/guias/` y `/guias/planeamiento-minero-ruta-profesional/`, añadiéndolas a su cola prioritaria. La guía nueva aún figuraba como desconocida para Google. El informe previo del índice usaba datos de rastreo del 7 de noviembre; se solicitó su actualización.
+- El panel de AdSense del editor `ca-pub-1972487168739114` sigue mostrando «Your account wasn't approved» y permite reenviar. En esa pantalla no aparece una causa específica. No se marcó la declaración de cumplimiento ni se reenvió la solicitud durante la comprobación.
+- La identificación del editor y `ads.txt` permiten verificar el sitio durante la pausa. La prueba del consentimiento y la activación de anuncios conservan los pendientes descritos más abajo.
 
 ## Catálogo revisado el 26 de octubre de 2026
 
