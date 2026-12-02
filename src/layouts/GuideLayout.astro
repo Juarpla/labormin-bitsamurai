@@ -1,6 +1,7 @@
 ---
 import Layout from './Layout.astro';
 import GuideCard from '../components/guides/GuideCard.astro';
+import GuideTerms from '../components/guides/GuideTerms.astro';
 import type { CatalogEntry } from '../lib/catalog-data';
 import AdSlot from '../components/AdSlot.astro';
 interface Props {title:string; description:string; path:string; updatedAt?:string; visual?:boolean; related: CatalogEntry<'guides'>[];}
@@ -34,6 +35,7 @@ const {title,description,path,updatedAt='26 de octubre de 2026',visual=false,rel
   </div>
   <AdSlot slotId="guias-bottom-desktop-1" size={{w:970,h:90}} media="(min-width: 1024px)" class="mx-auto w-fit hidden lg:block" />
   <AdSlot slotId="guias-bottom-mobile-1" size={{w:320,h:100}} media="(max-width: 1023.98px)" class="guide-mobile-ad mx-auto w-fit lg:hidden" />
+  <GuideTerms />
 </Layout>
 <style>
   .guide-copy :global(h2) {font-family:var(--font-display); font-size:1.65rem; font-weight:600; line-height:1.25; color:var(--color-graphite-100); margin-top:3.5rem; margin-bottom:1rem; text-wrap:balance; scroll-margin-top:6rem;}

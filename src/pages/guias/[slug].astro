@@ -88,41 +88,6 @@ if (!training && !remote && !article) Astro.response.status = 404;
     shape-margin: .75rem;
   }
   .editorial-copy :global(.editorial-cutout img) { display: block; width: 100%; height: auto; }
-  .editorial-copy :global(.term-label) {
-    display: inline;
-    color: inherit;
-    font: inherit;
-    text-align: inherit;
-    cursor: help;
-    text-decoration: underline dotted var(--color-brand-400);
-    text-underline-offset: .25em;
-    border-radius: .15rem;
-  }
-  .editorial-copy :global(.term-label:hover) { color: var(--color-brand-300); }
-  .editorial-copy :global(.term-label:focus-visible) { outline: 2px solid var(--color-brand-400); outline-offset: 4px; }
-  .editorial-copy :global(.term-hint) { display: inline; width: .8em; height: .8em; margin-left: .25em; stroke: var(--color-brand-400); stroke-width: 1.2; }
-  .editorial-copy :global(.term-preview) {
-    position: fixed;
-    z-index: 60;
-    display: grid;
-    grid-template-columns: 3.5rem minmax(0, 1fr);
-    align-items: center;
-    gap: .75rem;
-    width: min(20rem, calc(100vw - 2rem));
-    padding: 1rem;
-    border: 1px solid var(--color-graphite-600);
-    border-radius: .75rem;
-    background: var(--color-graphite-850);
-    color: var(--color-graphite-100);
-    font: 400 .875rem/1.6 var(--font-sans);
-    visibility: hidden;
-  }
-  .editorial-copy :global(.term-preview svg) { width: 100%; height: auto; }
-  .editorial-copy :global(.is-open > .term-preview) { visibility: visible; }
-  @media (prefers-reduced-motion: no-preference) {
-    .editorial-copy :global(.is-open > .term-preview svg) { animation: guide-annotation .35s ease-out both; }
-  }
-  @keyframes guide-annotation { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
   .editorial-copy > :global(:is(h3, table, ul, ol)) { clear: both; }
   .editorial-copy :global(p + p), .editorial-copy :global(p + ul) { margin-top: 1rem; }
   .editorial-copy :global(ul + p), .editorial-copy :global(table + p) { margin-top: 1.25rem; }
@@ -138,45 +103,3 @@ if (!training && !remote && !article) Astro.response.status = 404;
   }
   .editorial-copy :global(th) { background: var(--color-graphite-850); color: var(--color-graphite-100); }
 </style>
-<script>
-  const terms = document.querySelectorAll<HTMLElement>('.editorial-term');
-  const close = (term: HTMLElement) => {
-    term.classList.remove('is-open', 'is-pinned');
-    term.querySelector('button')?.setAttribute('aria-expanded', 'false');
-  };
-  for (const term of terms) {
-    const button = term.querySelector<HTMLButtonElement>('.term-label')!;
-    const preview = term.querySelector<HTMLElement>('.term-preview')!;
-    let timer: ReturnType<typeof setTimeout>;
-    const open = () => {
-      clearTimeout(timer);
-      const label = button.getBoundingClientRect();
-      const box = preview.getBoundingClientRect();
-      preview.style.left = `${Math.max(16, Math.min(label.left, window.innerWidth - box.width - 16))}px`;
-      const top = label.bottom + 6;
-      preview.style.top = `${top + box.height < window.innerHeight - 16 ? top : Math.max(16, label.top - box.height - 6)}px`;
-      term.classList.add('is-open');
-      button.setAttribute('aria-expanded', 'true');
-    };
-    term.addEventListener('pointerenter', event => { if (event.pointerType === 'mouse') open(); });
-    term.addEventListener('pointerleave', () => {
-      timer = setTimeout(() => {
-        if (!term.classList.contains('is-pinned') && !button.matches(':focus-visible')) close(term);
-      }, 150);
-    });
-    button.addEventListener('focus', () => { if (button.matches(':focus-visible')) open(); });
-    button.addEventListener('click', () => {
-      if (term.classList.contains('is-pinned')) close(term);
-      else { term.classList.add('is-pinned'); open(); }
-    });
-    term.addEventListener('focusout', event => { if (!term.contains(event.relatedTarget as Node | null)) close(term); });
-  }
-  if (terms.length) {
-    document.addEventListener('keydown', event => { if (event.key === 'Escape') terms.forEach(close); });
-    document.addEventListener('pointerdown', event => {
-      terms.forEach(term => { if (!term.contains(event.target as Node)) close(term); });
-    });
-    window.addEventListener('resize', () => terms.forEach(close));
-    window.addEventListener('scroll', () => terms.forEach(close), { passive: true });
-  }
-</script>
