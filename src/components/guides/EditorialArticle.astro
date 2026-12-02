@@ -1,0 +1,93 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import EditorialRoute from './EditorialRoute.astro';
+import { editorialHtml } from '../../lib/editorial-html';
+import type { CatalogEntry } from '../../lib/catalog-data';
+import type { GuideMetadata } from '../../lib/editorial-guides';
+interface Props {
+  article: GuideMetadata & { html: string; updatedAt: string };
+  slug: string;
+  related: CatalogEntry<'guides'>[];
+}
+const { article, slug, related } = Astro.props;
+const updated = new Intl.DateTimeFormat('es-PE', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(article.updatedAt));
+---
+<GuideLayout title={article.title} description={article.description} path={`/guias/${slug}/`} updatedAt={updated} related={related}>
+  <header slot="hero" class="max-w-[68ch]">
+    <h1 class="text-balance font-display text-3xl font-semibold leading-tight text-graphite-100 sm:text-5xl">{article.title}</h1>
+    <p class="mt-4 max-w-prose text-lg leading-relaxed text-graphite-200">{article.description}</p>
+    <p class="mt-4 text-sm text-graphite-400">Labormin · Fuentes consultadas el <time datetime={article.updatedAt}>{updated}</time></p>
+    <EditorialRoute steps={article.steps} />
+  </header>
+  <div class="editorial-copy" data-editorial-body set:html={editorialHtml(article.html)} />
+</GuideLayout>
+<style>
+  .editorial-copy { counter-reset: guide-step; overflow-wrap: anywhere; }
+  .editorial-copy > :global(h2) {
+    display: flex;
+    align-items: baseline;
+    gap: .75rem;
+    clear: both;
+    counter-increment: guide-step;
+  }
+  .editorial-copy > :global(h2::before) {
+    content: counter(guide-step);
+    display: grid;
+    place-items: center;
+    flex: 0 0 1.75rem;
+    height: 1.75rem;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect x='.5' y='.5' width='27' height='27' rx='7.5' fill='%23f5a623' fill-opacity='.1' stroke='%23f5a623' stroke-opacity='.3'/%3E%3C/svg%3E");
+    color: var(--color-brand-400);
+    font: 600 .875rem/1 var(--font-sans);
+    font-variant-numeric: tabular-nums;
+  }
+  .editorial-copy :global(h2:first-child) { margin-top: 0; }
+  .editorial-copy :global(.editorial-figure) {
+    float: right;
+    width: clamp(5.25rem, 23vw, 9rem);
+    aspect-ratio: 1;
+    margin: .2rem 0 .85rem 1.1rem;
+    shape-outside: circle(50%);
+    shape-margin: .65rem;
+    border-radius: 50%;
+    color: var(--color-brand-400);
+  }
+  .editorial-copy :global(h2:nth-of-type(even) + .editorial-figure) {
+    float: left;
+    margin-inline: 0 1.1rem;
+  }
+  .editorial-copy :global(.editorial-figure svg) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .editorial-copy :global(.editorial-cutout) {
+    float: right;
+    width: clamp(8rem, 29vw, 14rem);
+    aspect-ratio: 640 / 427;
+    margin: .25rem 0 .75rem 1rem;
+    /* Left contour sampled from the WebP alpha, including the notebook and pencil. */
+    shape-outside: polygon(32% 4.9%, 27% 9.8%, 22.3% 14.8%, 18.8% 19.7%, 16.2% 24.6%, 14.5% 29.5%, 13.3% 34.4%, 10.3% 39.3%, 10.2% 44.3%, 10.2% 49.2%, 9.7% 54.1%, 8.1% 59%, 5.8% 63.9%, 4.1% 68.9%, 3.4% 73.8%, 6.9% 78.7%, 18.1% 83.6%, 59.1% 88.5%, 65.2% 93.4%, 58.8% 98.4%, 100% 100%, 100% 0%);
+    shape-margin: .75rem;
+  }
+  .editorial-copy :global(.editorial-cutout img) { display: block; width: 100%; height: auto; }
+  .editorial-copy > :global(:is(h3, table, ul, ol)) { clear: both; }
+  .editorial-copy :global(p + p), .editorial-copy :global(p + ul) { margin-top: 1rem; }
+  .editorial-copy :global(ul + p), .editorial-copy :global(table + p) { margin-top: 1.25rem; }
+  .editorial-copy :global(ul) { list-style: square; }
+  .editorial-copy :global(li::marker) { color: var(--color-brand-400); }
+  .editorial-copy :global(table) { width: 100%; table-layout: fixed; margin: 1.5rem 0; border-collapse: collapse; font-size: .875rem; }
+  .editorial-copy :global(th), .editorial-copy :global(td) {
+    padding: .75rem .55rem;
+    border-bottom: 1px solid var(--color-graphite-700);
+    overflow-wrap: anywhere;
+    text-align: left;
+    vertical-align: top;
+  }
+  .editorial-copy :global(th) { background: var(--color-graphite-850); color: var(--color-graphite-100); }
+</style>
