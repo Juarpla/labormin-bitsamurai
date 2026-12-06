@@ -70,7 +70,7 @@ Pide el nombre exacto del documento que recibirás y los requisitos para obtener
 
 Consulta la situación del programa y la sede en los canales oficiales que correspondan. Si la publicidad solo dice «valor oficial», pide que te expliquen qué documento respalda esa afirmación y cómo puedes comprobarlo. Conserva el nombre completo de la institución, del programa y de la credencial para contrastarlos con el requisito de la vacante.
 
-Además del documento, elige una muestra que puedas explicar. Puede ser un reporte con datos de práctica o el registro de un proyecto supervisado. Describe tu participación y evita compartir información de terceros. Una **evidencia verificable** ayuda a conversar sobre el aprendizaje. Los certificados de CAPACÍTA-T incluyen un código QR que permite a los empleadores validar su autenticidad; utiliza esa herramienta para respaldar tus logros sin confundir un ejercicio académico con años de experiencia en una operación minera.
+Además del documento, elige una muestra que puedas explicar. Puede ser un reporte con datos de práctica o el registro de un proyecto supervisado. Describe tu participación y evita compartir información de terceros. Una **evidencia verificable** ayuda a conversar sobre el aprendizaje, pero no transforma un ejercicio en años de experiencia ni sustituye una credencial exigida por el empleador. Los certificados de CAPACÍTA-T incluyen un código QR que permite al empleador comprobar su autenticidad. Conserva esa información junto con la muestra de tu trabajo.
 
 <h2 id="directorios">Busca opciones y becas con una pregunta concreta</h2>
 
