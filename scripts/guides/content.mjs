@@ -78,11 +78,13 @@ export function validateArticle(markdown) {
 
 export function validateEvidence(evidence, sources) {
   if (!evidence.length) throw Error('Faltan fuentes verificadas para la propuesta.');
+  const quotedWords = new Map();
   return evidence.map(item => {
     const source = sources.find(source => source.url === item.url);
     const excerpt = item.excerpt?.trim();
-    if (!source || !approvedSource(item.url) || !excerpt || excerpt.length < 40 || excerpt.length > 350 ||
-        excerpt.split(/\s+/).length > 25 ||
+    const words = (quotedWords.get(item.url) ?? 0) + (excerpt?.split(/\s+/).length ?? 0);
+    quotedWords.set(item.url, words);
+    if (!source || !approvedSource(item.url) || !excerpt || excerpt.length < 40 || excerpt.length > 350 || words > 25 ||
         !source.text.includes(excerpt)) throw Error('Una evidencia no coincide con la fuente consultada.');
     return { url: source.url, title: source.title, checkedAt: source.checkedAt, excerpt };
   });
