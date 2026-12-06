@@ -4,7 +4,7 @@ description: Aprende a elegir entre un curso, un CETPRO y una carrera técnica, 
 group: formacion
 icon: map
 steps: [Define tu objetivo, Compara el costo, Comprueba la formación]
-updatedAt: '2026-12-02'
+updatedAt: '2026-12-06'
 ---
 ## Empieza por lo que necesitas aprender
 
@@ -20,7 +20,7 @@ Elige un objetivo que puedas comprobar: organizar una base de datos, interpretar
 
 <figure class="editorial-figure" aria-hidden="true"><svg viewBox="0 0 112 112" focusable="false"><use href="/icons/guide-illustrations.svg#phone"></use></svg></figure>
 
-Un curso puede ayudarte a reforzar una habilidad delimitada mientras trabajas o estudias. El MTPE ofrece capacitación virtual gratuita y certificación mediante CAPACÍTA-T. Es una posibilidad para explorar contenidos como herramientas digitales e inglés laboral, según su catálogo disponible. Consulta la ficha del curso concreto y comprueba sus condiciones de aprobación; el nombre de la plataforma no indica por sí solo que un contenido corresponda a tu puesto.
+Un curso puede ayudarte a reforzar una habilidad delimitada mientras trabajas o estudias. El MTPE ofrece capacitación virtual gratuita y certificación mediante CAPACÍTA-T, que agrupa sus ofertas en rutas formativas por áreas y niveles. Es una posibilidad para explorar contenidos como herramientas digitales e inglés laboral, según su catálogo disponible. Revisa si el curso pertenece a una ruta coherente con tu objetivo y consulta la ficha concreta para comprobar sus condiciones de aprobación; el nombre de la plataforma no indica por sí solo que un contenido corresponda a tu puesto.
 
 Si eliges un curso de Excel, revisa si incluye las tareas que necesitas: limpiar registros, relacionar tablas o presentar resultados. Una clase introductoria y una práctica de reportes responden a niveles distintos. Haz primero un ejercicio pequeño para reconocer dónde te detienes. Así podrás elegir con una dificultad concreta en mente y aprovechar mejor las explicaciones.
 
@@ -70,7 +70,7 @@ Pide el nombre exacto del documento que recibirás y los requisitos para obtener
 
 Consulta la situación del programa y la sede en los canales oficiales que correspondan. Si la publicidad solo dice «valor oficial», pide que te expliquen qué documento respalda esa afirmación y cómo puedes comprobarlo. Conserva el nombre completo de la institución, del programa y de la credencial para contrastarlos con el requisito de la vacante.
 
-Además del documento, elige una muestra que puedas explicar. Puede ser un reporte con datos de práctica o el registro de un proyecto supervisado. Describe tu participación y evita compartir información de terceros. Una **evidencia verificable** ayuda a conversar sobre el aprendizaje, pero no transforma un ejercicio en años de experiencia ni sustituye una credencial exigida por el empleador.
+Además del documento, elige una muestra que puedas explicar. Puede ser un reporte con datos de práctica o el registro de un proyecto supervisado. Describe tu participación y evita compartir información de terceros. Una **evidencia verificable** ayuda a conversar sobre el aprendizaje, pero no transforma un ejercicio en años de experiencia ni sustituye una credencial exigida por el empleador. Los certificados de CAPACÍTA-T incluyen un código QR que permite al empleador comprobar su autenticidad. Conserva esa información junto con la muestra de tu trabajo.
 
 <h2 id="directorios">Busca opciones y becas con una pregunta concreta</h2>
 
