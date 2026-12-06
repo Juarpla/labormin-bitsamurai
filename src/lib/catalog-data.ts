@@ -112,14 +112,19 @@ const snapshot = {
     payload: event,
   })),
   guides: async () => [
-    ...visualGuides.map(guide => {
+    ...await Promise.all(visualGuides.map(async guide => {
+      if (guide.slug === 'formacion-minera-gratuita-economica-peru') {
+        const article = await import('../content/guide-articles/formacion-minera-gratuita-economica-peru.md');
+        const payload = { ...article.frontmatter, visual: false as const, html: await article.compiledContent() };
+        return { slug: guide.slug, metadata: guideSummary(payload), payload };
+      }
       const payload = { ...guideSummary(guide), visual: true as const };
       return { slug: guide.slug, metadata: payload, payload };
-    }),
+    })),
     ...await Promise.all(editorialGuides.map(async guide => ({
       slug: guide.slug,
       metadata: guideSummary(guide),
-      payload: { ...guideSummary(guide), visual: false as const, steps: guide.steps, html: await guide.compiledContent(), updatedAt: guideDate },
+      payload: { ...guideSummary(guide), visual: false as const, steps: guide.steps, html: await guide.compiledContent(), updatedAt: guide.updatedAt ?? guideDate },
     }))),
   ],
 } satisfies { [K in CatalogKind]: () => CatalogRow<K>[] | Promise<CatalogRow<K>[]> };

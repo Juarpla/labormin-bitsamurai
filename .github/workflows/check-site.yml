@@ -15,12 +15,26 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - name: Comprobar conservación y evidencias de las guías
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [[ -n "$PR_BASE" ]]; then
+            node scripts/guides/check.mjs --base "$PR_BASE"
+          elif [[ "$GITHUB_REF_NAME" == codex/guias-* ]]; then
+            node scripts/guides/check.mjs --base origin/main
+          else
+            node scripts/guides/check.mjs
+          fi
+      - run: node --test scripts/tests/guides.test.mjs
       - run: pnpm build
       - name: Verify dynamic catalog routes
         run: |

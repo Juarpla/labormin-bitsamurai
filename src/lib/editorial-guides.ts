@@ -17,6 +17,7 @@ export type GuideMetadata = {
   group: Group;
   icon: ComponentProps<typeof GuideIcon>['kind'];
   steps: [string, string, string];
+  updatedAt?: string;
 };
 
 const articles = import.meta.glob<MarkdownInstance<GuideMetadata>>('../content/guides/*.md', { eager: true });

@@ -1,0 +1,50 @@
+name: 08 · Sincronizar guías revisadas con D1
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/content/guides/**'
+      - 'src/content/guide-articles/**'
+      - 'src/lib/editorial-guides.ts'
+      - 'src/lib/catalog-data.ts'
+      - 'src/data/guide-policy.json'
+      - 'scripts/guides/**'
+      - '.github/workflows/sync-guides.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: guide-d1-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # Always publish the latest merged content, including when retrying a run.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Comprobar las guías permanentes
+        run: node scripts/guides/check.mjs
+      - name: Sincronizar y verificar D1 con el respaldo integrado
+        env:
+          CATALOG_D1_API_TOKEN: ${{ secrets.CATALOG_D1_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [[ -z "$CATALOG_D1_API_TOKEN" ]]; then
+            echo '::error::Falta CATALOG_D1_API_TOKEN para sincronizar las guías.'
+            exit 1
+          fi
+          node scripts/guides/sync.mjs --remote
