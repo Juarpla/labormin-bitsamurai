@@ -19,6 +19,7 @@ test('guide evidence requires a short exact fragment in a consulted official sou
   const source = { url: 'https://www.gob.pe/mtpe', title: 'MTPE', text: paragraph, checkedAt: '2026-12-06' };
   assert.equal(validateEvidence([{ url: source.url, excerpt: paragraph }], [source])[0].checkedAt, source.checkedAt);
   assert.throws(() => validateEvidence([{ url: source.url, excerpt: paragraph + ' Sin fuente.' }], [source]));
+  assert.throws(() => validateEvidence([{ url: source.url, excerpt: paragraph }, { url: source.url, excerpt: paragraph }], [source]));
   for (const url of ['https://gob.pe.example.com', 'https://127.0.0.1', 'http://gob.pe', 'https://user@gob.pe', 'https://gob.pe:1234']) {
     assert.equal(approvedSource(url), false, url);
   }
