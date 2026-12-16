@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-16",
   "flags": [
     {
       "id": "gh-koboldmetals-4751244005",
@@ -12,7 +12,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-05",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "gh-koboldmetals-4746845005",
@@ -25,7 +25,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-10-24",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "gh-koboldmetalsdrc-4737908005",
@@ -38,7 +38,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-09-26",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "gh-bluemoonmetals-4230013009",
@@ -51,7 +51,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-09-09",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "csb-bhp-1457199000",
@@ -64,7 +64,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-09",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "csb-freeport-mcm-1448059900",
@@ -77,20 +77,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-06",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "csb-fortescue-1371513666",
-      "slug": "fortescue-camperdown-drill-and-blast-engineer-wa-global-csb-fortescue-1371513666",
-      "company": "Fortescue",
-      "title": "Drill and Blast Engineer",
-      "source": "sapsf-csb",
-      "country": "AU",
-      "locationRaw": "Camperdown, WA",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-10",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "csb-fortescue-1371246466",
@@ -103,7 +90,20 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-04",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "csb-fortescue-1371513666",
+      "slug": "fortescue-camperdown-drill-and-blast-engineer-wa-global-csb-fortescue-1371513666",
+      "company": "Fortescue",
+      "title": "Drill and Blast Engineer",
+      "source": "sapsf-csb",
+      "country": "AU",
+      "locationRaw": "Camperdown, WA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-10",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "csb-woodside-1371467166",
@@ -116,7 +116,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-09",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "csb-kinross-gold-1456283500",
@@ -129,7 +129,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "csb-kinross-gold-1456283600",
@@ -142,7 +142,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "csb-kinross-gold-1440076800",
@@ -155,20 +155,20 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-17",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
-      "id": "orc-1001-243367",
-      "slug": "barrick-gold-superintendent-fatal-risk-management-cd-orc-1001-243367",
+      "id": "orc-1001-243584",
+      "slug": "barrick-gold-auto-electrician-cd-orc-1001-243584",
       "company": "Barrick Gold",
-      "title": "Superintendent - Fatal Risk Management",
+      "title": "Auto Electrician",
       "source": "oracle-hcm",
       "country": "CD",
       "locationRaw": "Durba, Haut Uele, DR Congo-Kinshasa",
       "remote": false,
       "reason": "unverified-country",
-      "firstSeenAt": "2026-11-30",
-      "lastSeenAt": "2026-12-14"
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243478",
@@ -181,7 +181,20 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "orc-1001-243367",
+      "slug": "barrick-gold-superintendent-fatal-risk-management-cd-orc-1001-243367",
+      "company": "Barrick Gold",
+      "title": "Superintendent - Fatal Risk Management",
+      "source": "oracle-hcm",
+      "country": "CD",
+      "locationRaw": "Durba, Haut Uele, DR Congo-Kinshasa",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-11-30",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243469",
@@ -194,7 +207,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-241700",
@@ -207,7 +220,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "pu-apprentice-mechanical",
@@ -220,7 +233,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-10",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "pu-engineer-reliability",
@@ -233,7 +246,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-10",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "pu-it-site-support",
@@ -246,7 +259,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-08",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "pu-underground-operator-level-c-c",
@@ -259,20 +272,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-08",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "pu-head-of-data-and-ai-enablement",
-      "slug": "mmg-las-bambas-head-of-data-and-ai-enablement-au-pu-head-of-data-and-ai-e",
-      "company": "MMG Las Bambas",
-      "title": "Head of Data and AI Enablement",
-      "source": "pageup",
-      "country": "AU",
-      "locationRaw": "Melbourne Group Office, VIC",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-04",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "pu-remote-loader-operator-level-b",
@@ -285,7 +285,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-28",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "pu-specialist-she-and-risk",
@@ -298,7 +298,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-28",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "pu-engineer-mine-planning",
@@ -311,7 +311,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-28",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "pu-administration-safety-and-heal",
@@ -324,7 +324,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-28",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "pu-expressions-of-interest-employ",
@@ -337,7 +337,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-28",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "pu-register-for-opportunities-in-",
@@ -350,7 +350,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-28",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "cm-291418",
@@ -363,20 +363,215 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-10-25",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
-      "id": "cm-275778",
-      "slug": "agnico-eagle-bolter-miner-2-global-275778",
-      "company": "Agnico Eagle",
-      "title": "Bolter, Miner 2",
+      "id": "cm-297688",
+      "slug": "barclays-investment-bank-mining-associate-global-297688",
+      "company": "Barclays",
+      "title": "Investment Bank Mining, Associate",
       "source": "jobiqo",
       "country": "CA",
-      "locationRaw": "Kirkland Lake, ON, CA",
+      "locationRaw": "Wellington, PE, CA",
       "remote": false,
       "reason": "unverified-country",
-      "firstSeenAt": "2026-12-12",
-      "lastSeenAt": "2026-12-14"
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-298365",
+      "slug": "mikisew-cree-first-nation-mine-equipment-hvac-technician-fly-in-fly-out-global-2",
+      "company": "Mikisew Cree First Nation",
+      "title": "Mine Equipment HVAC Technician (Fly In/Fly Out)",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "Fort McMurray, AB, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-298359",
+      "slug": "redpath-data-architect-global-298359",
+      "company": "Redpath",
+      "title": "Data Architect",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "Vaughan, ON, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-297658",
+      "slug": "the-royal-canadian-mint-manager-assay-operations-permanent-global-297658",
+      "company": "The Royal Canadian Mint",
+      "title": "Manager, Assay Operations - Permanent",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "Ottawa, ON, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-297655",
+      "slug": "the-royal-canadian-mint-assayer-permanent-position-global-297655",
+      "company": "The Royal Canadian Mint",
+      "title": "Assayer - Permanent position",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "Ottawa, ON, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-279074",
+      "slug": "vale-base-metals-supervisor-production-global-279074",
+      "company": "Vale Base Metals",
+      "title": "Supervisor, Production",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "Greater Sudbury, ON, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-288065",
+      "slug": "vale-base-metals-lead-geotechnical-engineer-global-288065",
+      "company": "Vale Base Metals",
+      "title": "Lead Geotechnical Engineer",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-289802",
+      "slug": "vale-base-metals-senior-specialist-geotechnical-engineer-global-289802",
+      "company": "Vale Base Metals",
+      "title": "Senior Specialist Geotechnical Engineer",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-295161",
+      "slug": "vale-base-metals-supervisor-production-global-295161",
+      "company": "Vale Base Metals",
+      "title": "Supervisor, Production",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-298334",
+      "slug": "vale-base-metals-supervisor-maintenance-global-298334",
+      "company": "Vale Base Metals",
+      "title": "Supervisor, Maintenance",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-298332",
+      "slug": "teck-resources-limited-supervisor-warehouse-global-298332",
+      "company": "Teck Resources Limited",
+      "title": "Supervisor, Warehouse",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "Logan Lake, BC, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-292914",
+      "slug": "srk-consulting-senior-environmental-or-water-resources-engineer-global-292914",
+      "company": "SRK Consulting",
+      "title": "Senior Environmental or Water Resources Engineer",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "Québec City, QC, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-292916",
+      "slug": "srk-consulting-senior-to-principal-geotechnical-engineer-global-292916",
+      "company": "SRK Consulting",
+      "title": "Senior to Principal Geotechnical Engineer",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "Québec City, QC, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-294738",
+      "slug": "srk-consulting-senior-water-environmental-chemical-engineer-mine-water-managemen",
+      "company": "SRK Consulting",
+      "title": "Senior Water/Environmental/Chemical Engineer (Mine Water Management)",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-291336",
+      "slug": "barr-engineering-feed-civil-engineer-in-training-hybrid-global-291336",
+      "company": "Barr Engineering - FEED",
+      "title": "Civil Engineer-in-Training (Hybrid)",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "Saskatoon, SK, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-293353",
+      "slug": "barr-engineering-feed-civil-engineer-senior-level-hybrid-global-293353",
+      "company": "Barr Engineering - FEED",
+      "title": "Civil Engineer - Senior Level (Hybrid)",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "Saskatoon, SK, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "cm-283099",
@@ -389,111 +584,72 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
-      "id": "cm-295911",
-      "slug": "agnico-eagle-counselor-health-and-safety-fly-in-fly-out-global-295911",
+      "id": "cm-286599",
+      "slug": "agnico-eagle-hvac-technician-global-286599",
       "company": "Agnico Eagle",
-      "title": "Counselor, Health and Safety (Fly-In Fly-Out)",
-      "source": "jobiqo",
-      "country": "CA",
-      "locationRaw": "NU, CA",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-12",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "cm-296144",
-      "slug": "agnico-eagle-mill-maintenance-general-supervisor-global-296144",
-      "company": "Agnico Eagle",
-      "title": "Mill Maintenance General Supervisor",
-      "source": "jobiqo",
-      "country": "CA",
-      "locationRaw": "Kirkland Lake, ON, CA",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-12",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "cm-296146",
-      "slug": "agnico-eagle-supervisor-resource-geology-global-296146",
-      "company": "Agnico Eagle",
-      "title": "Supervisor, Resource Geology",
-      "source": "jobiqo",
-      "country": "CA",
-      "locationRaw": "NU, CA",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-12",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "cm-296147",
-      "slug": "agnico-eagle-industrial-hygiene-technician-global-296147",
-      "company": "Agnico Eagle",
-      "title": "Industrial Hygiene Technician",
+      "title": "HVAC Technician",
       "source": "jobiqo",
       "country": "CA",
       "locationRaw": "Cochrane, ON, CA",
       "remote": false,
       "reason": "unverified-country",
-      "firstSeenAt": "2026-12-12",
-      "lastSeenAt": "2026-12-14"
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
     },
     {
-      "id": "cm-297498",
-      "slug": "kinross-gold-corporation-senior-database-gis-administrator-global-297498",
-      "company": "Kinross Gold Corporation",
-      "title": "Senior Database & GIS Administrator",
-      "source": "jobiqo",
-      "country": "MR",
-      "locationRaw": "Akjoujt, Inchiri, MR",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "cm-297499",
-      "slug": "kinross-gold-corporation-senior-database-gis-administrator-global-297499",
-      "company": "Kinross Gold Corporation",
-      "title": "Senior Database & GIS Administrator",
-      "source": "jobiqo",
-      "country": "MR",
-      "locationRaw": "Akjoujt, Inchiri, MR",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "cm-298221",
-      "slug": "vale-base-metals-superintendent-production-global-298221",
-      "company": "Vale Base Metals",
-      "title": "Superintendent, Production",
+      "id": "cm-289853",
+      "slug": "agnico-eagle-senior-long-term-mining-engineer-underground-global-289853",
+      "company": "Agnico Eagle",
+      "title": "Senior Long-Term Mining Engineer, Underground",
       "source": "jobiqo",
       "country": "CA",
-      "locationRaw": "CA",
+      "locationRaw": "Gauthier, ON, CA",
       "remote": false,
       "reason": "unverified-country",
-      "firstSeenAt": "2026-12-12",
-      "lastSeenAt": "2026-12-14"
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
     },
     {
-      "id": "cm-298284",
-      "slug": "trekor-metals-limited-loss-prevention-officer-global-298284",
-      "company": "Trekor Metals Limited",
-      "title": "Loss Prevention Officer",
+      "id": "cm-290073",
+      "slug": "agnico-eagle-process-plant-project-lead-global-290073",
+      "company": "Agnico Eagle",
+      "title": "Process Plant Project Lead",
       "source": "jobiqo",
       "country": "CA",
-      "locationRaw": "Williams Lake, BC, CA",
+      "locationRaw": "Greater Sudbury, ON, CA",
       "remote": false,
       "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-296141",
+      "slug": "agnico-eagle-analyst-business-capital-projects-global-296141",
+      "company": "Agnico Eagle",
+      "title": "Analyst, Business - Capital Projects",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "Mirabel, QC, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-296143",
+      "slug": "agnico-eagle-asset-protection-emergency-management-superintendent-global-296143",
+      "company": "Agnico Eagle",
+      "title": "Asset Protection & Emergency Management Superintendent",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "Cochrane, ON, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "cm-296145",
@@ -506,33 +662,98 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-12",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
-      "id": "cm-298279",
-      "slug": "evolution-mining-planner-production-global-298279",
-      "company": "Evolution Mining",
-      "title": "Planner Production",
+      "id": "cm-296147",
+      "slug": "agnico-eagle-industrial-hygiene-technician-global-296147",
+      "company": "Agnico Eagle",
+      "title": "Industrial Hygiene Technician",
       "source": "jobiqo",
       "country": "CA",
-      "locationRaw": "Red Lake, ON, CA",
+      "locationRaw": "Cochrane, ON, CA",
       "remote": false,
       "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "firstSeenAt": "2026-12-12",
+      "lastSeenAt": "2026-12-16"
     },
     {
-      "id": "cm-290506",
-      "slug": "kinross-gold-corporation-environmental-technician-global-290506",
-      "company": "Kinross Gold Corporation",
-      "title": "Environmental Technician",
+      "id": "cm-296608",
+      "slug": "agnico-eagle-scaffolder-global-296608",
+      "company": "Agnico Eagle",
+      "title": "Scaffolder",
       "source": "jobiqo",
       "country": "CA",
-      "locationRaw": "Red Lake, ON, CA",
+      "locationRaw": "Cochrane, ON, CA",
       "remote": false,
       "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-296610",
+      "slug": "agnico-eagle-assistant-superintendent-engineering-global-296610",
+      "company": "Agnico Eagle",
+      "title": "Assistant Superintendent, Engineering",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "Rankin Inlet, NU, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-296844",
+      "slug": "agnico-eagle-scoop-operator-fly-in-fly-out-global-296844",
+      "company": "Agnico Eagle",
+      "title": "Scoop Operator (Fly-In Fly-Out)",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "Rankin Inlet, NU, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-296848",
+      "slug": "agnico-eagle-assistant-coordinator-exploration-fly-in-fly-out-global-296848",
+      "company": "Agnico Eagle",
+      "title": "Assistant Coordinator, Exploration (Fly-In Fly-Out)",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "NU, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-297735",
+      "slug": "agnico-eagle-mobile-maintenance-planner-global-297735",
+      "company": "Agnico Eagle",
+      "title": "Mobile Maintenance Planner",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "Cochrane, ON, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-297737",
+      "slug": "agnico-eagle-mobile-maintenance-planner-global-297737",
+      "company": "Agnico Eagle",
+      "title": "Mobile Maintenance Planner",
+      "source": "jobiqo",
+      "country": "CA",
+      "locationRaw": "Kirkland Lake, ON, CA",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "cam-fertilizers-chemicals-process-design-fra",
@@ -545,7 +766,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-10-27",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "cam-s-cargo-manager-africa-logistics-maritim",
@@ -558,7 +779,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-10-27",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "cam-neer-structural-mechanical-piping-and-pl",
@@ -571,11 +792,37 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-10",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
-      "id": "ct-7C5D2AEA9849615B61373E686DCF3405",
-      "slug": "sotraser-s-a-conductor-profesional-a5-con-experiencia-en-mineria-cl-ct-7c5d2aea9",
+      "id": "ct-642792A186F8FC3561373E686DCF3405",
+      "slug": "buro-temps-administrative-assistant-bilingue-proyecto-minero-las-condes-cl-ct-64",
+      "company": "Burô Temps",
+      "title": "Administrative Assistant Bilingüe - Proyecto Minero Las Condes",
+      "source": "computrabajo",
+      "country": "CL",
+      "locationRaw": "R.Metropolitana, Santiago - Las condes",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "ct-422637B4A8E4022061373E686DCF3405",
+      "slug": "sos-group-capital-humano-chofer-de-servicios-y-equipo-de-levante-licencia-profes",
+      "company": "SOS GROUP CAPITAL HUMANO",
+      "title": "Chofer de Servicios y Equipo de Levante Licencia Profesional A2,  A3, A4 Minería Turno 14x14",
+      "source": "computrabajo",
+      "country": "CL",
+      "locationRaw": "R.Metropolitana, Santiago Centro",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "ct-7D6967B3AA5516B661373E686DCF3405",
+      "slug": "sotraser-s-a-conductor-profesional-a5-con-experiencia-en-mineria-cl-ct-7d6967b3a",
       "company": "Sotraser S.A.",
       "title": "Conductor Profesional A5 con Experiencia en Mineria",
       "source": "computrabajo",
@@ -583,86 +830,8 @@
       "locationRaw": "R.Metropolitana, Santiago - Quilicura",
       "remote": false,
       "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-98F574B41BE66E6261373E686DCF3405",
-      "slug": "sotraser-s-a-conductor-profesional-a5-cargas-varias-mineria-cl-ct-98f574b41be66e",
-      "company": "Sotraser S.A.",
-      "title": "Conductor Profesional A5 // Cargas Varias Minería",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "R.Metropolitana, Santiago - Quilicura",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-5F744C43A540556B61373E686DCF3405",
-      "slug": "sotraser-s-a-conductor-profesional-a5-mineria-cl-ct-5f744c43a540556b61373",
-      "company": "Sotraser S.A.",
-      "title": "Conductor Profesional A5 // Minería",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "R.Metropolitana, Santiago - Quilicura",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-23A05D2056DA580E61373E686DCF3405",
-      "slug": "next-drill-rigs-spa-mecanicos-para-equipos-de-sondaje-minero-experiencia-2-anos-",
-      "company": "Next Drill Rigs Spa",
-      "title": "Mecánicos para equipos de Sondaje minero - Experiencia 2 años",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "R.Metropolitana, San Bernardo",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-F0B97FA86ECF19D361373E686DCF3405",
-      "slug": "sos-group-capital-humano-operadores-de-sondaje-mineria-turnos-de-14-x-14-cl-ct-f",
-      "company": "SOS GROUP CAPITAL HUMANO",
-      "title": "Operadores de Sondaje Minería - Turnos de 14 x 14",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "Bíobío, Concepción",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-97E726427188867461373E686DCF3405",
-      "slug": "sotraser-s-a-conductor-profesional-a5-cargas-varias-mineria-cl-ct-97e72642718886",
-      "company": "Sotraser S.A.",
-      "title": "Conductor Profesional A5 // Cargas Varias Minería",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "R.Metropolitana, Santiago - Quilicura",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-5079F6C02B51657261373E686DCF3405",
-      "slug": "grafton-latam-ejecutivo-a-comercial-senior-mineria-y-energia-las-condes-cl-ct-50",
-      "company": "Grafton Latam",
-      "title": "Ejecutivo/a Comercial Senior – Minería y Energía/ Las Condes",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "R.Metropolitana, Santiago - Las condes",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-CAD5BA8C3C07CA4861373E686DCF3405",
@@ -675,7 +844,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-10-27",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-BC03BE6909F4D50F61373E686DCF3405",
@@ -688,7 +857,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-11",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-F4610CB60DBCB15061373E686DCF3405",
@@ -701,7 +870,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-04",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-43EDCEF4CC3D418661373E686DCF3405",
@@ -714,7 +883,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-11",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-40DCA86C6A3DE1E561373E686DCF3405",
@@ -727,7 +896,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-11",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-8650AFF46BD4B55561373E686DCF3405",
@@ -740,20 +909,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-24",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-C07FE2E9C1F4EDC961373E686DCF3405",
-      "slug": "manpower-chile-mecanico-lider-region-metropolitana-san-jose-de-maipo-cl-ct-c07fe",
-      "company": "Manpower Chile",
-      "title": "Mecánico Lider Región Metropolitana - San José de Maipo",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "R.Metropolitana, San José de Maipo",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-11-20",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-8CABCEBFC48BD27861373E686DCF3405",
@@ -766,7 +922,20 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-26",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "ct-C07FE2E9C1F4EDC961373E686DCF3405",
+      "slug": "manpower-chile-mecanico-lider-region-metropolitana-san-jose-de-maipo-cl-ct-c07fe",
+      "company": "Manpower Chile",
+      "title": "Mecánico Lider Región Metropolitana - San José de Maipo",
+      "source": "computrabajo",
+      "country": "CL",
+      "locationRaw": "R.Metropolitana, San José de Maipo",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-11-20",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-EE6B591092E8314961373E686DCF3405",
@@ -779,7 +948,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-24",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-2BF25358C6E239EA61373E686DCF3405",
@@ -792,7 +961,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-68EE723F4D18C49661373E686DCF3405",
@@ -805,20 +974,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-24",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-DA82DF1FB6A4D03061373E686DCF3405",
-      "slug": "logistica-hualpen-limitada-administrador-a-de-contrato-transporte-minera-quinta-",
-      "company": "LOGÍSTICA HUALPEN LIMITADA",
-      "title": "Administrador/a de Contrato (Transporte minera) / Quinta Region",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "Valparaíso, Valparaíso",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-11-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-1F856445FD262ED961373E686DCF3405",
@@ -831,7 +987,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-19",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-7E7CD5208B4B1BC561373E686DCF3405",
@@ -844,7 +1000,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-18",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-35B28E85C29FE24C61373E686DCF3405",
@@ -857,33 +1013,20 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
-      "id": "ct-207EE7FBCAD06AFE61373E686DCF3405",
-      "slug": "michael-page-ingeniero-de-procesos-senior-proyecto-sap-ingles-avanzado-cl-ct-207",
-      "company": "Michael Page",
-      "title": "Ingeniero de procesos Senior / Proyecto SAP (ingles avanzado)",
+      "id": "ct-6DE6C31EC3CB5F0961373E686DCF3405",
+      "slug": "xinerlink-operario-a-de-planta-7x7-requinoa-cl-ct-6de6c31ec3cb5f0961373",
+      "company": "XinerLink",
+      "title": "Operario/a de Planta 7x7 - Requinoa",
       "source": "computrabajo",
       "country": "CL",
-      "locationRaw": "R.Metropolitana, Santiago - Huechuraba",
+      "locationRaw": "Libertador B. O Higgins, Requínoa",
       "remote": false,
       "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-5E5E0C611759815061373E686DCF3405",
-      "slug": "psinet-tecnicos-especialistas-ups-cl-ct-5e5e0c611759815061373",
-      "company": "PSINet.",
-      "title": "Técnicos Especialistas - Ups",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "R.Metropolitana, Santiago - Estación Central",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-BA646E65D55D0CB561373E686DCF3405",
@@ -896,7 +1039,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-04",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-6FDC999F28DFF42361373E686DCF3405",
@@ -909,7 +1052,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-24",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-BC22EC3080A71A4861373E686DCF3405",
@@ -922,72 +1065,33 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-19",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
-      "id": "ct-0680D5CB2995188F61373E686DCF3405",
-      "slug": "newrest-chile-supervisor-de-casino-puerto-montt-cl-ct-0680d5cb2995188f61373",
+      "id": "ct-823D7228E606B0CB61373E686DCF3405",
+      "slug": "cygnus-analista-de-gestion-de-transporte-lampa-hibrido-cl-ct-823d7228e606b0cb613",
+      "company": "Cygnus",
+      "title": "Analista de Gestión de Transporte – Lampa ( Hibrido)",
+      "source": "computrabajo",
+      "country": "CL",
+      "locationRaw": "R.Metropolitana, Lampa",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "ct-64378BB030D8745C61373E686DCF3405",
+      "slug": "newrest-chile-sociologo-cl-ct-64378bb030d8745c61373",
       "company": "NEWREST CHILE",
-      "title": "Supervisor de Casino - Puerto Montt",
+      "title": "Sociólogo",
       "source": "computrabajo",
       "country": "CL",
-      "locationRaw": "Los Lagos, Puerto Montt",
+      "locationRaw": "R.Metropolitana, Santiago Centro",
       "remote": false,
       "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-B1873C9969FC585961373E686DCF3405",
-      "slug": "j-e-j-ingenieria-s-a-695-ingeniero-a-mecanico-a-mantenimiento-y-confiabilidad-sa",
-      "company": "J.E.J INGENIERIA S.A",
-      "title": "695 Ingeniero/a Mecánico/a Mantenimiento y Confiabilidad - Santiago 5x2",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "R.Metropolitana, Santiago - Las condes",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-5649BB18983B0B8461373E686DCF3405",
-      "slug": "j-e-j-ingenieria-s-a-695-ingeniero-a-electrico-a-mantenimiento-y-confiabilidad-s",
-      "company": "J.E.J INGENIERIA S.A",
-      "title": "695 ingeniero/a Eléctrico/a Mantenimiento y Confiabilidad - Santiago 5x2",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "R.Metropolitana, Santiago - Las condes",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-A7CAF95EEB771A0961373E686DCF3405",
-      "slug": "manpower-chile-especialista-tecnico-de-repuestos-industriales-rubro-energia-quin",
-      "company": "Manpower Chile",
-      "title": "Especialista Técnico de Repuestos Industriales, rubro energía - Quintero",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "Valparaíso, Quintero",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-11-29",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-BB81B7CE480D937761373E686DCF3405",
-      "slug": "geoblast-coordinador-relaciones-laborales-y-operaciones-cl-ct-bb81b7ce480d937761",
-      "company": "GEOBLAST",
-      "title": "Coordinador Relaciones Laborales y Operaciones",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "R.Metropolitana, Santiago - Providencia",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-13",
-      "lastSeenAt": "2026-12-14"
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-BF85CE8DEA22355461373E686DCF3405",
@@ -1000,7 +1104,20 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "ct-A7CAF95EEB771A0961373E686DCF3405",
+      "slug": "manpower-chile-especialista-tecnico-de-repuestos-industriales-rubro-energia-quin",
+      "company": "Manpower Chile",
+      "title": "Especialista Técnico de Repuestos Industriales, rubro energía - Quintero",
+      "source": "computrabajo",
+      "country": "CL",
+      "locationRaw": "Valparaíso, Quintero",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-11-29",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-0B03BE4221490B8E61373E686DCF3405",
@@ -1013,7 +1130,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-23",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-DF43A5159C73AF9B61373E686DCF3405",
@@ -1026,7 +1143,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-23",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-104010724F76537F61373E686DCF3405",
@@ -1039,7 +1156,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-29",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-94DE8592D7922E2161373E686DCF3405",
@@ -1052,7 +1169,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-11-29",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-34B4857FD8468CEA61373E686DCF3405",
@@ -1065,7 +1182,33 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "ct-9F656D18A45FB80D61373E686DCF3405",
+      "slug": "tu-colaborador-prevencionista-de-riesgos-mineria-telecomunicaciones-boleta-de-ho",
+      "company": "Tu Colaborador",
+      "title": "Prevencionista de Riesgos Minería, Telecomunicaciones(Boleta de Honorarios 10hrs semanales)",
+      "source": "computrabajo",
+      "country": "CL",
+      "locationRaw": "R.Metropolitana, Santiago Centro",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "ct-52C6C5A9B08ABF6261373E686DCF3405",
+      "slug": "people-go-jefe-comercial-cl-ct-52c6c5a9b08abf6261373",
+      "company": "People GO",
+      "title": "Jefe Comercial",
+      "source": "computrabajo",
+      "country": "CL",
+      "locationRaw": "R.Metropolitana, Santiago - Vitacura",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-8EB2ADB7EF1D537C61373E686DCF3405",
@@ -1078,46 +1221,33 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
-      "id": "ct-CEC190FCD53DAE1861373E686DCF3405",
-      "slug": "grupo-360-gerente-de-produccion-industria-metalmecanica-para-mineria-excluyente-",
-      "company": "GRUPO 360",
-      "title": "Gerente de Producción – Industria Metalmecánica para Minería - Excluyente experiencia en rubro",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "R.Metropolitana, Santiago - Quilicura",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-93747810DD43DB5161373E686DCF3405",
-      "slug": "fda-ingenieros-administrador-de-contratos-cl-ct-93747810dd43db5161373",
-      "company": "FDA INGENIEROS",
-      "title": "Administrador de Contratos",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "R.Metropolitana, Santiago - Providencia",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-F2947C04A24E5FA861373E686DCF3405",
-      "slug": "newrest-chile-electromecanico-a-de-equipos-gastronomicos-faena-minera-antofagast",
+      "id": "ct-4FF0878F8912838661373E686DCF3405",
+      "slug": "newrest-chile-maestro-electrico-turnos-10x10-faena-minera-centinela-cl-ct-4ff087",
       "company": "NEWREST CHILE",
-      "title": "Electromecánico/a de Equipos Gastronómicos - Faena Minera, Antofagasta turnos 10x10",
+      "title": "Maestro Electrico - Turnos 10x10 Faena Minera Centinela",
       "source": "computrabajo",
       "country": "CL",
       "locationRaw": "R.Metropolitana, Santiago - Vitacura",
       "remote": false,
       "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "ct-E4BFAFAAAF7BBABE61373E686DCF3405",
+      "slug": "xinerlink-electromecanico-mantenimiento-industrial-lun-a-vie-900-000-liq-licenci",
+      "company": "XinerLink",
+      "title": "Electromecánico / Mantenimiento Industrial / Lun a vie $900.000 liq/ Licencia SEC/ La reina - Rubro Biotecnología y Tecnología Minera",
+      "source": "computrabajo",
+      "country": "CL",
+      "locationRaw": "R.Metropolitana, Santiago - La Reina",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-642F1D5F23EC353A61373E686DCF3405",
@@ -1130,7 +1260,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-4AFADBB4476E319C61373E686DCF3405",
@@ -1143,7 +1273,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-10",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-6AE0F4A2A9ECAD1261373E686DCF3405",
@@ -1156,20 +1286,20 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
-      "id": "ct-406A114A3F3370E661373E686DCF3405",
-      "slug": "manpower-chile-inspector-de-repuestos-en-garantia-pudahuel-cl-ct-406a114a3f3370e",
-      "company": "Manpower Chile",
-      "title": "Inspector de Repuestos en Garantía - Pudahuel",
+      "id": "ct-2E7C53866D778E4561373E686DCF3405",
+      "slug": "michael-page-especialista-talent-acquisition-ingles-avanzado-proyecto-6-meses-cl",
+      "company": "Michael Page",
+      "title": "Especialista Talent Acquisition /Ingles Avanzado - Proyecto 6 meses",
       "source": "computrabajo",
       "country": "CL",
-      "locationRaw": "R.Metropolitana, Santiago - Pudahuel",
+      "locationRaw": "R.Metropolitana, Santiago - Las condes",
       "remote": false,
       "reason": "unverified-country",
-      "firstSeenAt": "2026-12-13",
-      "lastSeenAt": "2026-12-14"
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-69230BB37242302B61373E686DCF3405",
@@ -1182,7 +1312,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-2A7ECA86D9F4576961373E686DCF3405",
@@ -1195,7 +1325,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-8A3DA7246839F2B461373E686DCF3405",
@@ -1208,7 +1338,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-30CA4D9AD49CC4B361373E686DCF3405",
@@ -1221,7 +1351,20 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "ct-406A114A3F3370E661373E686DCF3405",
+      "slug": "manpower-chile-inspector-de-repuestos-en-garantia-pudahuel-cl-ct-406a114a3f3370e",
+      "company": "Manpower Chile",
+      "title": "Inspector de Repuestos en Garantía - Pudahuel",
+      "source": "computrabajo",
+      "country": "CL",
+      "locationRaw": "R.Metropolitana, Santiago - Pudahuel",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-13",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-EAB5B2FC13CF5A9461373E686DCF3405",
@@ -1234,20 +1377,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-13",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-705A65B6E15CF67861373E686DCF3405",
-      "slug": "atcom-contador-auditor-huechuraba-cl-ct-705a65b6e15cf67861373",
-      "company": "ATCOM",
-      "title": "Contador Auditor - Huechuraba",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "R.Metropolitana, Santiago - Huechuraba",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-6698BEEBC507BE6D61373E686DCF3405",
@@ -1260,7 +1390,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-6DAE2CB38E77533061373E686DCF3405",
@@ -1273,7 +1403,20 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "ct-705A65B6E15CF67861373E686DCF3405",
+      "slug": "atcom-contador-auditor-huechuraba-cl-ct-705a65b6e15cf67861373",
+      "company": "ATCOM",
+      "title": "Contador Auditor - Huechuraba",
+      "source": "computrabajo",
+      "country": "CL",
+      "locationRaw": "R.Metropolitana, Santiago - Huechuraba",
+      "remote": false,
+      "reason": "unverified-country",
+      "firstSeenAt": "2026-12-13",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-7AA0D633253B1B2361373E686DCF3405",
@@ -1286,7 +1429,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-34CCC3251A0FD6DF61373E686DCF3405",
@@ -1299,7 +1442,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-D8B318827FFE599161373E686DCF3405",
@@ -1312,7 +1455,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "ct-070BB573E5F8E53C61373E686DCF3405",
@@ -1325,20 +1468,7 @@
       "remote": false,
       "reason": "unverified-country",
       "firstSeenAt": "2026-12-13",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "ct-4854BD3182FFF59861373E686DCF3405",
-      "slug": "almar-water-servicios-latam-maestro-electromecanico-sec-b-servicio-dewatering-an",
-      "company": "Almar Water Servicios Latam",
-      "title": "Maestro Electromecánico SEC B /  Servicio Dewatering Anglo American  – Lo Barnechea",
-      "source": "computrabajo",
-      "country": "CL",
-      "locationRaw": "R.Metropolitana, Santiago - Lo Barnechea",
-      "remote": false,
-      "reason": "unverified-country",
-      "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     }
   ],
   "excluded": [
@@ -1352,7 +1482,7 @@
       "locationRaw": "Sweden - Remote",
       "reason": "unsupported-location:SE",
       "firstSeenAt": "2026-11-10",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "gh-koboldmetals-4678367005",
@@ -1364,7 +1494,7 @@
       "locationRaw": "Remote, United Kingdom",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-09-09",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "hr-6b11d492127b49c68223c4f4",
@@ -1376,7 +1506,7 @@
       "locationRaw": "Perito Moreno, Santa Cruz, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-12-04",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "csb-fortescue-1370307866",
@@ -1388,67 +1518,7 @@
       "locationRaw": "Kidlington, OXF",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-11-22",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "csb-fortescue-1370899266",
-      "slug": "fortescue-kidlington-senior-engineer-electrical-systems-oxf-global-csb-fortescue",
-      "company": "Fortescue",
-      "title": "Senior Engineer - Electrical Systems",
-      "source": "sapsf-csb",
-      "country": "GLOBAL",
-      "locationRaw": "Kidlington, OXF",
-      "reason": "unsupported-location:GB",
-      "firstSeenAt": "2026-11-26",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "csb-fortescue-1366568466",
-      "slug": "fortescue-kidlington-head-of-marketing-fortescue-zero-oxf-global-csb-fortescue-1",
-      "company": "Fortescue",
-      "title": "Head of Marketing - Fortescue Zero",
-      "source": "sapsf-csb",
-      "country": "GLOBAL",
-      "locationRaw": "Kidlington, OXF",
-      "reason": "unsupported-location:GB",
-      "firstSeenAt": "2026-11-23",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "csb-fortescue-1362556866",
-      "slug": "fortescue-kidlington-commercial-operations-bid-manager-oxf-global-csb-fortescue-",
-      "company": "Fortescue",
-      "title": "Commercial Operations / Bid Manager",
-      "source": "sapsf-csb",
-      "country": "GLOBAL",
-      "locationRaw": "Kidlington, OXF",
-      "reason": "unsupported-location:GB",
-      "firstSeenAt": "2026-11-12",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "csb-fortescue-1370237366",
-      "slug": "fortescue-kidlington-senior-c-amp-p-specialist-oxf-global-csb-fortescue-13702373",
-      "company": "Fortescue",
-      "title": "Senior C&P Specialist",
-      "source": "sapsf-csb",
-      "country": "GLOBAL",
-      "locationRaw": "Kidlington, OXF",
-      "reason": "unsupported-location:GB",
-      "firstSeenAt": "2026-11-11",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "csb-fortescue-1371014966",
-      "slug": "fortescue-kidlington-industrial-placement-282027-2028-29-motorsport-electrical-o",
-      "company": "Fortescue",
-      "title": "Industrial Placement (2027-2028) - Motorsport Electrical",
-      "source": "sapsf-csb",
-      "country": "GLOBAL",
-      "locationRaw": "Kidlington, OXF",
-      "reason": "unsupported-location:GB",
-      "firstSeenAt": "2026-11-28",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "csb-fortescue-1371564166",
@@ -1460,7 +1530,55 @@
       "locationRaw": "Libreville, 1",
       "reason": "unsupported-location:GA",
       "firstSeenAt": "2026-12-11",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "csb-fortescue-1370899266",
+      "slug": "fortescue-kidlington-senior-engineer-electrical-systems-oxf-global-csb-fortescue",
+      "company": "Fortescue",
+      "title": "Senior Engineer - Electrical Systems",
+      "source": "sapsf-csb",
+      "country": "GLOBAL",
+      "locationRaw": "Kidlington, OXF",
+      "reason": "unsupported-location:GB",
+      "firstSeenAt": "2026-11-26",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "csb-fortescue-1370237366",
+      "slug": "fortescue-kidlington-senior-c-amp-p-specialist-oxf-global-csb-fortescue-13702373",
+      "company": "Fortescue",
+      "title": "Senior C&P Specialist",
+      "source": "sapsf-csb",
+      "country": "GLOBAL",
+      "locationRaw": "Kidlington, OXF",
+      "reason": "unsupported-location:GB",
+      "firstSeenAt": "2026-11-11",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "csb-fortescue-1371014966",
+      "slug": "fortescue-kidlington-industrial-placement-282027-2028-29-motorsport-electrical-o",
+      "company": "Fortescue",
+      "title": "Industrial Placement (2027-2028) - Motorsport Electrical",
+      "source": "sapsf-csb",
+      "country": "GLOBAL",
+      "locationRaw": "Kidlington, OXF",
+      "reason": "unsupported-location:GB",
+      "firstSeenAt": "2026-11-28",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "csb-fortescue-1362556866",
+      "slug": "fortescue-kidlington-commercial-operations-bid-manager-oxf-global-csb-fortescue-",
+      "company": "Fortescue",
+      "title": "Commercial Operations / Bid Manager",
+      "source": "sapsf-csb",
+      "country": "GLOBAL",
+      "locationRaw": "Kidlington, OXF",
+      "reason": "unsupported-location:GB",
+      "firstSeenAt": "2026-11-12",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "csb-fortescue-1371300866",
@@ -1472,31 +1590,7 @@
       "locationRaw": "Kidlington, OXF",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-12-05",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "csb-fortescue-1370423766",
-      "slug": "fortescue-kidlington-chief-mechanic-jaguar-tcs-racing-oxf-global-csb-fortescue-1",
-      "company": "Fortescue",
-      "title": "Chief Mechanic - Jaguar TCS Racing",
-      "source": "sapsf-csb",
-      "country": "GLOBAL",
-      "locationRaw": "Kidlington, OXF",
-      "reason": "unsupported-location:GB",
-      "firstSeenAt": "2026-11-17",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "csb-fortescue-1370184366",
-      "slug": "fortescue-kidlington-principal-engineer-hardware-amp-software-oxf-global-csb-for",
-      "company": "Fortescue",
-      "title": "Principal Engineer - Hardware & Software",
-      "source": "sapsf-csb",
-      "country": "GLOBAL",
-      "locationRaw": "KIDLINGTON, OXF",
-      "reason": "unsupported-location:GB",
-      "firstSeenAt": "2026-11-11",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "csb-fortescue-1371007166",
@@ -1508,7 +1602,19 @@
       "locationRaw": "Kidlington, OXF",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-11-27",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "csb-fortescue-1366568466",
+      "slug": "fortescue-kidlington-head-of-marketing-fortescue-zero-oxf-global-csb-fortescue-1",
+      "company": "Fortescue",
+      "title": "Head of Marketing - Fortescue Zero",
+      "source": "sapsf-csb",
+      "country": "GLOBAL",
+      "locationRaw": "Kidlington, OXF",
+      "reason": "unsupported-location:GB",
+      "firstSeenAt": "2026-11-23",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "csb-fortescue-1368251166",
@@ -1520,7 +1626,55 @@
       "locationRaw": "Casablanca, CAS",
       "reason": "unsupported-location:MA",
       "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "csb-fortescue-1370184366",
+      "slug": "fortescue-kidlington-principal-engineer-hardware-amp-software-oxf-global-csb-for",
+      "company": "Fortescue",
+      "title": "Principal Engineer - Hardware & Software",
+      "source": "sapsf-csb",
+      "country": "GLOBAL",
+      "locationRaw": "KIDLINGTON, OXF",
+      "reason": "unsupported-location:GB",
+      "firstSeenAt": "2026-11-11",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "csb-fortescue-1370423766",
+      "slug": "fortescue-kidlington-chief-mechanic-jaguar-tcs-racing-oxf-global-csb-fortescue-1",
+      "company": "Fortescue",
+      "title": "Chief Mechanic - Jaguar TCS Racing",
+      "source": "sapsf-csb",
+      "country": "GLOBAL",
+      "locationRaw": "Kidlington, OXF",
+      "reason": "unsupported-location:GB",
+      "firstSeenAt": "2026-11-17",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "orc-1001-243472",
+      "slug": "barrick-gold-surveyor-community-land-access-survey-global-orc-1001-243472",
+      "company": "Barrick Gold",
+      "title": "Surveyor - Community Land Access Survey",
+      "source": "oracle-hcm",
+      "country": "GLOBAL",
+      "locationRaw": "Porgera, Enga, Papua New Guinea",
+      "reason": "unsupported-location:PG",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "orc-1001-243613",
+      "slug": "barrick-gold-senior-learning-development-officer-technology-global-orc-1001-2436",
+      "company": "Barrick Gold",
+      "title": "Senior Learning & Development Officer - Technology",
+      "source": "oracle-hcm",
+      "country": "GLOBAL",
+      "locationRaw": "Shinyanga, Tanzania, United Republic of",
+      "reason": "unsupported-location:TZ",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-239932",
@@ -1532,7 +1686,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243147",
@@ -1544,7 +1698,7 @@
       "locationRaw": "Tarime, Mara Region, Tanzania, United Republic of",
       "reason": "unsupported-location:TZ",
       "firstSeenAt": "2026-12-10",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243222",
@@ -1556,19 +1710,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-12-10",
-      "lastSeenAt": "2026-12-14"
-    },
-    {
-      "id": "orc-1001-243429",
-      "slug": "barrick-gold-superintendent-ug-mobile-fleet-global-orc-1001-243429",
-      "company": "Barrick Gold",
-      "title": "Superintendent - UG Mobile Fleet",
-      "source": "oracle-hcm",
-      "country": "GLOBAL",
-      "locationRaw": "Tarime, Mara Region, Tanzania, United Republic of",
-      "reason": "unsupported-location:TZ",
-      "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243477",
@@ -1580,7 +1722,7 @@
       "locationRaw": "Tarime, Mara Region, Tanzania, United Republic of",
       "reason": "unsupported-location:TZ",
       "firstSeenAt": "2026-12-08",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240636",
@@ -1592,7 +1734,7 @@
       "locationRaw": "Porgera, Enga, Papua New Guinea",
       "reason": "unsupported-location:PG",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-241944",
@@ -1604,7 +1746,7 @@
       "locationRaw": "Porgera, Enga, Papua New Guinea",
       "reason": "unsupported-location:PG",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243428",
@@ -1616,7 +1758,19 @@
       "locationRaw": "Tarime, Mara Region, Tanzania, United Republic of",
       "reason": "unsupported-location:TZ",
       "firstSeenAt": "2026-12-04",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "orc-1001-243429",
+      "slug": "barrick-gold-superintendent-ug-mobile-fleet-global-orc-1001-243429",
+      "company": "Barrick Gold",
+      "title": "Superintendent - UG Mobile Fleet",
+      "source": "oracle-hcm",
+      "country": "GLOBAL",
+      "locationRaw": "Tarime, Mara Region, Tanzania, United Republic of",
+      "reason": "unsupported-location:TZ",
+      "firstSeenAt": "2026-12-07",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-236636",
@@ -1628,7 +1782,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-236815",
@@ -1640,7 +1794,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-237000",
@@ -1652,7 +1806,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-237052",
@@ -1664,7 +1818,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-237235",
@@ -1676,7 +1830,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-237236",
@@ -1688,7 +1842,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-237236",
@@ -1700,7 +1854,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-237238",
@@ -1712,7 +1866,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-237237",
@@ -1724,7 +1878,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-237694",
@@ -1736,7 +1890,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-237731",
@@ -1748,7 +1902,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-237872",
@@ -1760,7 +1914,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-237901",
@@ -1772,7 +1926,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-238084",
@@ -1784,7 +1938,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-238672",
@@ -1796,7 +1950,7 @@
       "locationRaw": "Iglesia, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-238670",
@@ -1808,7 +1962,7 @@
       "locationRaw": "Iglesia, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-238686",
@@ -1820,7 +1974,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-238685",
@@ -1832,7 +1986,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-238696",
@@ -1844,7 +1998,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-238724",
@@ -1856,7 +2010,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-238946",
@@ -1868,7 +2022,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-239233",
@@ -1880,7 +2034,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-239366",
@@ -1892,7 +2046,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-239935",
@@ -1904,7 +2058,7 @@
       "locationRaw": "Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240014",
@@ -1916,7 +2070,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240013",
@@ -1928,7 +2082,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240039",
@@ -1940,7 +2094,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240073",
@@ -1952,7 +2106,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240354",
@@ -1964,7 +2118,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240362",
@@ -1976,7 +2130,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240508",
@@ -1988,7 +2142,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240545",
@@ -2000,7 +2154,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240544",
@@ -2012,7 +2166,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240586",
@@ -2024,7 +2178,7 @@
       "locationRaw": "San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240597",
@@ -2036,7 +2190,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240743",
@@ -2048,7 +2202,7 @@
       "locationRaw": "San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240754",
@@ -2060,7 +2214,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240756",
@@ -2072,7 +2226,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240803",
@@ -2084,7 +2238,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240804",
@@ -2096,7 +2250,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240901",
@@ -2108,7 +2262,7 @@
       "locationRaw": "San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-240915",
@@ -2120,7 +2274,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-241293",
@@ -2132,7 +2286,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-241292",
@@ -2144,7 +2298,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-241291",
@@ -2156,7 +2310,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-241301",
@@ -2168,7 +2322,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-241427",
@@ -2180,7 +2334,7 @@
       "locationRaw": "San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-241457",
@@ -2192,7 +2346,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-241461",
@@ -2204,7 +2358,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-241928",
@@ -2216,7 +2370,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-20",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-241927",
@@ -2228,7 +2382,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-20",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-241960",
@@ -2240,7 +2394,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-242478",
@@ -2252,7 +2406,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-11-05",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-242497",
@@ -2264,7 +2418,7 @@
       "locationRaw": "Port Moresby, National Capital District, Papua New Guinea",
       "reason": "unsupported-location:PG",
       "firstSeenAt": "2026-09-24",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-242944",
@@ -2276,7 +2430,7 @@
       "locationRaw": "Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-10-31",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243009",
@@ -2288,7 +2442,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-11-18",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243089",
@@ -2300,7 +2454,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-11-17",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243087",
@@ -2312,7 +2466,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-11-18",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243090",
@@ -2324,7 +2478,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-11-17",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243091",
@@ -2336,7 +2490,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-11-17",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243088",
@@ -2348,7 +2502,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-11-18",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243099",
@@ -2360,7 +2514,7 @@
       "locationRaw": "Porgera, Enga, Papua New Guinea",
       "reason": "unsupported-location:PG",
       "firstSeenAt": "2026-11-06",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243111",
@@ -2372,7 +2526,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-11-18",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243112",
@@ -2384,7 +2538,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-11-18",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243107",
@@ -2396,7 +2550,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-11-18",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243121",
@@ -2408,7 +2562,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-11-18",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "orc-1001-243146",
@@ -2420,7 +2574,7 @@
       "locationRaw": "Veladero, San Juan, Argentina",
       "reason": "unsupported-location:AR",
       "firstSeenAt": "2026-11-18",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "cm-288240",
@@ -2432,7 +2586,7 @@
       "locationRaw": "Leeds, England, GB",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-09-23",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "cm-290344",
@@ -2444,7 +2598,7 @@
       "locationRaw": "Shanghai, Shanghai, CN",
       "reason": "unsupported-location:CN",
       "firstSeenAt": "2026-10-15",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "cm-290543",
@@ -2456,7 +2610,7 @@
       "locationRaw": "Leeds, England, GB",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-10-15",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "cm-290544",
@@ -2468,7 +2622,7 @@
       "locationRaw": "Leeds, England, GB",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-10-15",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "cm-290545",
@@ -2480,7 +2634,43 @@
       "locationRaw": "Leeds, England, GB",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-10-15",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-295394",
+      "slug": "emcd-product-manager-mining-products-global-295394",
+      "company": "EMCD",
+      "title": "Product Manager (Mining Products)",
+      "source": "jobiqo",
+      "country": "GLOBAL",
+      "locationRaw": "London, England, GB",
+      "reason": "unsupported-location:GB",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "cm-298366",
+      "slug": "marsh-mclennan-senior-mining-amp-metals-broker-global-298366",
+      "company": "Marsh McLennan",
+      "title": "Senior Mining &amp; Metals Broker",
+      "source": "jobiqo",
+      "country": "GLOBAL",
+      "locationRaw": "London, England, GB",
+      "reason": "unsupported-location:GB",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
+    },
+    {
+      "id": "sr-744000167156825",
+      "slug": "anglo-american-de-beers-group-principal-sustainability-12-month-ftc-global-sr-74",
+      "company": "Anglo American / De Beers Group",
+      "title": "Principal - Sustainability (12 month FTC)",
+      "source": "smartrecruiters",
+      "country": "GLOBAL",
+      "locationRaw": "London, , United Kingdom",
+      "reason": "unsupported-location:GB",
+      "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "sr-744000166997479",
@@ -2492,7 +2682,7 @@
       "locationRaw": "London, , United Kingdom",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "sr-744000166996180",
@@ -2504,7 +2694,7 @@
       "locationRaw": "London, , United Kingdom",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "sr-744000166997219",
@@ -2516,7 +2706,7 @@
       "locationRaw": "London, , United Kingdom",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "sr-744000166982044",
@@ -2528,7 +2718,7 @@
       "locationRaw": "Whitby, , United Kingdom",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "sr-744000166452627",
@@ -2540,7 +2730,7 @@
       "locationRaw": "London, , United Kingdom",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-12-10",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "sr-744000166420635",
@@ -2552,7 +2742,7 @@
       "locationRaw": "Whitby, North Yorkshire, United Kingdom",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-12-10",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "sr-744000166006208",
@@ -2564,7 +2754,7 @@
       "locationRaw": "Maidenhead, , United Kingdom",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-12-08",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "sr-744000165990574",
@@ -2576,7 +2766,7 @@
       "locationRaw": "London, , United Kingdom",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-12-08",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "sr-744000165741719",
@@ -2588,7 +2778,7 @@
       "locationRaw": "Whitby, , United Kingdom",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "sr-744000164369746",
@@ -2600,7 +2790,7 @@
       "locationRaw": "London, , United Kingdom",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-12-01",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "sr-744000164368344",
@@ -2612,7 +2802,7 @@
       "locationRaw": "London, , United Kingdom",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-12-01",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "sr-744000164032830",
@@ -2624,7 +2814,7 @@
       "locationRaw": "Didcot, , United Kingdom",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-11-27",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     },
     {
       "id": "sr-744000146946929",
@@ -2636,7 +2826,7 @@
       "locationRaw": "London, , United Kingdom",
       "reason": "unsupported-location:GB",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-14"
+      "lastSeenAt": "2026-12-16"
     }
   ]
 }
