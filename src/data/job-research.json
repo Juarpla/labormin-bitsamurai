@@ -11,11 +11,16 @@
       ]
     },
     "pe:antamina": {
-      "checkedAt": "2026-11-14",
+      "checkedAt": "2026-12-16",
       "facts": [
         {
-          "text": "Antamina produce concentrados de cobre y zinc, entre otros metales. Su mina está en San Marcos, provincia de Huari, y su puerto de embarque Punta Lobitos está en Huarmey.",
-          "label": "Perfil de Antamina",
+          "text": "La mina está ubicada en el distrito de San Marcos, provincia de Huari en la Región Ancash, a 200 km. de la ciudad de Huaraz y a una altitud promedio de 4,300 msnm.",
+          "label": "antamina.com",
+          "url": "https://www.antamina.com/quienes-somos/"
+        },
+        {
+          "text": "Además, también contamos con el puerto de embarque Punta Lobitos, ubicado en la provincia costera de Huarmey.",
+          "label": "antamina.com",
           "url": "https://www.antamina.com/quienes-somos/"
         }
       ]
@@ -129,9 +134,14 @@
     }
   },
   "attempts": {
-    "companies:pe:minera chinalco peru": "2026-12-08T15:52:11.847Z",
-    "companies:pe:southern copper": "2026-12-08T15:52:11.847Z",
-    "companies:pe:minera chinalco": "2026-12-09T18:20:39.596Z",
-    "companies:pe:southern peru copper corporation": "2026-12-09T18:20:39.596Z"
+    "companies:pe:minera chinalco peru": "2026-12-16T00:47:33.309Z",
+    "companies:pe:minera chinalco": "2026-12-16T00:47:33.309Z",
+    "companies:pe:volcan compania minera": "2026-12-16T00:47:33.309Z",
+    "companies:pe:minera bateas": "2026-12-16T00:47:33.309Z",
+    "companies:pe:compania de minas buenaventura": "2026-12-16T00:47:33.309Z",
+    "companies:pe:hochschild": "2026-12-16T00:47:33.309Z",
+    "companies:pe:antamina": "2026-12-16T00:47:33.309Z",
+    "companies:pe:minsur": "2026-12-16T00:47:33.309Z",
+    "companies:pe:compania minera antamina": "2026-12-16T00:47:33.309Z"
   }
 }
