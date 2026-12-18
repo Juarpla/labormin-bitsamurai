@@ -25046,43 +25046,51 @@
   },
   "ct-5CB06311F3CD39E161373E686DCF3405": {
     "semantic": {
-      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.4199,
-      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.3918,
-      "capacita-t/excel-basico": 0.3559,
-      "capacita-t/excel-basico-2": 0.3559,
-      "capacita-t/excel-intermedio": 0.3511,
-      "capacita-t/excel-intermedio-2": 0.3511,
-      "capacita-t/excel-intermedio-aimara": 0.3443,
-      "capacita-t/excel-basico-aimara": 0.3383,
-      "capacita-t/excel-basico-quechua": 0.3318,
-      "capacita-t/excel-intermedio-quechua": 0.3156,
-      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.3073,
-      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.3023
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.4128,
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.3841,
+      "capacita-t/excel-basico": 0.3497,
+      "capacita-t/excel-basico-2": 0.3497,
+      "capacita-t/excel-intermedio": 0.337,
+      "capacita-t/excel-intermedio-2": 0.337,
+      "capacita-t/excel-basico-quechua": 0.3277,
+      "capacita-t/excel-intermedio-aimara": 0.3273,
+      "capacita-t/excel-basico-aimara": 0.3249,
+      "capacita-t/excel-intermedio-quechua": 0.3062,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.3039,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.3036
     },
-    "semanticSignature": "f51797f647022417ed69edd0cf059554cf202345a8c7536f49da9e12730573ae",
-    "generatedAt": "2026-12-16T00:45:38.320Z",
-    "analysisSignature": "f51797f647022417ed69edd0cf059554cf202345a8c7536f49da9e12730573ae",
+    "semanticSignature": "62c431636433049c3c850b678cd340d0ebba7ccdf4250660e4b1608678535b4a",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "62c431636433049c3c850b678cd340d0ebba7ccdf4250660e4b1608678535b4a",
     "analysis": {
       "role": [
         {
-          "evidence": "Ejecutar pruebas funcionales, de regresión y de aceptación",
-          "advice": "Prepara un flujo de trabajo para documentar cómo verificarás un caso de prueba en el ERP MYCAL, registrando pasos, datos esperados y observados. Entregable: una hoja de control de pruebas con columnas para defectos detectados y su prioridad asignada, lista para revisión por tu supervisor."
+          "evidence": "Reproducir y documentar errores, registrando los pasos, resultados esperados y observados, evidencias y prioridad",
+          "advice": "Practica la redacción de un ticket de defecto completo. La evidencia documentada permite al equipo de desarrollo reproducir la falla exacta y priorizar la corrección sin requerir datos adicionales."
         }
       ],
       "skills": [
         {
-          "evidence": "Fundamentos de programación web (HTML, CSS y JavaScript)",
-          "advice": "Practica creando un script básico en JavaScript que valide un campo de formulario web y reporte el error en consola. Entrega un repositorio simple con el código y una nota explicativa sobre cómo aplicaste la lógica de validación para asegurar la calidad funcional."
+          "evidence": "Conocimientos básicos de QA funcional, casos de prueba, reporte de defectos y validación de datos",
+          "advice": "Estudia la estructura de casos de prueba y crea un ejercicio simulado de validación de datos en hojas de cálculo. Tu objetivo es acreditar la habilidad de detectar discrepancias entre lo esperado y lo observado."
+        },
+        {
+          "evidence": "Manejo de Excel a nivel básico o intermedio y familiaridad con aplicaciones web",
+          "advice": "Desarrolla una plantilla de control de incidencias en Excel. Este entregable te permite practicar la organización de la información y documentar el estado de las pruebas de forma clara y trazable."
         }
       ],
       "experience": [
         {
-          "evidence": "Experiencia de 3 a 6 meses en pruebas de software",
-          "advice": "Realiza un ejercicio académico donde documentes el ciclo de vida de un defecto en un proyecto de software universitario. Presenta el reporte final como evidencia de tu capacidad para registrar pasos, capturar resultados y priorizar incidencias bajo supervisión docente."
+          "evidence": "Experiencia de 3 a 6 meses en pruebas de software, soporte funcional, proyectos de software o automatización (deseable)",
+          "advice": "Registra en tu currículum proyectos académicos donde hayas colaborado en la verificación de funcionalidades web o el soporte de usuarios. Esta evidencia demuestra la aptitud para el seguimiento de incidencias."
+        },
+        {
+          "evidence": "Cursos de QA, testing, programación o automatización (deseable)",
+          "advice": "Menciona en tu perfil los estudios de testing realizados y las constancias obtenidas. Esto sirve para evidenciar la formación formal en metodologías de calidad que complementa tu experiencia práctica."
         }
       ],
-      "company": "Investiga qué es el ERP MYCAL y cómo se vincula a la transformación de minerales del grupo M & H, para formular una pregunta técnica sobre los módulos específicos donde aplicarás las pruebas de regresión durante tu práctica.",
-      "visit": "Consultar al equipo de selección sobre las unidades operativas a las que se viajará y qué tipo de soporte especializado recibirás al escalar incidencias en la plataforma digital."
+      "company": null,
+      "visit": "Pregunta cómo se gestiona el traslado y el registro de horas para los desplazamientos a las unidades operativas que exige el aviso de disponibilidad."
     }
   },
   "ct-7090F95FF20F557161373E686DCF3405": {
@@ -25548,41 +25556,49 @@
   },
   "ct-63D42B0D99AEDF4D61373E686DCF3405": {
     "semantic": {
-      "capacita-t/gestion-y-analisis-de-datos": 0.5067,
-      "capacita-t/introduccion-al-power-bi": 0.4548,
-      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.4185,
-      "capacita-t/analisis-de-datos-con-power-bi": 0.4175,
-      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.3879,
-      "capacita-t/excel-intermedio": 0.3414,
-      "capacita-t/excel-intermedio-2": 0.3414,
-      "capacita-t/excel-basico": 0.3318,
-      "capacita-t/excel-basico-2": 0.3318,
-      "capacita-t/excel-intermedio-aimara": 0.3215,
-      "capacita-t/excel-basico-aimara": 0.3073,
-      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.2966,
-      "capacita-t/excel-basico-quechua": 0.2954,
-      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.2948,
-      "capacita-t/excel-intermedio-quechua": 0.2766
+      "capacita-t/gestion-y-analisis-de-datos": 0.4961,
+      "capacita-t/introduccion-al-power-bi": 0.4556,
+      "capacita-t/analisis-de-datos-con-power-bi": 0.4172,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.4137,
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.3787,
+      "capacita-t/excel-intermedio": 0.3322,
+      "capacita-t/excel-intermedio-2": 0.3322,
+      "capacita-t/excel-basico": 0.3279,
+      "capacita-t/excel-basico-2": 0.3279,
+      "capacita-t/excel-intermedio-aimara": 0.3104,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.3043,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.3033,
+      "capacita-t/excel-basico-aimara": 0.297,
+      "capacita-t/excel-basico-quechua": 0.2953,
+      "capacita-t/excel-intermedio-quechua": 0.2728
     },
-    "semanticSignature": "b0ba937994c5c8533f3b8af7acdb1e38b6b71c880415bc2cff9ec41b0850894c",
-    "generatedAt": "2026-12-16T00:45:38.320Z",
-    "analysisSignature": "b0ba937994c5c8533f3b8af7acdb1e38b6b71c880415bc2cff9ec41b0850894c",
+    "semanticSignature": "105ea0bf08f0e721000782d4f9343e85164304a52f05d91f315a505d65b36a1c",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "105ea0bf08f0e721000782d4f9343e85164304a52f05d91f315a505d65b36a1c",
     "analysis": {
       "role": [],
       "skills": [
         {
-          "evidence": "scripts y flujos de automatización",
-          "advice": "Practica crear un script en Python que conecte una API REST simulada con datos en SQL, documentando los pasos de validación para demostrar capacidad de integración en entornos controlados."
+          "evidence": "Python, SQL, APIs y webhooks",
+          "advice": "Practica conectando dos aplicaciones mediante APIs REST usando Python y SQL en un entorno local para generar un reporte que valide la sincronización de datos entre sistemas."
+        },
+        {
+          "evidence": "herramientas y APIs de inteligencia artificial",
+          "advice": "Aplica un modelo de IA para clasificar documentos o generar resúmenes de registros de sistema, documentando el flujo y los resultados obtenidos en un repositorio de pruebas."
         }
       ],
       "experience": [
         {
-          "evidence": "3 a 6 meses en automatización",
-          "advice": "Realiza un proyecto académico supervisado donde desarrolles un flujo de datos automatizado, documentando tu rol específico y los resultados técnicos obtenidos para acreditar la experiencia solicitada."
+          "evidence": "proyectos con Python e IA (deseable)",
+          "advice": "Desarrolla un proyecto académico o personal de automatización con Python e IA y documenta el proceso para acreditar el desarrollo de scripts y flujos de integración de datos."
+        },
+        {
+          "evidence": "pruebas funcionales, despliegue y mantenimiento",
+          "advice": "Participa en tareas iniciales supervisadas de pruebas funcionales sobre portales internos o herramientas digitales, registrando evidencias de fallos y proponiendo mejoras para el equipo de TI."
         }
       ],
-      "company": "Investiga el rol de M&H Group en servicios operativos para minería y construcción para preparar preguntas sobre cómo la automatización impacta la eficiencia en sus plantas, según lo descrito en el anuncio.",
-      "visit": "Consulta sobre el proceso de selección para practicantes en Surco, Lima, y si la empresa facilita el transporte o cubre costos de traslado entre la sede central y las unidades operativas durante los viajes."
+      "company": "Investiga los servicios operativos para los sectores minero, cementero y construcción que ofrece M & H Group para preparar una pregunta sobre cómo la automatización apoya la optimización de procesos en esas unidades operativas.",
+      "visit": "Consulta a selección sobre los viajes a las diferentes unidades operativas, el régimen de trabajo presencial en Surco y el apoyo institucional para el traslado a las sedes de planta."
     }
   },
   "hr-6b201dd353199cb5de1bf3a0": {
@@ -25612,7 +25628,42 @@
       "cetpro-santa-rosa-de-lima-junin/electricidad-y-electronica": 0.4061
     },
     "semanticSignature": "79898246cc2b7986350d5814dd93998d4a7fa84ea061013ba943de9a86bdc64e",
-    "generatedAt": "2026-12-16T00:45:38.320Z"
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "79898246cc2b7986350d5814dd93998d4a7fa84ea061013ba943de9a86bdc64e",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Elaborar, aprobar y actualizar los criterios de diseño, los planos eléctricos",
+          "advice": "Preparar un ejemplo de cómo se revisa un plano eléctrico contra especificaciones técnicas para documentar coherencia técnica antes de su aprobación en fase de detalle."
+        },
+        {
+          "evidence": "Efectuar un control de gastos y costos de las actividades",
+          "advice": "Explicar cómo se verifica la ejecución presupuestal contra el plan inicial para tomar decisiones de ajuste de alcance o cronograma sin desviación del costo final."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Conocimiento en AUTOCAD a nivel intermedio",
+          "advice": "Realizar un ejercicio de modelado 2D de un esquema eléctrico simple para practicar la generación de planos revisables y verificar dominios de capas y simbología estándar."
+        },
+        {
+          "evidence": "MS PROJECT a nivel intermedio",
+          "advice": "Crear un cronograma simulado de 10 tareas para practicar la crítica del camino y exportar vistas de progreso que muestren desviaciones de plazo para reporte a gestión."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia en diseño, supervisión y control de presa de relaves",
+          "advice": "Buscar voluntariado o mentoría en proyectos hidráulicos para obtener referencia en supervisión de obra y documentar el cumplimiento de especificaciones en informes técnicos."
+        },
+        {
+          "evidence": "Titulado y Colegiado (Indispensable)",
+          "advice": "Verificar el estado de la colegiatura y preparar el carné vigente junto al título para presentar evidencia formal de la habilitación requerida para el ejercicio profesional."
+        }
+      ],
+      "company": "Investigar el alcance del proyecto Mejora del Sistema de Relaves en Morococha y preguntar en la entrevista cómo se integra la ingeniería eléctrica con la gestión de contratistas en esa operación específica.",
+      "visit": "Consultar el régimen de trabajo y la logística de traslado a la unidad minera Toromocho, verificando quién gestiona el alojamiento y el transporte desde la sede de Nueva Morococha."
+    }
   },
   "ct-C5B9CFB0B4FB0B6E61373E686DCF3405": {
     "semantic": {
@@ -25641,7 +25692,38 @@
       "cetpro-santa-rosa-de-lima-junin/electricidad-y-electronica": 0.4237
     },
     "semanticSignature": "3eb5b9fa1e2f806c3c74846804041201a3a83627b82d43a59f9b2285df47a441",
-    "generatedAt": "2026-12-16T00:45:38.320Z"
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "3eb5b9fa1e2f806c3c74846804041201a3a83627b82d43a59f9b2285df47a441",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Diagnosticar y reparar sistemas eléctricos y electrónicos de vehículos y maquinaria pesada",
+          "advice": "Al diagnosticar fallas, verifica la continuidad de circuitos y el estado de sensores. Esa medición respalda la decisión de reemplazar o calibrar componentes para evitar paradas no programadas de la maquinaria pesada."
+        },
+        {
+          "evidence": "Mantener registros técnicos actualizados de las reparaciones, mantenimientos e intervenciones realizadas",
+          "advice": "Documentar cada intervención permite comparar intervenciones previas y evaluar tendencias de desgaste. Esto ayuda a planificar el mantenimiento correctivo y a justificar la inversión en repuestos ante el equipo de mantenimiento."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Ejecutar mantenimientos preventivos y correctivos a los componentes eléctricos",
+          "advice": "Estudia las guías de manufactura de motores y tableros para entender los parámetros de prueba. Practica simulando fallas en bancos de prueba o maquetas para documentar tus hallazgos y preparar informes técnicos."
+        },
+        {
+          "evidence": "Cumplir con normas de seguridad laboral y protocolos técnicos",
+          "advice": "Revisa los protocolos de bloqueo y etiquetado (Lockout/Tagout) y verifica los EPIs requeridos. Elabora un manual personal de verificaciones de seguridad para demostrar tu compromiso con la prevención de riesgos eléctricos."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia mínima de 2 años en el puesto",
+          "advice": "Si tienes menos de dos años, destaca prácticas supervisadas en talleres o plantas donde hayas asistido en reparaciones de vehículos industriales. Acredita tu capacidad técnica mediante certificados de cursos o portafolios de trabajos académicos."
+        }
+      ],
+      "company": "Investiga el alcance de P.A. PERÚ S.A.C. en infraestructura eléctrica y minera para diseñar preguntas sobre sus estándares de mantenimiento. Analiza cómo sus servicios de telecomunicaciones y gas natural se integran con las operaciones de maquinaria pesada que exige el puesto técnico.",
+      "visit": "Consulta con el equipo de selección si el trabajo en Lurín incluye traslados a otras operaciones o si el horario de sábados requiere presencia constante en el taller para respaldar la operatividad del parque vehicular."
+    }
   },
   "ct-C75C744561D86AA161373E686DCF3405": {
     "semantic": {
@@ -25659,7 +25741,29 @@
       "capacita-t/excel-basico-aimara": 0.3145
     },
     "semanticSignature": "2b14ebca6023381cbd17d62f80c927f93c481255509cf2743a49e0d9cc77ff44",
-    "generatedAt": "2026-12-16T00:45:38.320Z"
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "2b14ebca6023381cbd17d62f80c927f93c481255509cf2743a49e0d9cc77ff44",
+    "analysis": {
+      "role": [],
+      "skills": [
+        {
+          "evidence": "prospección, negociación y cierre",
+          "advice": "Practica un ciclo de venta en un sector industrial simulado, documentando el contacto inicial, la necesidad detectada y el acuerdo final para evidenciar dominio del proceso."
+        },
+        {
+          "evidence": "seguimiento a las oportunidades",
+          "advice": "Configura un tablero de seguimiento en una hoja de cálculo para registrar el estado de cada cliente, lo que permite comparar el avance de los proyectos y anticipar riesgos de incumplimiento."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia de 2 años",
+          "advice": "Si no alcanzas el tiempo, realiza prácticas supervisadas o voluntariados en ventas donde se registre tu actividad bajo la guía de un supervisor para acreditar la participación real."
+        }
+      ],
+      "company": "Investiga cómo la empresa articula la instalación técnica con la gestión comercial, para formular una pregunta sobre los tiempos de respuesta del área técnica ante los pedidos de campo.",
+      "visit": "Pregunta a selección cuál es el porcentaje de días en campo versus oficina y cómo se resuelven las traslaciones entre los sitios de trabajo."
+    }
   },
   "ct-458360C82523CF2C61373E686DCF3405": {
     "semantic": {
@@ -27207,47 +27311,42 @@
   },
   "ct-AA794A6F78ED962561373E686DCF3405": {
     "semantic": {
-      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.3867,
-      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.3622,
-      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.3432,
-      "capacita-t/excel-basico": 0.337,
-      "capacita-t/excel-basico-2": 0.337,
-      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.3366,
-      "capacita-t/excel-intermedio": 0.3255,
-      "capacita-t/excel-intermedio-2": 0.3255,
-      "capacita-t/excel-intermedio-aimara": 0.3012,
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.3732,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.3311,
+      "capacita-t/excel-intermedio": 0.3057,
+      "capacita-t/excel-intermedio-2": 0.3057,
+      "capacita-t/excel-basico": 0.3032,
+      "capacita-t/excel-basico-2": 0.3032,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.2999,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.2987,
       "capacita-t/excel-basico-quechua": 0.2949,
-      "capacita-t/excel-basico-aimara": 0.291,
-      "capacita-t/excel-intermedio-quechua": 0.2712
+      "capacita-t/excel-intermedio-aimara": 0.2869,
+      "capacita-t/excel-basico-aimara": 0.2725,
+      "capacita-t/excel-intermedio-quechua": 0.2672
     },
-    "semanticSignature": "591d067812b0962174b1bba0392587ad87bb2ef095ee234956e63641bb3529c2",
-    "generatedAt": "2026-12-17T11:28:53.171Z",
-    "analysisSignature": "591d067812b0962174b1bba0392587ad87bb2ef095ee234956e63641bb3529c2",
+    "semanticSignature": "8d768af26f0839aea64386f893c04da72b04706962f6fd8f6a215f53aa5f2b20",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "8d768af26f0839aea64386f893c04da72b04706962f6fd8f6a215f53aa5f2b20",
     "analysis": {
       "role": [
         {
-          "evidence": "controlando rutas, tiempos de tránsito",
-          "advice": "En la práctica, esta tarea permite verificar la desviación entre la ruta planificada y la recorrida por la unidad. Su resultado técnico es la identificación de incidencias que justifican retrasos en el servicio y documentan las causas para el control interno."
+          "evidence": "asignando las unidades y conductores adecuados",
+          "advice": "En la práctica, esta tarea implica cruzar la capacidad de la flota con el peso y volumen de la carga para decidir qué camión y conductor se asignan. El resultado técnico es un plan de despacho que evita sobrecargas y garantiza que el servicio cumpla las normativas de seguridad."
+        },
+        {
+          "evidence": "seguimiento y monitoreo de las unidades",
+          "advice": "Esta función permite verificar en tiempo real la ubicación de la flota mediante GPS. El resultado es la capacidad de detectar desviaciones de ruta o retrasos para intervenir y documentar las incidencias antes de que afecten la entrega."
         }
       ],
       "skills": [
         {
           "evidence": "Manejo de Excel a nivel intermedio o avanzado",
-          "advice": "Practica creando tablas dinámicas que resuman gastos operativos y tiempos de tránsito. El entregable es un cuadro de control actualizado que permite comparar costos por servicio contra el presupuesto establecido."
-        },
-        {
-          "evidence": "plataformas GPS, seguimiento de unidades",
-          "advice": "Aprende a configurar alertas de desviación en un sistema GPS básico. El entregable es un informe de incidencias que registra las variaciones de ruta detectadas durante un recorrido simulado."
+          "advice": "Practica crear modelos de cálculo de costos por kilómetro y tablas de control de flota. Entregable: una hoja de cálculo que consolide viáticos y compare gastos presupuestados contra reales."
         }
       ],
-      "experience": [
-        {
-          "evidence": "homologaciones, autorizaciones, pases de ingreso",
-          "advice": "Busca un voluntariado en logística para gestionar permisos de acceso a una instalación. El objetivo es acreditar cómo se coordinan los requisitos de seguridad y documentación ante la autoridad competente para habilitar el ingreso."
-        }
-      ],
-      "company": "Investiga el portafolio de servicios de TRANSPORTES KALA S.A.C. en transporte de carga general y sobredimensionada. Prepara una pregunta sobre cómo coordinan la planificación con los requerimientos de seguridad en mina para asegurar la correcta ejecución de los servicios.",
-      "visit": "Pregunte a selección qué operación o sede específica se realiza el trabajo, cuál es el régimen laboral aplicable y quién cubre los costos de traslado y viáticos durante los viajes operativos."
+      "experience": [],
+      "company": "Investiga el portafolio de servicios de TRANSPORTES KALA S.A.C. y su relación con el sector minero en Arequipa. Prepara una pregunta sobre cómo gestionan los permisos de ingreso a mina para una operación específica de carga sobredimensionada.",
+      "visit": "Pregunta a selección si el puesto requiere presencia física en las operaciones de mina o si se trabaja centralmente en la oficina de Arequipa, y confirma el alcance geográfico de los traslados operativos necesarios."
     }
   },
   "ct-996D025EA5C13B6261373E686DCF3405": {
@@ -28263,5 +28362,1057 @@
     },
     "semanticSignature": "55995e7e19a47e102987859dedc283caa76b9e785c4b204ea1a3cec8ac7f8b90",
     "generatedAt": "2026-12-17T11:28:53.171Z"
+  },
+  "csb-compania-de--1332707662": {
+    "semantic": {},
+    "semanticSignature": "cb24c14eab5d06235a03ef10ba5326a70cf3bfea994c1d9ed0b210886daad8ea",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "cb24c14eab5d06235a03ef10ba5326a70cf3bfea994c1d9ed0b210886daad8ea",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Revisión, aprobación y seguimiento de la documentación técnica",
+          "advice": "Describe cómo verificas que los cálculos de ingeniería cumplan con las especificaciones del proyecto, lo que respalda la decisión de aprobar el avance y evitar retrabajos en etapas posteriores."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Manejo de ingeniería y diseños en proyectos multidisciplinario",
+          "advice": "Practica el uso de software de modelado 3D para integrar diseños estructurales y eléctricos en un modelo único, generando un informe de interferencias para validación."
+        },
+        {
+          "evidence": "capacidad de lograr certificaciones del AACEi, PMI",
+          "advice": "Estudia los marcos metodológicos de gestión de proyectos y aplica una técnica de estimación de costos en un caso de estudio, documentando el proceso y los supuestos utilizados."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Definición de proyectos y soporte en la elaboración de Project Charter",
+          "advice": "Busca oportunidades de voluntariado en entidades de desarrollo donde elabores memorias de proyecto breves, para acreditar la capacidad de definir alcance y entregables sin contar con experiencia laboral previa."
+        }
+      ],
+      "company": "Investiga las operaciones de oro y plata de la red corporativa en Lima y regiones, y prepara una pregunta sobre cómo la jefatura de proyectos coordina la revisión técnica de los estudios de ingeniería multidisciplinarios en el portafolio actual.",
+      "visit": "Consulta al área de selección en qué operación específica de la red asignará las tareas de desarrollo y cuál es el procedimiento de traslado desde la oficina principal de Lima hacia la sede de trabajo."
+    }
+  },
+  "csb-compania-de--1339166462": {
+    "semantic": {},
+    "semanticSignature": "b1186691caa4846b1c01b6bd82d11c2a411bfdab5d81c477068da1524a4adffa",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "tipId": "role",
+    "questionIds": [
+      "placement",
+      "salary-missing"
+    ],
+    "trainingIds": [
+      "universidad-nacional-de-huancavelica",
+      "castrovirreyna",
+      "lircay",
+      "cetpro-iv-centenario-huancavelica"
+    ],
+    "opportunityIds": [],
+    "careerSignature": "3dc25026fe46f9f4016c251514273236b471f520be8d1d7f231cae6f51bbbcc0",
+    "analysisSignature": "b1186691caa4846b1c01b6bd82d11c2a411bfdab5d81c477068da1524a4adffa",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Controlar el acceso de usuarios",
+          "advice": "Verifica el estado de permisos de usuarios y generas un registro de auditoría. Esto respalda la decisión de revocar o mantener el acceso a la planoteca."
+        },
+        {
+          "evidence": "Digitalizar los mapeos de las labores",
+          "advice": "Conviertes datos de campo en capas geográficas vectoriales. El resultado técnico es un plano digitalizado que permite comparar la proyección actual con la obra real."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Técnico en Geología",
+          "advice": "Repasa la interpretación de secciones transversales y perfiles de túneles. Practica digitalizando un mapeo de ejemplo para documentar la transformación de datos brutos en planos."
+        },
+        {
+          "evidence": "Ofimática",
+          "advice": "Domina la gestión de archivos y plantillas de CAD. Crea un manual de estilo local para mantener la coherencia visual en los esquemas de exploración."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "En cargos similares",
+          "advice": "Participa en voluntariados de digitalización de datos geográficos locales. Documenta un caso de estudio donde hayas administrado permisos de acceso a una base de datos."
+        }
+      ],
+      "company": "Investiga cómo el Comité de Auditoría supervisa la actividad y revisa las seis ubicaciones de oro y plata. Prepara una pregunta sobre cómo se integra la información de exploración en la planificación general de la empresa.",
+      "visit": "Pregunta qué procedimiento siguen para coordinar los avances con las jefaturas de Exploraciones y cómo gestionan el traslado o el acceso a las zonas de trabajo."
+    }
+  },
+  "ct-DDCA3CB4A4EFCF9461373E686DCF3405": {
+    "semantic": {
+      "capacita-t/logistica-de-un-restaurante": 0.4237,
+      "universidad-nacional-daniel-alcides-carrion/administracion": 0.4152,
+      "capacita-t/logistica-360-claves-para-una-gestion-moderna-y-eficiente": 0.4018,
+      "jovenes-productivos/almacen-despacho-y-reposicion-de-mercaderia": 0.3717,
+      "cetpro-virgen-de-las-mercedes-tacna/logistica-y-manualidades": 0.3515,
+      "cetpro-cesar-vallejo-ucayali/logistica-y-almacenes": 0.3224,
+      "cetpro-juana-iris-cuadros-rivera-lima/logistica-y-almacenes": 0.3224,
+      "cetpro-r-f-s-de-yugoslavia-ancash/logistica-y-almacenes": 0.3224
+    },
+    "semanticSignature": "c4b09d057d248029b323930b22d882a839ab83864203d72b2219f0fdf9c00fd2",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "c4b09d057d248029b323930b22d882a839ab83864203d72b2219f0fdf9c00fd2",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "desconche de vajilla y menajería",
+          "advice": "Ejecuta el retiro de restos de comida antes del lavado. Esta acción verifica la eficiencia del proceso de limpieza y respalda la decisión de iniciar el ciclo de desinfección para cumplir normas de seguridad."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Buenas Prácticas de Manufactura",
+          "advice": "Estudia las pautas de higiene en cocina. Realiza un voluntariado supervisado en un comedor escolar para registrar la correcta manipulación de utensilios y demostrar tu capacidad de adaptación a normas de salud."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Mínimo 3 meses de experiencia",
+          "advice": "No puedes sustituir los tres meses requeridos con cursos. Busca trabajo inicial supervisado en cafeterías o comedores de tu zona en Lima para acumular esa experiencia real en el lavado de vajilla."
+        },
+        {
+          "evidence": "Trabajo en equipo",
+          "advice": "Participa en un proyecto escolar de organización de eventos donde coordines la limpieza posterior. Esto te permite acreditar tu capacidad de trabajar bajo presión y apoyar la línea de servicio cuando sea necesario."
+        }
+      ],
+      "company": "Investiga cómo Sodexo estructura sus servicios de alimentación en Perú. Prepara una pregunta sobre cómo el equipo en Cusco se coordina con la base de Lima para mantener los estándares de higiene durante los turnos del régimen 21x14.",
+      "visit": "Pregunta a selección cuál es el proceso de traslado desde Lima a Cusco, quién gestiona el hospedaje inicial y cómo se coordinan los reportes de incidencias de seguridad en el campamento minero."
+    }
+  },
+  "ct-67621035A19967C461373E686DCF3405": {
+    "semantic": {
+      "jovenes-productivos/almacen-despacho-y-reposicion-de-mercaderia": 0.5494,
+      "universidad-nacional-daniel-alcides-carrion/administracion": 0.522,
+      "cetpro-cesar-vallejo-ucayali/logistica-y-almacenes": 0.5146,
+      "cetpro-juana-iris-cuadros-rivera-lima/logistica-y-almacenes": 0.5146,
+      "cetpro-r-f-s-de-yugoslavia-ancash/logistica-y-almacenes": 0.5146,
+      "capacita-t/logistica-de-un-restaurante": 0.4836,
+      "cetpro-virgen-de-las-mercedes-tacna/logistica-y-manualidades": 0.4651,
+      "capacita-t/excel-intermedio-aimara": 0.4405,
+      "capacita-t/excel-intermedio": 0.4321,
+      "capacita-t/excel-intermedio-2": 0.4321,
+      "capacita-t/logistica-360-claves-para-una-gestion-moderna-y-eficiente": 0.4223,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.4206,
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.4105,
+      "capacita-t/excel-basico": 0.4069,
+      "capacita-t/excel-basico-2": 0.4069,
+      "capacita-t/excel-basico-aimara": 0.4029,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.3879,
+      "capacita-t/excel-intermedio-quechua": 0.382,
+      "capacita-t/excel-basico-quechua": 0.3777,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.3775
+    },
+    "semanticSignature": "8820d7e1854a8f1698b7deabb7db6bebbb002daeefcfbcd3c699d165c320f302",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "tipId": "role",
+    "questionIds": [
+      "logistics-tasks",
+      "placement"
+    ],
+    "trainingIds": [
+      "cetpro-naciones-unidas-callao"
+    ],
+    "opportunityIds": [
+      "ct-AD66C1ADC456E1C061373E686DCF3405",
+      "ct-EBE9E097E3A9800761373E686DCF3405"
+    ],
+    "careerSignature": "e7b819ea5f3243c503d1fc7dcc2c71c6c813b9f009343608a59a3987961e4abf",
+    "analysisSignature": "8820d7e1854a8f1698b7deabb7db6bebbb002daeefcfbcd3c699d165c320f302",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Apoyar en inventarios y control de stock.",
+          "advice": "En la práctica, esta tarea sirve para cuadrar la cantidad de mercadería existente contra los registros. El resultado técnico es un listado de discrepancias que permite tomar la decisión de corregir el sistema o reabastecer el material crítico."
+        },
+        {
+          "evidence": "Verificar productos según los requerimientos del cliente.",
+          "advice": "Esta acción evalúa si la mercadería cumple con las especificaciones exigidas antes del despacho. Documenta las condiciones del producto y respalda la decisión de aceptar la entrega o generar un reclamo ante el proveedor."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Manejo de office intermedio",
+          "advice": "Crea una planilla de control de entradas y salidas de materiales usando fórmulas básicas de suma y búsqueda. Practica construyendo reportes de stock que muestren niveles mínimos y máximos para justificar pedidos."
+        },
+        {
+          "evidence": "Deseable conocimiento en SAP",
+          "advice": "Realiza un ejercicio simulado documentando el flujo de recepción de un material en un formato similar a una orden de compra. Describe paso a paso cómo registrarías la verificación y el almacenamiento sin sustituir la experiencia real."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Recepcionar, verificar y almacenar mercadería",
+          "advice": "Realiza un ejercicio simulado listando los puntos de verificación de un paquete ficticio contra una guía de remisión. Presenta este documento como entregable para demostrar tu capacidad de identificación y registro de la información."
+        }
+      ],
+      "company": "Investiga los 12 países y 95 sedes donde opera Ransa para preparar una pregunta sobre cómo coordinan la logística de almacén en Callao con las demás sucursales de la región.",
+      "visit": "Pregunta a selección en qué turno fijo laboras y si el acceso al almacén del Callao requiere una pre-inspección de seguridad antes de tu primer día."
+    }
+  },
+  "ct-8F2D89A11447FB1861373E686DCF3405": {
+    "semantic": {},
+    "semanticSignature": "57625e404c98e46f89de64799c00b479985544a5d0d14e3b64d5fdf333a85b54",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "57625e404c98e46f89de64799c00b479985544a5d0d14e3b64d5fdf333a85b54",
+    "analysis": {
+      "role": [],
+      "skills": [],
+      "experience": [],
+      "company": "Investiga el régimen 14x7 y los servicios de alimentación, alojamiento y transporte mencionados en el anuncio. Usa estos datos para formular una pregunta sobre la logística diaria en el campamento minero de Cerro de Pasco.",
+      "visit": "Pregunta por el punto exacto de embarque y el proveedor del transporte en Cerro de Pasco antes de trasladarte a la entrevista."
+    }
+  },
+  "ct-BA459FE3F3664DB361373E686DCF3405": {
+    "semantic": {},
+    "semanticSignature": "5a34bd623dca9a5305f622699010b3da02446b4f2bde721a6fe173a6e215984a",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "5a34bd623dca9a5305f622699010b3da02446b4f2bde721a6fe173a6e215984a",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Supervisar la correcta ejecución de las actividades de control",
+          "advice": "Prepara un ejemplo donde verifiques un parámetro en campo y documentes si el resultado cumple la especificación para aprobar o detener una etapa."
+        },
+        {
+          "evidence": "Gestionar la identificación, seguimiento y cierre de no conformidades",
+          "advice": "Explica cómo registras una observación, asignas la acción correctiva y validas el cierre para demostrar el control del riesgo técnico asociado."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Revisar y validar protocolos, registros de inspección",
+          "advice": "Practica el análisis de fichas de inspección en ejercicios académicos para identificar datos incompletos o inconsistentes con los criterios de calidad."
+        },
+        {
+          "evidence": "Supervisar la trazabilidad de materiales, equipos y componentes",
+          "advice": "Desarrolla una bitácora de simulación donde registres el origen, destino y estado de componentes para garantizar la trazabilidad documental."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "4 5 años de experiencia en posiciones de Ingeniero o Supervisor",
+          "advice": "Organiza tus logros en proyectos reales para evidenciar la supervisión de equipos y el manejo de sistemas de gestión durante tus periodos laborales."
+        },
+        {
+          "evidence": "Especialización en Gestión de Calidad, QA/QC o Sistemas Integrados de Gestión",
+          "advice": "Si no tienes el diplomado, describe tareas supervisadas en tus empleos previos donde apliques normas ISO para acreditar la competencia técnica requerida."
+        }
+      ],
+      "company": "Investiga el tamaño de la operación en Perú y los sectores donde EQUANS opera para formular una pregunta sobre cómo se integran los equipos locales en los estándares globales de calidad del grupo.",
+      "visit": "Consulta a selección qué proyecto específico cubre esta vacante, cómo se coordina el traslado desde Lima y qué documentación deben llevar al inicio del régimen 14x7."
+    }
+  },
+  "ct-7410983210623F2B61373E686DCF3405": {
+    "semantic": {
+      "capacita-t/recursos-humanos-en-epocas-de-transformacion-digital": 0.4523
+    },
+    "semanticSignature": "f6feb26958883c9564aed0ee05a0c78e62bd43c4c328daec7fe97f52885e8a5a",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "f6feb26958883c9564aed0ee05a0c78e62bd43c4c328daec7fe97f52885e8a5a",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Controlar el avance físico y económico",
+          "advice": "Prepara un ejemplo de cómo mediste desviaciones de costo o cronograma en una obra, indicando qué indicadores usaste y qué decisiones de realineación tomastese basadas en esos datos."
+        },
+        {
+          "evidence": "Supervisar el cumplimiento de los procedimientos técnicos",
+          "advice": "Describe cómo verificaste el cumplimiento de estándares de calidad en campo y qué acciones correctivas documentaste para prevenir reincidencias en actividades críticas del proyecto."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Diplomado en Gestión de Proyectos",
+          "advice": "Practica la elaboración de cronogramas Gantt y planos de flujo de trabajo en software de gestión, documentando lecciones aprendidas en un informe técnico breve para mostrar dominio de herramientas de planificación."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "5 años de experiencia como Residente",
+          "advice": "Enumera en tu CV los años exactos donde actuaste como ingeniero residente en líneas de alta tensión, detallando el valor contractual y el alcance físico de cada proyecto para acreditar la trayectoria requerida."
+        },
+        {
+          "evidence": "ejecución de proyectos mineros",
+          "advice": "Documenta tu participación en proyectos del sector minero especificando tu rol supervisor, los riesgos SSOMA gestionados y los hitos de avance validados por la supervisión, distinguiendo tu aporte del equipo completo."
+        }
+      ],
+      "company": "Investiga qué significa el Sello de Empresa Segura y Libre de Violencia mencionado en el aviso, y prepara una pregunta sobre cómo Equans aplica este compromiso de inclusión y diversidad en sus procesos de reclutamiento y operación diaria.",
+      "visit": "Pregunta a selección si el traslado al lugar de trabajo bajo el régimen 14x7 está cubierto por la empresa o si el candidato debe gestionar su logística, y aclara el punto exacto de encuentro o recepción si aplica."
+    }
+  },
+  "ct-08824CDCF4087C6D61373E686DCF3405": {
+    "semantic": {
+      "narciso-villanueva/explotacion-minera": 0.5527,
+      "chalhuahuacho/explotacion-minera": 0.5417,
+      "universidad-nacional-de-san-antonio-abad-del-cusco/ingenieria-geologica": 0.5242,
+      "universidad-nacional-mayor-de-san-marcos/ingenieria-geologica": 0.5205,
+      "universidad-nacional-ciro-alegria/ingenieria-de-minas-y-maquinaria-pesada": 0.464,
+      "pontificia-universidad-catolica-del-peru/ingenieria-de-minas": 0.4302,
+      "universidad-catolica-de-santa-maria/ingenieria-de-minas": 0.4302,
+      "universidad-catolica-de-trujillo-benedicto-xvi/ingenieria-de-minas": 0.4302,
+      "universidad-continental/ingenieria-de-minas": 0.4302,
+      "universidad-nacional-daniel-alcides-carrion/ingenieria-de-minas": 0.4302,
+      "universidad-nacional-de-huancavelica/ingenieria-de-minas": 0.4302,
+      "universidad-nacional-de-ingenieria/ingenieria-de-minas": 0.4302,
+      "universidad-nacional-de-moquegua/ingenieria-de-minas": 0.4302,
+      "universidad-nacional-de-piura/ingenieria-de-minas": 0.4302,
+      "universidad-nacional-de-san-agustin/ingenieria-de-minas": 0.4302,
+      "universidad-nacional-de-san-antonio-abad-del-cusco/ingenieria-de-minas": 0.4302,
+      "universidad-nacional-de-san-cristobal-de-huamanga/ingenieria-de-minas": 0.4302,
+      "universidad-nacional-de-trujillo/ingenieria-de-minas": 0.4302,
+      "universidad-nacional-del-altiplano/ingenieria-de-minas": 0.4302,
+      "universidad-nacional-del-centro-del-peru/ingenieria-de-minas": 0.4302,
+      "universidad-nacional-jorge-basadre-grohmann/ingenieria-de-minas": 0.4302,
+      "universidad-nacional-mayor-de-san-marcos/ingenieria-de-minas": 0.4302,
+      "universidad-nacional-micaela-bastidas-de-apurimac/ingenieria-de-minas": 0.4302,
+      "universidad-nacional-san-luis-gonzaga/ingenieria-de-minas": 0.4302
+    },
+    "semanticSignature": "056a07585eac9bb791c5b75848b6e938d66bf9b74d38e838108214a8d8a7d043",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "056a07585eac9bb791c5b75848b6e938d66bf9b74d38e838108214a8d8a7d043",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Captar nuevos clientes",
+          "advice": "Describe cómo identificas prospectos mineros para evaluar su compatibilidad con el producto y preparar una propuesta técnica."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Habilidades de negociación",
+          "advice": "Practica simulacros de cierre en ventas B2B documentando objeciones y acuerdos alcanzados en un portafolio comercial."
+        },
+        {
+          "evidence": "Enfoque a resultados",
+          "advice": "Crea un tablero personal para medir conversión de prospectos a clientes y documentar los indicadores clave del proceso."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "sector minero o industrial",
+          "advice": "Busca voluntariado en ferias industriales o pasantías en proveedores de maquinaria para acumular contacto real con operadores."
+        },
+        {
+          "evidence": "3 años de experiencia",
+          "advice": "Acredita tus años de experiencia profesional con certificados de empleo o contratos que demuestren continuidad en el sector."
+        }
+      ],
+      "company": "Investiga la especialización de NGI Consultores en soluciones técnicas para minería para preparar una pregunta sobre cómo se gestiona la cartera de clientes actuales.",
+      "visit": "Pregunta a selección si el puesto implica permanencia en la sede de Puente Piedra o si requiere desplazamientos a otras operaciones durante los viajes comerciales."
+    }
+  },
+  "ct-EF05DA304722AFDE61373E686DCF3405": {
+    "semantic": {},
+    "semanticSignature": "243bec54d2773e45666a8a473fdfa3f0c582ef49a7e37321bc7bfa753d72e39f",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "tipId": "role",
+    "questionIds": [
+      "placement",
+      "salary-missing"
+    ],
+    "trainingIds": [
+      "cetpro-cristo-rey-lambayeque"
+    ],
+    "opportunityIds": [],
+    "careerSignature": "cb6d4d875f46bc478a472df4c91d311751b4331cc885ce6faf1048f1a18d9461",
+    "analysisSignature": "243bec54d2773e45666a8a473fdfa3f0c582ef49a7e37321bc7bfa753d72e39f",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Identificar y captar nuevas oportunidades de negocio en el segmento empresarial.",
+          "advice": "Describe cómo mapeas necesidades de protección y propusiste una solución que cubrió el riesgo específico, documentando el acuerdo final."
+        },
+        {
+          "evidence": "Prospectar empresas de diferentes sectores y desarrollar una cartera de clientes.",
+          "advice": "Explica tu proceso para filtrar prospectos viables y construir la base de contactos, mostrando el resultado de conversión en clientes activos."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Habilidades de comunicación, negociación y orientación a resultados.",
+          "advice": "Practica negociaciones simuladas documentando el punto de conflicto y el acuerdo alcanzado, para demostrar capacidad de cierre."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia en ventas, desarrollo de negocios o gestión comercial B2B.",
+          "advice": "Acredita tu trayectoria con ejemplos de cierres comerciales B2B, indicando el valor de la venta y el sector específico atendido."
+        }
+      ],
+      "company": "Investiga el portafolio de productos aseguradores y la estructura de comisiones sin tope, para preguntar cómo se evalúa el desempeño comercial tras el tercer mes.",
+      "visit": "Pregunta a selección sobre el alcance geográfico exacto de la prospección inicial y quién cubre los gastos de traslado para las visitas empresariales."
+    }
+  },
+  "ct-93D35A8BE8A07D8061373E686DCF3405": {
+    "semantic": {},
+    "semanticSignature": "a7b973c455de71d5ed806fdf4d238df5b19d5134f1efe22f686e55b9d103f642",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "a7b973c455de71d5ed806fdf4d238df5b19d5134f1efe22f686e55b9d103f642",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Prospectar y captar nuevas empresas",
+          "advice": "Simula el contacto inicial con una empresa ficticia del sector industrial para documentar cómo identificarías necesidades de protección empresarial sin asumir resultados concretos."
+        },
+        {
+          "evidence": "gestionar negociaciones hasta concretar ventas",
+          "advice": "Ejercita una negociación de venta B2B registrando las objeciones planteadas y la justificación técnica de la propuesta para evaluar la capacidad de cierre del trato."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Manejo de cartera de clientes",
+          "advice": "Organiza un archivo digital con perfiles de clientes corporativos para practicar la segmentación por sectores y mantener la trazabilidad de cada interacción realizada."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "experiencia comercial en seguros",
+          "advice": "Voluntariado en campañas de difusión de seguros básicos para acreditar interacción real con clientes y familiarizarse con la terminología técnica del sector asegurador."
+        },
+        {
+          "evidence": "ventas corporativas, B2B o servicios",
+          "advice": "Participa en ferias o tareas iniciales supervisadas de venta de servicios a empresas para demostrar capacidad de prospección y gestión de cartera empresarial."
+        }
+      ],
+      "company": "Investiga el portafolio de soluciones de protección empresarial de MAPFRE y su presencia en el sector industrial para preparar una pregunta sobre cómo se integra tu prospección en la estrategia comercial del grupo.",
+      "visit": "Consulta con selección el régimen de trabajo presencial durante los primeros tres meses, el detalle de la subvención inicial y cómo se articula el pase a modalidad híbrida a partir del cuarto mes."
+    }
+  },
+  "ct-A1BEA5E8F6A8321C61373E686DCF3405": {
+    "semantic": {
+      "jose-carlos-mariategui/electronica-industrial": 0.6504,
+      "cetpro-juliaca/electronica-y-electricidad": 0.6068,
+      "cetpro-escuela-tecnica-paramonga-lima/electronica-industrial": 0.5696,
+      "cetpro-escuela-tecnica-paramonga-lima/electricidad-industrial": 0.5674,
+      "cetpro-escuela-tecnica-paramonga-lima/mecanica-de-mantenimiento": 0.5272,
+      "cetpro-acolla-junin/electricidad": 0.5044,
+      "cetpro-alejandro-taboada-piura/electricidad": 0.5044,
+      "cetpro-aucayo-loreto/electricidad": 0.5044,
+      "cetpro-buenos-aires-lima/electricidad": 0.5044,
+      "cetpro-cesar-vallejo-ucayali/electricidad": 0.5044,
+      "cetpro-chimbote-ancash/electricidad": 0.5044,
+      "cetpro-inca-garcilaso-de-la-vega-huanuco/electricidad": 0.5044,
+      "cetpro-indiana-loreto/electricidad": 0.5044,
+      "cetpro-jose-antonio-encinas-franco-lima/electricidad": 0.5044,
+      "cetpro-juan-pablo-mori-del-aguila-san-martin/electricidad": 0.5044,
+      "cetpro-kotosh-huanuco/electricidad": 0.5044,
+      "cetpro-naciones-unidas-callao/electricidad": 0.5044,
+      "cetpro-nuestra-sra-de-fatima-arequipa/electricidad": 0.5044,
+      "cetpro-pedro-ronceros-calderon-ica/electricidad": 0.5044,
+      "cetpro-san-jeronimo-cusco/electricidad": 0.5044,
+      "cetpro-santa-clotilde-loreto/electricidad": 0.5044,
+      "cetpro-ventanilla-callao/electricidad": 0.5044,
+      "cetpro-victor-bustamante-gamboa-huancavelica/electricidad": 0.5044,
+      "cetpro-yurimaguas-loreto/electricidad": 0.5044
+    },
+    "semanticSignature": "9aa39d141b980ed89a515e21e0c5be38c169762a349727f3dd02449d92778508",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "9aa39d141b980ed89a515e21e0c5be38c169762a349727f3dd02449d92778508",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "toma de muestras y medición de concentración con refractómetro",
+          "advice": "Usa el refractómetro para verificar la concentración exacta del fluido automotriz antes de cada turno. Esta medición permite documentar la conformidad del producto y detectar desviaciones que requieran ajuste inmediato en la máquina llenadora."
+        },
+        {
+          "evidence": "Armado y reparación de tableros de control con lógica cableada",
+          "advice": "Conecta y verifica relés, contactores y temporizadores para restaurar el funcionamiento de los tableros. Esta tarea permite comparar el esquema teórico con la instalación física y documentar la resolución de fallas en circuitos neumáticos."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "uso de multímetro y pinza amperimétrica",
+          "advice": "Practica la medición de corriente y voltaje en circuitos simulados de laboratorio. Documenta tus hallazgos en una ficha técnica para demostrar cómo identificas cortocircuitos o sobrecargas antes de intervenir en equipos industriales."
+        },
+        {
+          "evidence": "Lectura de planos eléctricos",
+          "advice": "Analiza diagramas unifilares reales para localizar componentes críticos. Realiza un ejercicio de trazo inverso desde el plano hasta el tablero en una maqueta para validar tu capacidad de interpretar esquemas complejos sin errores."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "mantenimiento eléctrico o electrónico industrial",
+          "advice": "Realiza prácticas supervisadas en talleres eléctricos industriales o colabora en voluntariado de reparación de maquinaria. Registra cada intervención en un bitácora para acreditar tu capacidad de diagnóstico y reparación en entornos productivos."
+        },
+        {
+          "evidence": "trabajo en campo",
+          "advice": "Simula desplazamientos a flotas de clientes para instalar dispensadores o equipos de telemetría. Documenta las condiciones de campo, el transporte de herramientas y la calibración remota para evidenciar tu adaptabilidad y disciplina operativa."
+        }
+      ],
+      "company": "Investiga la especialización de Wöhler en fluidos automotrices y su red de flotas de clientes en Lima. Prepara una pregunta sobre cómo el área de Automatización coordina las visitas técnicas en campo con la producción de la planta para asegurar la continuidad del servicio.",
+      "visit": "Consulta el alcance específico de los viajes eventuales a provincia y el régimen de trabajo para el periodo de prueba. Pregunta qué documentación técnica o reportes se esperan al inicio de cada jornada en campo para garantizar la trazabilidad de los equipos instalados."
+    }
+  },
+  "ct-A2AE1C5429B546BD61373E686DCF3405": {
+    "semantic": {
+      "chalhuahuacho/explotacion-minera": 0.5404,
+      "capacita-t/salud-y-seguridad-para-ambientes-de-trabajo-moderno": 0.5078,
+      "capacita-t/salud-y-seguridad-para-ambientes-de-trabajo-moderno-lengua-de-senas-peruana-lsp": 0.4479,
+      "universidad-nacional-de-ingenieria/ingenieria-de-higiene-y-seguridad-industrial": 0.3911
+    },
+    "semanticSignature": "47c2318478cf0b05b529ed99d792ed2bf8ef763eb2767d113d14f978a31055a1",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "47c2318478cf0b05b529ed99d792ed2bf8ef763eb2767d113d14f978a31055a1",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Verificar al inicio del turno los insumos, el funcionamiento de los equipos, el sistema informático y los ambientes de atención.",
+          "advice": "Realiza una revisión inicial de los insumos, equipos y sistemas informáticos antes de comenzar el turno, y documenta cualquier problema encontrado para su posterior solución."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Licenciado en Enfermería (titulado y habilitado)",
+          "advice": "Prepara un resumen de tu formación académica en enfermería, destacando los cursos y prácticas que hayas realizado durante tu carrera, y cómo estos te han preparado para el puesto."
+        },
+        {
+          "evidence": "Curso de PHTLS/BLS Vigente (Indispensable)",
+          "advice": "Obtén el certificado de tu curso de PHTLS/BLS y prepárate para explicar cómo este curso te ha preparado para manejar situaciones de emergencia en el entorno laboral."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Mínimo: 3 años de experiencia laboral",
+          "advice": "Busca oportunidades de trabajo en clínicas o centros de salud ocupacional, donde puedas ganar experiencia en la atención de pacientes en entornos mineros, y documenta tus responsabilidades y logros en cada puesto."
+        },
+        {
+          "evidence": "Conocimientos generales en seguridad y salud ocupacional",
+          "advice": "Participa en programas de capacitación en seguridad y salud ocupacional, y prepara ejemplos de situaciones en las que hayas aplicado estos conocimientos para prevenir accidentes o mejorar las condiciones de trabajo."
+        }
+      ],
+      "company": "Investiga si S.G NATCLAR SAC tiene una política de capacitación continua y cómo se evalúa el desempeño de los empleados en el puesto de enfermero asistencial y ocupacional.",
+      "visit": "Pregunta a selección si el puesto de enfermero asistencial y ocupacional en S.G NATCLAR SAC incluye capacitación en primeros auxilios y cómo se evalúa el desempeño de los empleados."
+    }
+  },
+  "ct-D897AB642D93EA2A61373E686DCF3405": {
+    "semantic": {
+      "chalhuahuacho/explotacion-minera": 0.5949,
+      "universidad-nacional-daniel-alcides-carrion/administracion": 0.586,
+      "capacita-t/salud-y-seguridad-para-ambientes-de-trabajo-moderno": 0.4937,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.4494,
+      "jovenes-productivos/almacen-despacho-y-reposicion-de-mercaderia": 0.447,
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.4382,
+      "capacita-t/introduccion-al-power-bi": 0.4306,
+      "capacita-t/logistica-de-un-restaurante": 0.4116,
+      "capacita-t/gestion-y-analisis-de-datos": 0.4084,
+      "capacita-t/logistica-360-claves-para-una-gestion-moderna-y-eficiente": 0.4047,
+      "capacita-t/excel-basico": 0.4038,
+      "capacita-t/excel-basico-2": 0.4038,
+      "capacita-t/analisis-de-datos-con-power-bi": 0.4003,
+      "universidad-nacional-de-ingenieria/ingenieria-de-higiene-y-seguridad-industrial": 0.3961,
+      "cetpro-escuela-tecnica-paramonga-lima/electricidad-industrial": 0.3758,
+      "capacita-t/excel-basico-aimara": 0.3754,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.3721,
+      "capacita-t/excel-intermedio": 0.3712,
+      "capacita-t/excel-intermedio-2": 0.3712,
+      "cetpro-cesar-vallejo-ucayali/logistica-y-almacenes": 0.3693,
+      "cetpro-juana-iris-cuadros-rivera-lima/logistica-y-almacenes": 0.3693,
+      "cetpro-r-f-s-de-yugoslavia-ancash/logistica-y-almacenes": 0.3693,
+      "capacita-t/salud-y-seguridad-para-ambientes-de-trabajo-moderno-lengua-de-senas-peruana-lsp": 0.3664,
+      "cetpro-virgen-de-las-mercedes-tacna/logistica-y-manualidades": 0.3627
+    },
+    "semanticSignature": "b79353a30c112eb94b0851329f757e902ba407824deb07c92bb7000b3ac784bb",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "b79353a30c112eb94b0851329f757e902ba407824deb07c92bb7000b3ac784bb",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Controlar los costos del proyecto",
+          "advice": "En la práctica, esta tarea implica comparar el presupuesto inicial contra los costos reales registrados. Sirve para detectar desviaciones tempranas y tomar decisiones de ajuste antes de que afecten el margen del proyecto."
+        },
+        {
+          "evidence": "Hacer seguimiento del avance físico y económico",
+          "advice": "Esto permite documentar el cumplimiento real frente a lo planificado usando la curva S y el valor ganado. Facilita la comparación de rendimiento y sustenta las valorizaciones mensuales ante el cliente."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Manejo avanzado de Primavera P6",
+          "advice": "Practica la actualización de cronogramas y cálculo de valor ganado en un proyecto simulado para dominar las relaciones y fechas críticas que exige la vacante."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia mínima de 3 años",
+          "advice": "Documenta tus 3 años en control de proyectos o planificación, destacando casos específicos donde hayas gestionado cronogramas y costos en sector minero o industrial para acreditar la vigencia."
+        }
+      ],
+      "company": "TRIZCON SAC es una empresa especializada en sistemas contra incendio. Investiga su portfolio de proyectos en Arequipa para preparar una pregunta sobre cómo aplican el control de costos en instalaciones de protección contra incendios.",
+      "visit": "Pregunta a selección sobre el régimen de rotación 2x1, la sede minera exacta donde se desarrollará el trabajo y quién cubre los traslados y hospedaje durante el turno."
+    }
+  },
+  "ct-099EE22AAEED927561373E686DCF3405": {
+    "semantic": {
+      "capacita-t/excel-intermedio": 0.3606,
+      "capacita-t/excel-intermedio-2": 0.3606,
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.3589,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.3545,
+      "capacita-t/excel-intermedio-aimara": 0.3398,
+      "capacita-t/excel-intermedio-quechua": 0.3291,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.3242,
+      "capacita-t/excel-basico": 0.3143,
+      "capacita-t/excel-basico-2": 0.3143,
+      "capacita-t/excel-basico-quechua": 0.3108,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.3026,
+      "capacita-t/excel-basico-aimara": 0.3014
+    },
+    "semanticSignature": "1d3c21adc422079441b705190632483bee9a63df6aacfcfd1e653fc84c386aa9",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "1d3c21adc422079441b705190632483bee9a63df6aacfcfd1e653fc84c386aa9",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Organizar y administrar la planoteca digital",
+          "advice": "Muestra un caso donde gestionaste versiones de planos para evitar la fabricación de piezas obsoletas y garantiza trazabilidad documental."
+        },
+        {
+          "evidence": "Validar la coherencia entre los diseños",
+          "advice": "Prepara un ejemplo de revisión técnica donde detectaste una discrepancia entre el diseño y la manufactura para prevenir errores de producción."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Dominio de Autodesk Inventor",
+          "advice": "Realiza un ejercicio académico de modelado 3D para generar un plano técnico con GD&T y practica la exportación de BOM como entregable verificable."
+        },
+        {
+          "evidence": "Excel a nivel avanzado",
+          "advice": "Crea una tabla dinámica para consolidar datos de una lista de materiales simulada y documenta cómo extraes información para el control de versiones."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia mínima de 3 años",
+          "advice": "Documenta tres años de labor supervisada en sector industrial o minero; si no tienes antigüedad, acredita proyectos formales de taller o prácticas."
+        }
+      ],
+      "company": "Investiga cómo B.A CONSULTING gestiona el control documental para preparar una pregunta sobre su método de trazabilidad de versiones en la planoteca digital.",
+      "visit": "Pregunta a selección qué equipo técnico o software específico utilizan en Trapiche y cómo se coordina la comunicación con las áreas de Producción y Calidad."
+    }
+  },
+  "ct-F04BD2FDFE2BC71A61373E686DCF3405": {
+    "semantic": {
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.424,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.418,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.4174,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.4141,
+      "capacita-t/excel-intermedio": 0.4123,
+      "capacita-t/excel-intermedio-2": 0.4123,
+      "capacita-t/excel-basico": 0.3869,
+      "capacita-t/excel-basico-2": 0.3869,
+      "capacita-t/excel-basico-quechua": 0.3818,
+      "capacita-t/excel-intermedio-quechua": 0.3782,
+      "capacita-t/excel-intermedio-aimara": 0.3688,
+      "capacita-t/excel-basico-aimara": 0.3429
+    },
+    "semanticSignature": "f307b5529f86dc3b709698dfd8cdd64479d58828c13ea1d8106f6ca879df85ec",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "f307b5529f86dc3b709698dfd8cdd64479d58828c13ea1d8106f6ca879df85ec",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "seguimiento y control de las actividades de ingeniería",
+          "advice": "Verificar el avance de tareas en planta para validar el cumplimiento de especificaciones y respaldar decisiones operativas con datos medibles."
+        },
+        {
+          "evidence": "elaboración y actualización de documentación técnica",
+          "advice": "Registrar y revisar fichas técnicas para asegurar trazabilidad y facilitar la auditoría de procesos de fabricación y calidad."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Manejo de Microsoft Office a nivel básico",
+          "advice": "Practica tablas dinámicas en Excel para consolidar datos operativos y entrega un reporte de indicadores gestionados mediante plantillas."
+        },
+        {
+          "evidence": "Conocimientos básicos de procesos industriales y manufactura",
+          "advice": "Estudia diagramas de flujo de procesos productivos y elabora un modelo simulado de mejora en un proyecto académico supervisado."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Egresado universitario de Ingeniería Mecánica o Ingeniería Mecatrónica",
+          "advice": "Acredita tu grado o título vigente y completa un módulo de seguridad industrial para demostrar aptitud básica en entornos de planta."
+        },
+        {
+          "evidence": "seguimiento de los procesos de fabricación",
+          "advice": "Realiza una pasantía inicial en un taller de manufactura para registrar parámetros de producción y documentar hallazgos en informes técnicos."
+        }
+      ],
+      "company": "Investiga si T&T Ingeniería y Construcción S.A. mantiene convenios activos con universidades para prácticas, ya que el anuncio menciona una línea de carrera y planilla de practicante.",
+      "visit": "Pregunta a selección qué tipo de documentación técnica requiere revisar y cuál es el flujo de aprobación de informes técnicos antes de iniciar la práctica."
+    }
+  },
+  "sr-744000167751217": {
+    "semantic": {
+      "universidad-nacional-daniel-alcides-carrion/administracion": 0.48,
+      "jovenes-productivos/almacen-despacho-y-reposicion-de-mercaderia": 0.4669,
+      "capacita-t/logistica-360-claves-para-una-gestion-moderna-y-eficiente": 0.3785,
+      "capacita-t/logistica-de-un-restaurante": 0.3777,
+      "cetpro-cesar-vallejo-ucayali/logistica-y-almacenes": 0.377,
+      "cetpro-juana-iris-cuadros-rivera-lima/logistica-y-almacenes": 0.377,
+      "cetpro-r-f-s-de-yugoslavia-ancash/logistica-y-almacenes": 0.377,
+      "cetpro-virgen-de-las-mercedes-tacna/logistica-y-manualidades": 0.3499
+    },
+    "semanticSignature": "98b12f2d2f33f4b5f268e6b1663ce120bf39b9717e714b2b0a615011e8dfa9d0",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "98b12f2d2f33f4b5f268e6b1663ce120bf39b9717e714b2b0a615011e8dfa9d0",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Asegurar la disponibilidad de las Aplicaciones Empresariales de las áreas de Soporte al Negocio.",
+          "advice": "Prepara un informe de disponibilidad de aplicaciones que incluya métricas como el tiempo de actividad, incidentes reportados y acciones correctivas tomadas. Esto te permitirá evaluar la efectividad de las medidas implementadas y comparar resultados con otros equipos o estándares de la industria."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Certificación SAP, mínimo en algún modulo como: Fi, CO, PS, MM, PM, HCM, PP.",
+          "advice": "Realiza un proyecto simulado de implementación de un módulo SAP, como Fi o CO, donde configures y personalices el sistema según las necesidades de un negocio ficticio. Esto te permitirá practicar y demostrar tu conocimiento en SAP."
+        },
+        {
+          "evidence": "Inglés avanzado (Indispensable)",
+          "advice": "Participa en un foro de discusión en inglés sobre temas de tecnología y aplicaciones empresariales. Comparte tus conocimientos y aprende de otros participantes, lo que te permitirá mejorar tu fluidez y vocabulario en el idioma."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Por lo menos 4 años en participando y/o liderazgo en proyectos: implementación (Green-Field y Brown-Field) y actualización de versiones.",
+          "advice": "Busca un proyecto de implementación de aplicaciones empresariales en una organización no gubernamental o universidad, donde puedas participar en la planificación, ejecución y seguimiento del proyecto. Esto te permitirá ganar experiencia en liderazgo de proyectos y trabajar en entornos reales."
+        },
+        {
+          "evidence": "Por lo menos 3 años en la consultoría y/o soporte de sistemas ERP, tanto de 1º como de 2º nivel.",
+          "advice": "Ofrece tus servicios de consultoría y soporte a sistemas ERP a pequeñas empresas o startups, donde puedas aplicar tus conocimientos y habilidades en un entorno dinámico y desafiante. Esto te permitirá acumular experiencia práctica y demostrar tu capacidad para resolver problemas complejos."
+        }
+      ],
+      "company": "Investiga la política de seguridad, salud y medio ambiente (SHE) de Anglo American Quellaveco y cómo se aplica en el lugar de trabajo. Esto te permitirá preparar preguntas específicas sobre cómo se implementan las medidas de control para los peligros y riesgos asociados a las actividades del puesto.",
+      "visit": "Pregunta sobre la estructura organizacional y los equipos con los que trabajarás diariamente, así como sobre las expectativas de desempeño y desarrollo profesional en el puesto."
+    }
+  },
+  "ct-747A049728984D8F61373E686DCF3405": {
+    "semantic": {
+      "cetpro-huancayo-junin/mantenimiento-y-operacion-de-equipo-pesado-vehicular": 0.5243,
+      "cetpro-escuela-tecnica-paramonga-lima/maquinaria-pesada": 0.4734,
+      "narciso-villanueva/explotacion-minera": 0.4597,
+      "chalhuahuacho/explotacion-minera": 0.4473,
+      "universidad-nacional-ciro-alegria/ingenieria-de-minas-y-maquinaria-pesada": 0.4472,
+      "cetpro-guaman-poma-arequipa/mecanica-de-equipos-pesados": 0.4142,
+      "cetpro-mariscal-caceres-tacna/transporte-terrestre-y-operacion-de-equipos-pesados": 0.4026,
+      "castrovirreyna/explotacion-minera": 0.3161,
+      "cenfomin-centro-de-formacion-en-mineria/explotacion-minera": 0.3161,
+      "erasmo-arellano-guillen/explotacion-minera": 0.3161,
+      "essumin/explotacion-minera": 0.3161,
+      "instituto-de-formacion-minera-del-peru/explotacion-minera": 0.3161,
+      "lircay/explotacion-minera": 0.3161,
+      "manuel-nunez-butron/explotacion-minera": 0.3161,
+      "mario-samame-boggio/explotacion-minera": 0.3161,
+      "oyon/explotacion-minera": 0.3161,
+      "recuay/explotacion-minera": 0.3161,
+      "ricardo-ramos-plata/explotacion-minera": 0.3161
+    },
+    "semanticSignature": "1f3de360c283ce4e881fae87445cc330d2a013f356713e18a3c5376c723baa2c",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "1f3de360c283ce4e881fae87445cc330d2a013f356713e18a3c5376c723baa2c",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Realizar visitas técnicas para registrar datos de los equipos (horómetro, alarmas, fallas)",
+          "advice": "Documenta cómo el registro del horómetro y las alarmas detectadas en campo permite identificar fallas recurrentes. Esto sustenta la decisión de priorizar la venta de repuestos originales o programar servicios de mantenimiento preventivo."
+        },
+        {
+          "evidence": "Gestionar la cartera de clientes por zonas y actualizar la información en el ERP y CRM",
+          "advice": "Explica cómo la actualización constante del ERP y CRM asegura el trazado de la historia de servicios de cada unidad. Esto evalúa tu capacidad de organización para mantener el flujo comercial y evitar duplicidad en la atención postventa."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Manejo de sistemas ERP y CRM",
+          "advice": "Crea un tablero en Excel o un CRM gratuito para simular la gestión de cotizaciones y seguimiento de clientes mineros. Esto te permite practicar el registro de datos de equipos y la trazabilidad comercial solicitada en el puesto."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Mínimo 6 meses en áreas de postventa, cotización de repuestos o gestión de servicios",
+          "advice": "Si no cumples el mínimo de 6 meses, busca un voluntariado en la gestión de inventario o atención al cliente de una empresa de mantenimiento de maquinaria. Esto te permitirá acreditar la experiencia práctica en la cadena de servicio que la vacante exige."
+        }
+      ],
+      "company": "Investiga los contratos de MBS Consulting S.A.C. con Epiroc, Caterpillar y Sandvik para entender su posición en el mercado peruano. En la entrevista, pregunta cómo el portafolio de servicios de esta empresa se diferencia de los proveedores directos de estas marcas en el sector minero.",
+      "visit": "Pregunta a selección qué cubre el régimen de comisiones por venta de repuestos y si la cobertura del área La Victoria incluye traslados a operaciones mineras específicas. Aclará también si el horario de 8:00 a 17:30 tiene excedentes para las visitas técnicas requeridas."
+    }
+  },
+  "ct-8D63248E73C6B7AD61373E686DCF3405": {
+    "semantic": {
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.4069,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.3884,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.3805,
+      "capacita-t/excel-intermedio-aimara": 0.3803,
+      "capacita-t/excel-intermedio": 0.3747,
+      "capacita-t/excel-intermedio-2": 0.3747,
+      "capacita-t/excel-basico-aimara": 0.3741,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.3694,
+      "capacita-t/excel-basico": 0.3668,
+      "capacita-t/excel-basico-2": 0.3668,
+      "capacita-t/excel-intermedio-quechua": 0.3572,
+      "capacita-t/excel-basico-quechua": 0.3421
+    },
+    "semanticSignature": "2812948fa8dc55af360af5f1f08930dc708de886a4e1bd5bbfc7f864256bf98a",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "2812948fa8dc55af360af5f1f08930dc708de886a4e1bd5bbfc7f864256bf98a",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Gestionar la agenda, correspondencia, coordinación de viajes y elaboración de informes de la Gerencia General, Subdirección y Dirección.",
+          "advice": "Practica organizizando la agenda de tres directivos ficticios en una hoja de cálculo para gestionar conflictos de horario. Documenta cómo priorizas tareas urgentes ante imprevistos de viaje."
+        },
+        {
+          "evidence": "Organizar y gestionar archivos físicos y digitales, asegurando el orden y accesibilidad de la documentación.",
+          "advice": "Crea una estructura de carpetas digital con nombres estandarizados para una empresa minera. Verifica que los archivos estén indexados y accesibles según permisos de usuario."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Conocimientos de Microsoft Office a nivel intermedio.",
+          "advice": "Realiza un ejercicio de redacción de informes mensuales usando plantillas de Word y análisis de datos básicos en Excel para practicar la presentación de avance de proyectos."
+        },
+        {
+          "evidence": "Manejo de Adobe Illustrator y Photoshop a nivel intermedio.",
+          "advice": "Diseña una pieza gráfica simple en Illustrator que represente una comunicación interna. Asegura que los archivos sean optimizados para impresión y pantalla, simulando entregables de relaciones comunitarias."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia en empresas del rubro minero, petrolero o sectores similares.",
+          "advice": "Si no tienes experiencia directa, participa en voluntariado administrativo para organizaciones que gestionan proyectos ambientales o logísticos grandes. Documenta tus logros en coordinación y control documental."
+        },
+        {
+          "evidence": "Disponibilidad para realizar trámites ante instituciones públicas y privadas.",
+          "advice": "Practica con trámites simples en ventanillas únicas o plataformas digitales del Estado. Familiarízate con los formularios y requisitos actuales para acreditar rapidez y precisión en gestiones administrativas."
+        }
+      ],
+      "company": "Investiga cómo Overall Strategy actúa como reclutadora y busca información pública sobre las operaciones mineras de San Isidro. Prepara una pregunta sobre cómo se coordinan las áreas de relaciones comunitarias con la gerencia general en este contexto específico.",
+      "visit": "Pregunta a selección si el puesto cubre exclusivamente la dirección de la empresa en San Isidro o si requiere desplazamiento a otras sedes o minas. Aclara si el horario de 8 a 5 incluye estrictamente la jornada local sin traslados interzonales."
+    }
+  },
+  "ct-4BC47BA893F68AB261373E686DCF3405": {
+    "semantic": {
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.3844,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.3542,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.3441,
+      "capacita-t/excel-intermedio": 0.3254,
+      "capacita-t/excel-intermedio-2": 0.3254,
+      "capacita-t/excel-intermedio-aimara": 0.3153,
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.3114,
+      "capacita-t/excel-intermedio-quechua": 0.3004,
+      "capacita-t/excel-basico-quechua": 0.2941,
+      "capacita-t/excel-basico": 0.2853,
+      "capacita-t/excel-basico-2": 0.2853,
+      "capacita-t/excel-basico-aimara": 0.2802
+    },
+    "semanticSignature": "b6f38e28860b65599f77e2dde540125cbb7987afd975a7f68d6b2b54d168ac5b",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "b6f38e28860b65599f77e2dde540125cbb7987afd975a7f68d6b2b54d168ac5b",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Realizar inspecciones técnicas en campo",
+          "advice": "Esta verificación en terreno permite documentar el estado físico de las medidas de conservación y respalda decisiones de ajuste en el plan de monitoreo."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "ArcGIS, QGIS y Google Earth: nivel intermedio",
+          "advice": "Practica la generación de mapas de hábitat en un entorno académico simulado para demostrar capacidad de análisis espacial."
+        },
+        {
+          "evidence": "Gestión ambiental, conservación y manejo",
+          "advice": "Estudia casos de evaluación de impacto ambiental para comprender cómo se documenta el manejo de la biodiversidad en proyectos energéticos."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia mínima de 5 años",
+          "advice": "Si no tienes cinco años, documenta prácticas académicas supervisadas o tareas de apoyo en consultorías para evidenciar exposición real al sector."
+        }
+      ],
+      "company": "Investiga el portafolio de proyectos en energía del cliente para preparar una pregunta técnica sobre su enfoque actual de gestión de biodiversidad.",
+      "visit": "Consulta el alcance geográfico específico de los viajes a Arequipa, Piura y San Martín y el mecanismo de cobertura de viáticos."
+    }
+  },
+  "ct-BF1226A3A30DED2661373E686DCF3405": {
+    "semantic": {
+      "cetpro-escuela-tecnica-paramonga-lima/electricidad-industrial": 0.4561,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.4207,
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.412,
+      "capacita-t/excel-intermedio": 0.4011,
+      "capacita-t/excel-intermedio-2": 0.4011,
+      "cetpro-acolla-junin/electricidad": 0.3951,
+      "cetpro-alejandro-taboada-piura/electricidad": 0.3951,
+      "cetpro-aucayo-loreto/electricidad": 0.3951,
+      "cetpro-buenos-aires-lima/electricidad": 0.3951,
+      "cetpro-cesar-vallejo-ucayali/electricidad": 0.3951,
+      "cetpro-chimbote-ancash/electricidad": 0.3951,
+      "cetpro-inca-garcilaso-de-la-vega-huanuco/electricidad": 0.3951,
+      "cetpro-indiana-loreto/electricidad": 0.3951,
+      "cetpro-jose-antonio-encinas-franco-lima/electricidad": 0.3951,
+      "cetpro-juan-pablo-mori-del-aguila-san-martin/electricidad": 0.3951,
+      "cetpro-kotosh-huanuco/electricidad": 0.3951,
+      "cetpro-naciones-unidas-callao/electricidad": 0.3951,
+      "cetpro-nuestra-sra-de-fatima-arequipa/electricidad": 0.3951,
+      "cetpro-pedro-ronceros-calderon-ica/electricidad": 0.3951,
+      "cetpro-san-jeronimo-cusco/electricidad": 0.3951,
+      "cetpro-santa-clotilde-loreto/electricidad": 0.3951,
+      "cetpro-ventanilla-callao/electricidad": 0.3951,
+      "cetpro-victor-bustamante-gamboa-huancavelica/electricidad": 0.3951,
+      "cetpro-yurimaguas-loreto/electricidad": 0.3951
+    },
+    "semanticSignature": "4465f3b49cc42b937e3a5fffee55b87011da234e3ebb692cf3d66751c8eb8732",
+    "generatedAt": "2026-12-18T10:55:54.716Z",
+    "analysisSignature": "4465f3b49cc42b937e3a5fffee55b87011da234e3ebb692cf3d66751c8eb8732",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Revisar y analizar planos, diagramas unifilares",
+          "advice": "Verifica la coherencia entre el diseño eléctrico y las condiciones de campo para detectar interferencias o incompatibilidades, lo que respalda la decisión de aprobar o modificar la instalación antes de su ejecución física."
+        },
+        {
+          "evidence": "Realizar metrados y cuantificación de materiales",
+          "advice": "Documenta las cantidades exactas de equipos y partidas eléctricas para permitir la comparación entre el presupuesto inicial y las necesidades reales de obra, asegurando el control de costos y la planificación de compras."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Manejo de AutoCAD",
+          "advice": "Practica la interpretación de trazados eléctricos en entornos de dibujo asistido para generar entregables técnicos que demuestren tu capacidad de visualizar la instalación y detectar errores de diseño antes de la construcción."
+        },
+        {
+          "evidence": "MS Office Excel a nivel intermedio/avanzado",
+          "advice": "Desarrolla ejercicios académicos de tabulación de datos y creación de tablas dinámicas para elaborar reportes de control documentario y análisis de valorizaciones que permitan comparar avances físicos contra lo planeado."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia en Oficina Técnica en proyectos",
+          "advice": "Busca prácticas supervisadas o proyectos simulados de ingeniería civil o eléctrica donde puedas acreditar tu participación en la revisión de documentación técnica, distinguiendo claramente esta actividad académica de la experiencia profesional requerida."
+        }
+      ],
+      "company": "Investiga el alcance del proyecto de ampliación de la bahía en Marcona y el sector minero-energético donde opera el cliente, para preparar una pregunta sobre cómo se coordina la oficina técnica con las áreas de construcción y calidad en este contexto específico.",
+      "visit": "Consulta con el equipo de selección si el traslado a Marcona está incluido en los beneficios y cuáles son las condiciones específicas del régimen de trabajo 6x1 durante la fase de ejecución del proyecto eléctrico."
+    }
+  },
+  "ct-AD66C1ADC456E1C061373E686DCF3405": {
+    "semantic": {
+      "jovenes-productivos/almacen-despacho-y-reposicion-de-mercaderia": 0.5363,
+      "universidad-nacional-daniel-alcides-carrion/administracion": 0.5071,
+      "capacita-t/logistica-de-un-restaurante": 0.4254,
+      "cetpro-cesar-vallejo-ucayali/logistica-y-almacenes": 0.4126,
+      "cetpro-juana-iris-cuadros-rivera-lima/logistica-y-almacenes": 0.4126,
+      "cetpro-r-f-s-de-yugoslavia-ancash/logistica-y-almacenes": 0.4126,
+      "capacita-t/logistica-360-claves-para-una-gestion-moderna-y-eficiente": 0.399,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.3845,
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.3749,
+      "cetpro-virgen-de-las-mercedes-tacna/logistica-y-manualidades": 0.3726,
+      "capacita-t/excel-basico": 0.3691,
+      "capacita-t/excel-basico-2": 0.3691,
+      "capacita-t/excel-basico-aimara": 0.3339,
+      "capacita-t/excel-intermedio": 0.33,
+      "capacita-t/excel-intermedio-2": 0.33,
+      "capacita-t/excel-intermedio-aimara": 0.3205,
+      "capacita-t/excel-basico-quechua": 0.296,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.2932,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.2867,
+      "capacita-t/excel-intermedio-quechua": 0.2685
+    },
+    "semanticSignature": "78a215cefe9e37985ecad646d4ae14f0ac69d3553c7f4d492cb415f589c85401",
+    "generatedAt": "2026-12-18T10:55:54.716Z"
+  },
+  "ct-189481806265A58261373E686DCF3405": {
+    "semantic": {},
+    "semanticSignature": "b6456437c00ce1b638c54604601285eb2bad834e474633af69b80a37af460092",
+    "generatedAt": "2026-12-18T10:55:54.716Z"
+  },
+  "ct-1A10E9B1A5050C1661373E686DCF3405": {
+    "semantic": {
+      "jose-carlos-mariategui/electronica-industrial": 0.5511,
+      "cetpro-escuela-tecnica-paramonga-lima/electricidad-industrial": 0.5418,
+      "chalhuahuacho/explotacion-minera": 0.4604,
+      "capacita-t/salud-y-seguridad-para-ambientes-de-trabajo-moderno": 0.4387,
+      "universidad-nacional-de-ingenieria/ingenieria-de-higiene-y-seguridad-industrial": 0.4202,
+      "capacita-t/salud-y-seguridad-para-ambientes-de-trabajo-moderno-lengua-de-senas-peruana-lsp": 0.4,
+      "capacita-t/excel-intermedio": 0.3826,
+      "capacita-t/excel-intermedio-2": 0.3826,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.382,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.3788,
+      "cetpro-acolla-junin/electricidad": 0.3748,
+      "cetpro-alejandro-taboada-piura/electricidad": 0.3748,
+      "cetpro-aucayo-loreto/electricidad": 0.3748,
+      "cetpro-buenos-aires-lima/electricidad": 0.3748,
+      "cetpro-cesar-vallejo-ucayali/electricidad": 0.3748,
+      "cetpro-chimbote-ancash/electricidad": 0.3748,
+      "cetpro-inca-garcilaso-de-la-vega-huanuco/electricidad": 0.3748,
+      "cetpro-indiana-loreto/electricidad": 0.3748,
+      "cetpro-jose-antonio-encinas-franco-lima/electricidad": 0.3748,
+      "cetpro-juan-pablo-mori-del-aguila-san-martin/electricidad": 0.3748,
+      "cetpro-kotosh-huanuco/electricidad": 0.3748,
+      "cetpro-naciones-unidas-callao/electricidad": 0.3748,
+      "cetpro-nuestra-sra-de-fatima-arequipa/electricidad": 0.3748,
+      "cetpro-pedro-ronceros-calderon-ica/electricidad": 0.3748
+    },
+    "semanticSignature": "ad38594184b5de343acd65815d6a2d590bd38d37700fa16dfdec3165b6abd4ab",
+    "generatedAt": "2026-12-18T10:55:54.716Z"
+  },
+  "ct-49C886EA4D0E790661373E686DCF3405": {
+    "semantic": {},
+    "semanticSignature": "a67a9208d9ff4398dc20320b31a64e1d82bd33a82b9eba25e9d93bc7a5c7d40e",
+    "generatedAt": "2026-12-18T10:55:54.716Z"
+  },
+  "ct-F0486CE035046C3F61373E686DCF3405": {
+    "semantic": {
+      "cetpro-juliaca/electronica-y-electricidad": 0.5195,
+      "cetpro-artemio-dolorier-abregu-lima/instalaciones-electricas-y-electronicas": 0.5029,
+      "promae-comas/instalaciones-electricas": 0.5012,
+      "cetpro-escuela-tecnica-paramonga-lima/electricidad-industrial": 0.4873,
+      "cetpro-horacio-zevallos-gamez-puno/instalaciones-electricas-y-electronicas": 0.4831,
+      "cetpro-tumbes-tumbes/instalaciones-electricas-y-electronicas": 0.4831,
+      "cetpro-guadalupe-ica/instalaciones-electricas": 0.4819,
+      "cetpro-nicolas-de-pierola-lima/instalaciones-electricas": 0.4819,
+      "capacita-t/contabilidad-de-costos": 0.4498,
+      "cetpro-pedro-paulet-lima/asistencia-en-contabilidad": 0.4427,
+      "cetpro-acolla-junin/electricidad": 0.4411,
+      "cetpro-alejandro-taboada-piura/electricidad": 0.4411,
+      "cetpro-aucayo-loreto/electricidad": 0.4411,
+      "cetpro-buenos-aires-lima/electricidad": 0.4411,
+      "cetpro-cesar-vallejo-ucayali/electricidad": 0.4411,
+      "cetpro-chimbote-ancash/electricidad": 0.4411,
+      "cetpro-inca-garcilaso-de-la-vega-huanuco/electricidad": 0.4411,
+      "cetpro-indiana-loreto/electricidad": 0.4411,
+      "cetpro-jose-antonio-encinas-franco-lima/electricidad": 0.4411,
+      "cetpro-juan-pablo-mori-del-aguila-san-martin/electricidad": 0.4411,
+      "cetpro-kotosh-huanuco/electricidad": 0.4411,
+      "cetpro-naciones-unidas-callao/electricidad": 0.4411,
+      "cetpro-nuestra-sra-de-fatima-arequipa/electricidad": 0.4411,
+      "cetpro-pedro-ronceros-calderon-ica/electricidad": 0.4411
+    },
+    "semanticSignature": "db381fe462a92c4604f85c782dad40f7c7488824e0b118a06193028b003fc1e0",
+    "generatedAt": "2026-12-18T10:55:54.716Z"
+  },
+  "ct-C3F57A4D38DFE4ED61373E686DCF3405": {
+    "semantic": {},
+    "semanticSignature": "83fb96ef14bc94f17d0fab89bc1d49a80dfa1ed03dee72c14ce434c50e803602",
+    "generatedAt": "2026-12-18T10:55:54.716Z"
+  },
+  "csb-compania-de--1326925462": {
+    "semantic": {
+      "universidad-nacional-de-san-antonio-abad-del-cusco/ingenieria-geologica": 0.6067,
+      "universidad-nacional-mayor-de-san-marcos/ingenieria-geologica": 0.6051,
+      "universidad-nacional-jorge-basadre-grohmann/ingenieria-de-geologia-geotecnia": 0.4764
+    },
+    "semanticSignature": "b572b750c3911d60e2ee82da809c7ada3e84e12e32849117bd7beffe43929813",
+    "generatedAt": "2026-12-18T10:55:54.716Z"
   }
 }
