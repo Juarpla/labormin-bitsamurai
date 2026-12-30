@@ -21598,7 +21598,38 @@
       "capacita-t/excel-basico-quechua": 0.3462
     },
     "semanticSignature": "78caca882403ae7a10e6a17d79574a28b7d7c3981150a6e5e9e1dc4562858470",
-    "generatedAt": "2026-12-07T15:14:56.336Z"
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "78caca882403ae7a10e6a17d79574a28b7d7c3981150a6e5e9e1dc4562858470",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "validar la materia prima real",
+          "advice": "Cuenta físicamente un lote de materia prima y compáralo con el registro del sistema. El objetivo es detectar discrepancias de existencias y respaldar la decisión de ajuste de inventario documentada en el reporte."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Manejo de Excel a nivel intermedio",
+          "advice": "Practica crear tablas dinámicas y fórmulas de VLOOKUP en ejercicios académicos de inventario. El entregable es una hoja de cálculo que cruza conteos físicos con registros del sistema para identificar variaciones."
+        },
+        {
+          "evidence": "Generar reportes de los resultados",
+          "advice": "Elabora un modelo de reporte de inspección con campos de hallazgos y recomendaciones. Practica estructurar la información para que facilite la toma de decisiones directivas, documentando las observaciones de calidad halladas."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia en almacenes",
+          "advice": "Realiza un ejercicio supervisado de inventario físico en una bodega local o como voluntario. Acredita la habilidad documentando un acta de muestreo y ajuste de existencias, distinguiendo esta práctica de la responsabilidad profesional formal."
+        },
+        {
+          "evidence": "Deseable experiencia en auditoria",
+          "advice": "Desarrolla un proyecto simulado de auditoría de procesos en un curso universitario. El entregable es un acta de hallazgos sobre control de almacenes, que demuestra capacidad de revisión documental sin sustituir años de experiencia laboral."
+        }
+      ],
+      "company": "La empresa es confidencial según el anuncio. Investiga el segmento minero y la política de control de inventarios publicada en fuentes públicas. Prepara una pregunta sobre cómo se valida la materia prima contra el sistema informático en operaciones de campo.",
+      "visit": "Pregunta a selección en qué operación minera se realizará la visita, quién cubre el traslado y el régimen de campamento, ya que el anuncio indica aptitud para visitar campamentos mineros sin detallar la ubicación específica."
+    }
   },
   "nv-BMPE-1118688321": {
     "semantic": {
@@ -41051,5 +41082,1095 @@
     "semantic": {},
     "semanticSignature": "35123379d10435ae1eeaa1ca07aaf1cb534a89d00ff80f96cde06abe2a09227a",
     "generatedAt": "2026-12-29T12:38:16.898Z"
+  },
+  "ct-2B1DE29A1150719061373E686DCF3405": {
+    "semantic": {
+      "capacita-t/salud-y-seguridad-para-ambientes-de-trabajo-moderno": 0.5593,
+      "chalhuahuacho/explotacion-minera": 0.5489,
+      "capacita-t/salud-y-seguridad-para-ambientes-de-trabajo-moderno-lengua-de-senas-peruana-lsp": 0.4917,
+      "universidad-nacional-de-ingenieria/ingenieria-de-higiene-y-seguridad-industrial": 0.4224,
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.3998,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.3947,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.39,
+      "universidad-nacional-san-luis-gonzaga/ingenieria-de-metalurgia": 0.3838,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.38,
+      "universidad-nacional-daniel-alcides-carrion/ingenieria-metalurgica": 0.3731,
+      "universidad-nacional-de-ingenieria/ingenieria-metalurgica": 0.3731,
+      "universidad-nacional-de-san-agustin/ingenieria-metalurgica": 0.3731,
+      "universidad-nacional-de-san-antonio-abad-del-cusco/ingenieria-metalurgica": 0.3731,
+      "universidad-nacional-de-trujillo/ingenieria-metalurgica": 0.3731,
+      "universidad-nacional-del-altiplano/ingenieria-metalurgica": 0.3731,
+      "universidad-nacional-jorge-basadre-grohmann/ingenieria-metalurgica": 0.3731,
+      "universidad-nacional-jose-faustino-sanchez-carrion/ingenieria-metalurgica": 0.3731,
+      "universidad-nacional-mayor-de-san-marcos/ingenieria-metalurgica": 0.3731,
+      "capacita-t/introduccion-al-power-bi": 0.3687,
+      "capacita-t/excel-intermedio": 0.3591,
+      "capacita-t/excel-intermedio-2": 0.3591,
+      "carlos-cueto-fernandini/metalurgia": 0.3577,
+      "carlos-salazar-romero/metalurgia": 0.3577,
+      "cenfomin-centro-de-formacion-en-mineria/metalurgia": 0.3577
+    },
+    "semanticSignature": "a4348207106b44339fc34790ecd637acb518340f4c48ab62e9798029ece3895a",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "a4348207106b44339fc34790ecd637acb518340f4c48ab62e9798029ece3895a",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Apoyo en las inspecciones en campo de las actividades de MBM y EECC.",
+          "advice": "Documenta las hallazgos de las inspecciones de MBM y EECC para respaldar las decisiones correctivas que la supervisión aprueba."
+        },
+        {
+          "evidence": "Seguimiento de los entregables de EECC.",
+          "advice": "Registra el estado de cada entregable de EECC para comparar los avances con los plazos y reportar desviaciones a tu jefe directo."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Manejo de Power Bi y Microsoft Office en Nivel Intermedio.",
+          "advice": "Practica tabulaciones y visualizaciones en Power Bi con datos simulados de incidencias y entrega un panel actualizable a tu tutor de la práctica."
+        },
+        {
+          "evidence": "Dominio del idioma inglés en nivel Intermedio.",
+          "advice": "Redacta un correo técnico en inglés sobre un reporte de seguridad y solicite retroalimentación a un par o tutor para validar la comunicación profesional."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Contar con carta de presentación emitida por la universidad",
+          "advice": "Solicita la carta de presentación a tu universidad y guárdala en digital y física para presentarla cuando el proceso lo exija formalmente."
+        }
+      ],
+      "company": "Investiga el régimen 8x6 y la duración de 12 meses indicados en el anuncio para preparar una pregunta sobre cómo se estructura el acompañamiento de la práctica y la subvención económica.",
+      "visit": "Pregunta a selección si el traslado a la unidad minera está incluido, quién lo cubre y qué horario exacto aplica al régimen 8x6 antes de viajar."
+    }
+  },
+  "ct-A4BCF889279AC35861373E686DCF3405": {
+    "semantic": {
+      "capacita-t/salud-y-seguridad-para-ambientes-de-trabajo-moderno": 0.5646,
+      "chalhuahuacho/explotacion-minera": 0.5353,
+      "capacita-t/salud-y-seguridad-para-ambientes-de-trabajo-moderno-lengua-de-senas-peruana-lsp": 0.5084,
+      "universidad-nacional-de-ingenieria/ingenieria-de-higiene-y-seguridad-industrial": 0.4536,
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.4031,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.4012,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.3965,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.3897,
+      "capacita-t/excel-intermedio": 0.3606,
+      "capacita-t/excel-intermedio-2": 0.3606,
+      "capacita-t/excel-basico": 0.3513,
+      "capacita-t/excel-basico-2": 0.3513,
+      "capacita-t/introduccion-al-power-bi": 0.3512,
+      "capacita-t/excel-basico-quechua": 0.3336,
+      "capacita-t/gestion-y-analisis-de-datos": 0.3322,
+      "capacita-t/excel-intermedio-quechua": 0.3287,
+      "capacita-t/excel-intermedio-aimara": 0.3175,
+      "capacita-t/analisis-de-datos-con-power-bi": 0.3144,
+      "capacita-t/excel-basico-aimara": 0.302
+    },
+    "semanticSignature": "fdcc71dc34d79922f733d9d2a0daa64175e41aaccf38afce8650b03592fa9091",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "fdcc71dc34d79922f733d9d2a0daa64175e41aaccf38afce8650b03592fa9091",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "implementación del programa de monitoreo",
+          "advice": "Ayuda a evaluar el estado ambiental de la mina, comparando los niveles de exposición con los límites permisibles para documentar el cumplimiento normativo y apoyar decisiones de control."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Power BI y Microsoft Office",
+          "advice": "Practica la limpieza de datos en Excel y la creación de paneles visuales que muestren tendencias de incidentes; entrena revisando plantillas de reportes y exportando tablas a PowerPoint para presentaciones ejecutivas."
+        },
+        {
+          "evidence": "inglés en nivel Intermedio",
+          "advice": "Realiza simulacros de entrevistas en inglés y resume documentos técnicos de seguridad en este idioma; practica redacción de correos formales para entornos internacionales de minería."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "charlas de higiene ocupacional",
+          "advice": "Organiza presentaciones sobre seguridad en aulas o voluntariado comunitario; graba tus charlas para autoevaluar la claridad en la exposición de protocolos y medidas de prevención."
+        }
+      ],
+      "company": "Investiga cómo Manpower Perú opera como agencia de reclutamiento y su modelo de inclusión laboral. Preguntar por la experiencia previa de otros practicantes en el rubro minero permitirá alinear las expectativas sobre el acompañamiento y el acceso a unidades mineras.",
+      "visit": "Consulta el alcance de la subvención económica y cómo se gestiona el seguro de salud FOLA durante el convenio. Verifica la dinámica de coordinación entre la universidad, Manpower y la empresa minera para el régimen de prácticas y el seguimiento de tus entregables."
+    }
+  },
+  "ct-B0A67085E3A21F4661373E686DCF3405": {
+    "semantic": {
+      "capacita-t/logistica-de-un-restaurante": 0.4725,
+      "universidad-nacional-daniel-alcides-carrion/administracion": 0.4435,
+      "jovenes-productivos/almacen-despacho-y-reposicion-de-mercaderia": 0.4299,
+      "capacita-t/logistica-360-claves-para-una-gestion-moderna-y-eficiente": 0.3369,
+      "cetpro-cesar-vallejo-ucayali/logistica-y-almacenes": 0.3334,
+      "cetpro-juana-iris-cuadros-rivera-lima/logistica-y-almacenes": 0.3334,
+      "cetpro-r-f-s-de-yugoslavia-ancash/logistica-y-almacenes": 0.3334,
+      "cetpro-virgen-de-las-mercedes-tacna/logistica-y-manualidades": 0.3313
+    },
+    "semanticSignature": "33a54f8af29a4f1a5149f0d578980bae31a0100fc125d84b988b095e2899351c",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "33a54f8af29a4f1a5149f0d578980bae31a0100fc125d84b988b095e2899351c",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Supervisar el buen funcionamiento de los comedores",
+          "advice": "Durante el turno 14x7, revisa el flujo de los servicios para detectar cuellos de botella y asegurar que la atención al personal minero no se detenga ni degrade, documentando las incidencias operativas detectadas."
+        },
+        {
+          "evidence": "verificando el abastecimiento de los insumos",
+          "advice": "Contrasta el stock real con el consumo previsto para determinar si necesitas solicitar reposición urgente al almacén, evitando así la paralización del servicio de alimentación en el campamento remoto."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "check-list (de servicio, higiene personal",
+          "advice": "Practica diligenciar listas de verificación de inocuidad alimentaria en un restaurante comunitario o voluntariado, registrando la temperatura de mantención de alimentos y el estado de las áreas de preparación para generar un historial de control de calidad."
+        },
+        {
+          "evidence": "Elaborar el reporte diario de los servicios",
+          "advice": "Aprende a consolidar los datos de atención diaria en un formato tabular simple, validando las cifras de transportados contra los recibos de comida para entregar un respaldo claro y auditable al área de facturación."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "experiencia en campamentos mineros o sitios remotos",
+          "advice": "Busca trabajo en servicios de catering para proyectos de obra civil o minería en zonas alejadas. Si no tienes acceso inmediato, ofrece como voluntario en comedores de campamentos de emergencias para acreditar adaptación a entornos aislados y turnos prolongados."
+        },
+        {
+          "evidence": "Certificado de Trabajo que valide tu experiencia",
+          "advice": "Organiza tus constancias laborales anteriores en un portafolio físico y digital. Asegúrate de que cada documento especifique tus funciones en atención de mesa o servicio de cocina para validar los 6 meses requeridos por la empresa contratante."
+        }
+      ],
+      "company": "Investiga en el portal institucional de Sodexo Perú su enfoque en diversidad e inclusión y su rol como concesionario de alimentos. Prepara una pregunta sobre cómo aplican la seguridad alimentaria en sus instalaciones mineras para demostrar interés en su operación.",
+      "visit": "Pregunta a selección en qué operación minera de Moquegua se ubica el campamento y quién coordina el traslado desde la ciudad base, ya que el aviso menciona transporte cubierto pero no especifica la ruta ni el punto de embarque."
+    }
+  },
+  "ct-CF2A948A2F841F4261373E686DCF3405": {
+    "semantic": {
+      "capacita-t/recursos-humanos-en-epocas-de-transformacion-digital": 0.5563
+    },
+    "semanticSignature": "e29f17b12f97a8b1a68b831c8cc4a42b3692050d832abd90acbe9990be40b491",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "tipId": "role",
+    "questionIds": [
+      "placement",
+      "salary-missing"
+    ],
+    "trainingIds": [
+      "cetpro-dean-valdivia-arequipa",
+      "universidad-catolica-de-santa-maria",
+      "universidad-nacional-de-san-agustin"
+    ],
+    "opportunityIds": [
+      "nv-BMPE-1118714581",
+      "nv-BMPE-1118684156"
+    ],
+    "careerSignature": "d0b3bfe8749dea20043098b86b9a4aa79ed87e5957747851f174512616611983",
+    "analysisSignature": "e29f17b12f97a8b1a68b831c8cc4a42b3692050d832abd90acbe9990be40b491",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Planificar, dirigir y supervisar los procesos integrales de Recursos Humanos",
+          "advice": "Al describir esta función, explica cómo la planificación de procesos te permite definir prioridades operativas y documentar decisiones para que la gerencia evalúe el estado del talento humano."
+        },
+        {
+          "evidence": "Gestionar y supervisar la elaboración de planillas y obligaciones laborales",
+          "advice": "Explica cómo la supervisión de planillas te permite verificar la precisión de los cálculos y respaldar la decisión de pago garantizando el cumplimiento de las obligaciones."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Manejo de planillas, AFP, ESSALUD, PLAME y T-Registro",
+          "advice": "Estudia la normativa de cada entidad y practica con casos ficticios para elaborar un documento que compare las obligaciones tributarias y el impacto en la planilla mensual."
+        },
+        {
+          "evidence": "Conocimiento de CTS, gratificaciones, vacaciones y liquidaciones",
+          "advice": "Aprende a calcular estos conceptos y crea un cuadro que muestre el impacto económico de la liquidación de un trabajador a los 5 años de servicio."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia mínima de 3 a 5 años en puestos similares",
+          "advice": "Documenta en tu portafolio los logros de tus tres últimos empleos, detallando el número de personas a cargo y los procesos de reclutamiento que supervisaste."
+        },
+        {
+          "evidence": "Experiencia en empresas del sector servicios",
+          "advice": "Si tu experiencia es en minería, redacta una carta que destaque la transferencia de habilidades de gestión de personal a entornos de servicios o viceversa."
+        }
+      ],
+      "company": "Investiga si Grupo Ollarves tiene operaciones activas en minería o si el puesto es puramente administrativo en oficina, y prepara una pregunta sobre cómo se articulan los procesos de RRHH con la Gerencia General.",
+      "visit": "Pregunta en qué dirección de Arequipa se realiza el trabajo presencial, si el traslado es cubierto por la empresa y cuál es el rango salarial base antes de aceptar la entrevista presencial."
+    }
+  },
+  "ct-10BC529F64B7C3FD61373E686DCF3405": {
+    "semantic": {
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.4247,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.4202,
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.3905,
+      "capacita-t/excel-intermedio-aimara": 0.3584,
+      "capacita-t/excel-intermedio": 0.3513,
+      "capacita-t/excel-intermedio-2": 0.3513,
+      "capacita-t/excel-intermedio-quechua": 0.3508,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.3474,
+      "capacita-t/excel-basico": 0.3465,
+      "capacita-t/excel-basico-2": 0.3465,
+      "capacita-t/excel-basico-quechua": 0.3374,
+      "capacita-t/excel-basico-aimara": 0.3351
+    },
+    "semanticSignature": "dba20110633286dd8cdb2154d5179a0ae243813456db4bdd4e812dd087a31de9",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "dba20110633286dd8cdb2154d5179a0ae243813456db4bdd4e812dd087a31de9",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "revisión de currículos",
+          "advice": "La tarea de revisar currículos permite comparar perfiles de candidatos contra los requisitos del puesto para documentar quién cumple los criterios iniciales de preselección."
+        },
+        {
+          "evidence": "actualizar las publicaciones de las vacantes",
+          "advice": "Actualizar las publicaciones sirve para verificar que la información del puesto sea visible y precisa en los portales, asegurando que el flujo de candidatos nuevos no se interrumpa."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "MS Office nivel Intermedio",
+          "advice": "Practica creando bitácoras de candidatos en planillas para aprender a organizar datos de reclutamiento y generar reportes de avance simples."
+        },
+        {
+          "evidence": "fuentes de reclutamiento",
+          "advice": "Simula gestionar un portal de empleo ficticio para entender cómo funcionan las actualizaciones de vacantes y el seguimiento de métricas de exposición."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "01 año de experiencia en el puesto",
+          "advice": "Busca voluntariado en universidades o organizaciones locales para apoyar procesos de selección y acreditar esa experiencia práctica supervisada."
+        }
+      ],
+      "company": "Investiga el portafolio de P.A. PERÚ S.A.C. en obras civiles y mineras para preparar una pregunta sobre cómo el equipo de reclutamiento coordina la selección de perfiles técnicos en proyectos de infraestructura.",
+      "visit": "Pregunta a selección quién coordina el traslado hacia la sede en Magdalena del Mar y cuál es el proceso de inducción para nuevos asistente de reclutamiento."
+    }
+  },
+  "ct-D4E0825B193A6A9961373E686DCF3405": {
+    "semantic": {},
+    "semanticSignature": "e3f07fe3ab1823ee660a8c2b52dfe302f65110ac88a2877aaf9e9b6f49a0df7e",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "e3f07fe3ab1823ee660a8c2b52dfe302f65110ac88a2877aaf9e9b6f49a0df7e",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "calibración de instrumentos",
+          "advice": "Verifica las lecturas de temperatura y presión contra los valores de referencia del fabricante. Este control permite documentar si el equipo está dentro de tolerancias para respaldar la decisión de liberar o retirar la línea de cocina."
+        },
+        {
+          "evidence": "ejecución de OT",
+          "advice": "Registra en la Orden de Trabajo los hallazgos del diagnóstico, la pieza reemplazada y el tiempo de inactividad. Esta práctica permite evaluar el cumplimiento del plan de mantenimiento y comparar la frecuencia de fallas recurrentes en cada equipo."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "interpretación de planos eléctricos",
+          "advice": "Practica la lectura de esquemas unifilares en proyectos académicos de electricidad industrial para identificar circuitos y protecciones. Entregable: una ficha técnica simplificada de un equipo que muestre el trazado de cables y puntos de medición."
+        },
+        {
+          "evidence": "mantenimiento preventivo y correctivo",
+          "advice": "Realiza un ejercicio simulado de inspección en un equipo desarmado o inactivo para aplicar protocolos básicos de lubricación y revisión de conectores. Entregable: un listado de verificación (checklist) adaptado al contexto de equipos gastronómicos."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "2 años de experiencia",
+          "advice": "Acredita los años requeridos mediante un certificado de trabajo que detalle funciones de soporte técnico en sistemas electromecánicos o de cocina. Si no tienes el total, señala brevemente tareas iniciales supervisadas donde colaboraste en revisiones básicas."
+        },
+        {
+          "evidence": "Certificado de Trabajo",
+          "advice": "Solicita a tu empleador actual o anterior una carta que valide la duración exacta y el tipo de equipos que interveniste. Entregable: un documento formal que respalde la línea de tiempo para cumplir con el requisito documental del proceso de selección."
+        }
+      ],
+      "company": "Investiga el alcance de Sodexo Perú en operaciones mineras y su enfoque en diversidad e inclusión mencionado en el aviso. Prepára una pregunta sobre cómo el equipo de mantenimiento interactúa con la concesionaria de alimentos durante las paradas programadas para asegurar la continuidad del servicio.",
+      "visit": "Consulta qué sede o campamento específico cubre el traslado inicial y cómo se gestiona la rotación bajo el régimen 14x7 antes de aceptar la oferta. Pregunta quién cubre los costos de viáticos y estadía durante las horas adicionales o traslados internos."
+    }
+  },
+  "ct-AD7620E3316FBF3561373E686DCF3405": {
+    "semantic": {},
+    "semanticSignature": "400424353e633d137d18b23126e13ce29a60491711dda51e13354a7284d5cbc9",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "400424353e633d137d18b23126e13ce29a60491711dda51e13354a7284d5cbc9",
+    "analysis": {
+      "role": [],
+      "skills": [
+        {
+          "evidence": "6 meses de experiencia",
+          "advice": "Busca prácticas supervisadas en panaderías comerciales o catering de eventos para acumular horas reales; entrega un portafolio con fotos de tus procesos de fermentación y horneado controlado para acreditar la habilidad."
+        },
+        {
+          "evidence": "almacenamiento, rotulación",
+          "advice": "Practica el sistema FEFO en almacenes de abarrotes o voluntariados; registra fechas de ingreso y salida para demostrar que sabes gestionar la rotación de stock y evitar merma de insumos perecederos."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "operación minera",
+          "advice": "Investiga cómo las empresas de servicios logísticos apoyan a mineras; si no tienes experiencia en campamento, enfatiza adaptabilidad a turnos rotativos y trabajo en equipo en entornos aislados mediante referencias laborales."
+        }
+      ],
+      "company": "Sodexo Perú S.A.C. provee servicios de alimentación; investiga su modelo de gestión en campamentos y su compromiso con inclusión. Prepara una pregunta sobre cómo se entrena al personal de cocina en normas de inocuidad específica para sitios mineros remotos.",
+      "visit": "Pregunta por la ubicación exacta de la operación en Orcopampa y el sistema de transporte desde Arequipa. Aclara si la estadía y movilidad cubren todos los desplazamientos y quién gestiona el traslado inicial al campamento minero."
+    }
+  },
+  "ct-059BBD5F39B3BD8661373E686DCF3405": {
+    "semantic": {},
+    "semanticSignature": "a1e636393d76fd6a8361bce6a41a43af30d0f04f33ef3a23e058982a8f1b9a4a",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "a1e636393d76fd6a8361bce6a41a43af30d0f04f33ef3a23e058982a8f1b9a4a",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "preparación preliminar de alimentos",
+          "advice": "Practicar la peladura, lavado y corte de hortalizas según medidas estándar para documentar el tiempo de preparación y asegurar que los ingredientes estén listos para cocción sin exceder los plazos de la cocina."
+        },
+        {
+          "evidence": "apoyo en cocina",
+          "advice": "Organizar estaciones de trabajo y asistir al chef en la colocación de platos para facilitar la verificación de la temperatura del producto y mantener el flujo de servicio en campamento minero."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "concesionarias de alimentos",
+          "advice": "Cursar un módulo de seguridad alimentaria para obtener un certificado de manipulación de alimentos y practicar el registro de temperaturas en un simulador de comedor empresarial."
+        },
+        {
+          "evidence": "ayudante de cocina",
+          "advice": "Realizar voluntariados en brigadas de cocina comunitaria para acumular horas de servicio y presentar un portafolio con fotos de preparaciones completadas bajo supervisión."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "trabajar bajo régimen 14x7",
+          "advice": "Simular el ciclo de turnos extendidos en prácticas académicas para demostrar tolerancia al ritmo laboral y documentar la gestión del cansancio sin comprometer la higiene personal."
+        },
+        {
+          "evidence": "campamento minero",
+          "advice": "Participar en brigadas de apoyo logístico en zonas rurales para ganar experiencia en condiciones de aislamiento y acreditar la capacidad de adaptación a entornos con recursos limitados."
+        }
+      ],
+      "company": "Investigar en el sitio web de Sodexo su política de diversidad e inclusión y los servicios de catering que ofrece para operaciones mineras en el sur del Perú para formular una pregunta sobre cómo integran estos valores en la operación de campamento.",
+      "visit": "Pregunta a selección qué operación minera específica cubre el servicio, el detalle del régimen 14x7 y quién asume el costo del traslado hasta la sede del campamento antes de aceptar la postulación."
+    }
+  },
+  "ct-A09A6D5B8A9CE8F861373E686DCF3405": {
+    "semantic": {
+      "capacita-t/salud-y-seguridad-para-ambientes-de-trabajo-moderno": 0.4685,
+      "capacita-t/salud-y-seguridad-para-ambientes-de-trabajo-moderno-lengua-de-senas-peruana-lsp": 0.4391,
+      "chalhuahuacho/explotacion-minera": 0.4153,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.4019,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.3851,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.3795,
+      "capacita-t/excel-intermedio": 0.3642,
+      "capacita-t/excel-intermedio-2": 0.3642,
+      "universidad-nacional-de-ingenieria/ingenieria-de-higiene-y-seguridad-industrial": 0.3633,
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.3599,
+      "capacita-t/excel-basico": 0.3589,
+      "capacita-t/excel-basico-2": 0.3589,
+      "capacita-t/excel-intermedio-aimara": 0.3333,
+      "capacita-t/excel-intermedio-quechua": 0.3204,
+      "capacita-t/excel-basico-quechua": 0.314,
+      "capacita-t/excel-basico-aimara": 0.3128
+    },
+    "semanticSignature": "620b0c337d35d5aeedc4d29e4285e0437919e409b11c93c83f58326507e07de5",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "620b0c337d35d5aeedc4d29e4285e0437919e409b11c93c83f58326507e07de5",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Elaborar cotizaciones y propuestas comerciales",
+          "advice": "Documenta una propuesta con detalles de EPP para comparar precios, verificar requisitos técnicos y registrar la decisión de compra del cliente industrial."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Manejo básico de Excel",
+          "advice": "Practica en ejercicios académicos creando tablas para calcular márgenes de ganancia y generar reportes de seguimiento de ventas en un entorno simulado."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia mínima de 6 meses",
+          "advice": "Participa en voluntariado comercial o proyectos simulados de ventas B2B para demostrar iniciativa y registrar resultados cualitativos sin sustituir años de experiencia."
+        }
+      ],
+      "company": "Investiga el portafolio de EPP que importa el cliente de Grafton para preparar una pregunta sobre cómo la asesoría técnica en seguridad industrial influye en la retención de la cartera de clientes.",
+      "visit": "Pregunta a selección qué tipo de traslados cubre la empresa durante las visitas de campo en Lima y cómo se coordinan los viajes esporádicos a las provincias cercanas."
+    }
+  },
+  "ct-3ECDD5AF9A2072C261373E686DCF3405": {
+    "semantic": {
+      "universidad-nacional-daniel-alcides-carrion/administracion": 0.5287,
+      "jovenes-productivos/almacen-despacho-y-reposicion-de-mercaderia": 0.4874,
+      "cetpro-cesar-vallejo-ucayali/logistica-y-almacenes": 0.4751,
+      "cetpro-juana-iris-cuadros-rivera-lima/logistica-y-almacenes": 0.4751,
+      "cetpro-r-f-s-de-yugoslavia-ancash/logistica-y-almacenes": 0.4751,
+      "capacita-t/logistica-de-un-restaurante": 0.4577,
+      "cetpro-virgen-de-las-mercedes-tacna/logistica-y-manualidades": 0.4356,
+      "capacita-t/logistica-360-claves-para-una-gestion-moderna-y-eficiente": 0.4048
+    },
+    "semanticSignature": "c492917b0781540ee39aa50b2df8d08c6ba07fbe6c04f0a5b4bdf7319134774a",
+    "generatedAt": "2026-12-30T12:13:44.232Z"
+  },
+  "ct-88AE07CD27606BA261373E686DCF3405": {
+    "semantic": {
+      "cetpro-escuela-tecnica-paramonga-lima/maquinaria-pesada": 0.5598,
+      "cetpro-huancayo-junin/mantenimiento-y-operacion-de-equipo-pesado-vehicular": 0.5562,
+      "cetpro-guaman-poma-arequipa/mecanica-de-equipos-pesados": 0.4966,
+      "cetpro-escuela-tecnica-paramonga-lima/mecanica-de-mantenimiento": 0.4786,
+      "cetpro-carabayllo-lima/asistencia-en-contabilidad": 0.4576,
+      "cetpro-mariscal-caceres-tacna/asistencia-en-contabilidad": 0.4576,
+      "cetpro-mariscal-caceres-tacna/transporte-terrestre-y-operacion-de-equipos-pesados": 0.4381,
+      "cetpro-pedro-paulet-lima/asistencia-en-contabilidad": 0.4347,
+      "universidad-nacional-ciro-alegria/ingenieria-de-minas-y-maquinaria-pesada": 0.4311,
+      "capacita-t/contabilidad-de-costos": 0.4102,
+      "capacita-t/finanzas-personales-para-emprendedores-lengua-de-senas-peruana-lsp": 0.3989,
+      "chalhuahuacho/mecanica-de-produccion-industrial": 0.3981,
+      "jose-carlos-mariategui/mecanica-de-produccion-industrial": 0.3981,
+      "capacita-t/finanzas-para-emprender": 0.3935,
+      "cetpro-escuela-tecnica-paramonga-lima/electricidad-industrial": 0.3857,
+      "jose-carlos-mariategui/contabilidad": 0.3814,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.3795,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.3781,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.3739,
+      "capacita-t/finanzas-personales-para-emprendedores-quechua": 0.3651,
+      "capacita-t/excel-intermedio-quechua": 0.3644,
+      "capacita-t/excel-intermedio": 0.359,
+      "capacita-t/excel-intermedio-2": 0.359,
+      "cetpro-escuela-tecnica-paramonga-lima/electricidad-automotriz": 0.3541
+    },
+    "semanticSignature": "ce1a63938d5942347cca7c27fac0303b16080504bc180dedb98594f5fce0762c",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "ce1a63938d5942347cca7c27fac0303b16080504bc180dedb98594f5fce0762c",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Elaborar cotizaciones, negociar propuestas y realizar el seguimiento de las oportunidades comerciales hasta el cierre de la venta.",
+          "advice": "Practica armar cotizaciones con márgenes de beneficio explícitos y registra el historial de seguimiento de cada lead en una hoja de cálculo para documentar el tiempo de respuesta y la tasa de cierre."
+        },
+        {
+          "evidence": "Realizar inspecciones en campo y promover soluciones de mantenimiento y servicios de posventa.",
+          "advice": "Diseña una checklist de inspección visual para equipos en operación que identifique fallas comunes, usando esta lista para justificar la venta de repuestos críticos durante las visitas comerciales."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Deseable manejo de Microsoft Office e inglés a nivel intermedio y SAP básico.",
+          "advice": "Crea en Excel un tablero de control de cartera de clientes con fórmulas de búsqueda y filtro para simular la gestión de oportunidades, y practica diálogos básicos de negociación en inglés usando guiones técnicos de maquinaria."
+        },
+        {
+          "evidence": "Conocimientos en técnicas de ventas, maquinaria y equipos.",
+          "advice": "Estudia los componentes principales de la maquinaria pesada y prepara un mapa de decisión para recomendar repuestos específicos según el tipo de falla reportada, validando la lógica con casos hipotéticos de taller."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia en ventas de campo, prospección de clientes, negociación y cierre de ventas.",
+          "advice": "Documenta una experiencia previa de ventas o prospección detallando el proceso de contacto inicial, la gestión de objeciones y el resultado final, diferenciando claramente entre tareas supervisadas y responsabilidad comercial plena."
+        }
+      ],
+      "company": "Investiga el historial del cliente final, que es una empresa referente en la comercialización de maquinaria pesada en la Amazonía peruana. Prepara una pregunta sobre cómo se mide la satisfacción del cliente en la sucursal de Jaén para demostrar tu conocimiento de la región y del sector.",
+      "visit": "Pregunta a selección cuál es el alcance de la zona de influencia comercial en Jaén y cómo se gestiona el traslado para las visitas a campo, ya que el anuncio indica disponibilidad para residir en la ciudad y trabajar presencialmente con actividades en campo."
+    }
+  },
+  "ct-0888FEF93B84056D61373E686DCF3405": {
+    "semantic": {
+      "cetpro-pedro-paulet-lima/asistencia-en-contabilidad": 0.6399,
+      "cetpro-carabayllo-lima/asistencia-en-contabilidad": 0.6374,
+      "cetpro-mariscal-caceres-tacna/asistencia-en-contabilidad": 0.6374,
+      "jovenes-productivos/almacen-despacho-y-reposicion-de-mercaderia": 0.542,
+      "universidad-nacional-daniel-alcides-carrion/administracion": 0.5208,
+      "jose-carlos-mariategui/contabilidad": 0.4666,
+      "capacita-t/contabilidad-de-costos": 0.4628,
+      "capacita-t/contabilidad-financiera-basica": 0.4514,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.4397,
+      "capacita-t/logistica-de-un-restaurante": 0.4363,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.4344,
+      "capacita-t/finanzas-personales-para-emprendedores-lengua-de-senas-peruana-lsp": 0.4341,
+      "capacita-t/finanzas-para-emprender": 0.4289,
+      "cetpro-cesar-vallejo-ucayali/logistica-y-almacenes": 0.4208,
+      "cetpro-juana-iris-cuadros-rivera-lima/logistica-y-almacenes": 0.4208,
+      "cetpro-r-f-s-de-yugoslavia-ancash/logistica-y-almacenes": 0.4208,
+      "cetpro-virgen-de-las-mercedes-tacna/logistica-y-manualidades": 0.412,
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.4112,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.4023,
+      "capacita-t/excel-intermedio": 0.3971,
+      "capacita-t/excel-intermedio-2": 0.3971,
+      "capacita-t/excel-basico-quechua": 0.3924,
+      "capacita-t/excel-basico": 0.3909,
+      "capacita-t/excel-basico-2": 0.3909
+    },
+    "semanticSignature": "75c60609d82ac2c78deed19df9ca60279750fc7c5da8db3f1bd95a713801c7ff",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "75c60609d82ac2c78deed19df9ca60279750fc7c5da8db3f1bd95a713801c7ff",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Revisar e ingresar los comprobantes de compras",
+          "advice": "Prepara un ejemplo de cómo verificarías la documentación sustentatoria antes de registrar un comprobante en el sistema contable, explicando qué campos comparas y qué decisión de aceptación o rechazo respalda esa revisión."
+        },
+        {
+          "evidence": "Realizar el análisis de cuentas contables",
+          "advice": "Documenta un ejercicio donde compares el saldo de una cuenta con el registro de compras para identificar diferencias, explicando cómo esa comparación permite evaluar la precisión del registro y documentar hallazgos para tu jefe inmediato."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Manejo de Excel a nivel avanzado",
+          "advice": "Practica creando tablas dinámicas y filtros avanzados en una hoja de cálculo simulada con datos de compras para aprender a resumir movimientos y preparar un informe claro que demuestre tu capacidad de organización y análisis rápido."
+        },
+        {
+          "evidence": "Revisar y registrar las operaciones de caja chica",
+          "advice": "Ejecuta un ejercicio académico o voluntariado donde registres ingresos y egresos de un fondo limitado, comparando los saldos diarios para documentar cualquier desviación y asegurar que el control interno del efectivo se mantenga actualizado."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Residir en Arequipa",
+          "advice": "Si no tienes experiencia laboral directa en minería, presenta voluntariados o prácticas en áreas administrativas locales en Arequipa que evidencien tu disponibilidad inmediata y tu conocimiento del entorno logístico regional para respaldar tu postulación."
+        }
+      ],
+      "company": "Investiga el servicio de mantenimiento de plantas concentradoras y el alquiler de equipos de izaje de Dimarza SAC en el sur del Perú, para preparar una pregunta sobre cómo el asistente contable apoya la trazabilidad de estos servicios específicos en las operaciones del área.",
+      "visit": "Pregunta a selección si el puesto requiere presencialidad total en la oficina de Arequipa y confirma si la empresa cubre los gastos de traslado al inicio del servicio o si hay requisitos específicos para la disponibilidad inmediata."
+    }
+  },
+  "nv-BMPE-1118714544": {
+    "semantic": {
+      "universidad-nacional-ciro-alegria/ingenieria-de-minas-y-maquinaria-pesada": 0.5252,
+      "cetpro-escuela-tecnica-paramonga-lima/maquinaria-pesada": 0.4603,
+      "cetpro-huancayo-junin/mantenimiento-y-operacion-de-equipo-pesado-vehicular": 0.4592,
+      "cetpro-guaman-poma-arequipa/mecanica-de-equipos-pesados": 0.4245,
+      "cetpro-mariscal-caceres-tacna/transporte-terrestre-y-operacion-de-equipos-pesados": 0.3603
+    },
+    "semanticSignature": "f2562dabc20c538db0162f134e6e2734e42899dfa8ec56053c693a6b93a744e0",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "f2562dabc20c538db0162f134e6e2734e42899dfa8ec56053c693a6b93a744e0",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "MTBF, MTTR",
+          "advice": "Calcula estos indicadores en hojas de cálculo con datos simulados de mantenimiento. Esta tarea permite comparar el desempeño de equipos bajo distintos escenarios y documentar desviaciones que justifican propuestas de mejora operativa."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "MTBF, MTTR",
+          "advice": "Estudia la matemática de indicadores de confiabilidad. Ejercita el cálculo de disponibilidad mecánica usando bases de datos públicas o académicas para interpretar correctamente las métricas de rendimiento de flotas pesadas."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "historial de fallas",
+          "advice": "Gana experiencia supervisada organizando registros de averías en un taller escolar o voluntariado. Crea un tablero que compare causas recurrentes y documente el estado de resolución de cada reporte técnico."
+        },
+        {
+          "evidence": "criterios de vida útil",
+          "advice": "Realiza un ejercicio académico determinando la obsolescencia de un componente según su desgaste. Presenta una matriz de decisión que justifique el reemplazo temprano o la extensión del servicio basada en datos medibles."
+        }
+      ],
+      "company": "Investiga qué flotas de equipos pesados y trackless opera el taller central de Huachipa. Usa esta información para formular una pregunta sobre cómo se priorizan los cambios de componentes críticos en esas unidades durante la temporada de alto rendimiento.",
+      "visit": "Pregunta a selección si el puesto está vinculado a una unidad minera específica o si el trabajo en Huachipa es independiente. Solicita claridad sobre el alcance de las visitas a campo y quién coordina la logística de desplazamiento desde el taller central."
+    }
+  },
+  "nv-BMPE-1118713721": {
+    "semantic": {
+      "jose-carlos-mariategui/electronica-industrial": 0.4514,
+      "capacita-t/excel-intermedio-quechua": 0.4234,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.4174,
+      "capacita-t/excel-intermedio-aimara": 0.415,
+      "capacita-t/excel-intermedio": 0.4007,
+      "capacita-t/excel-intermedio-2": 0.4007,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.383,
+      "universidad-nacional-san-luis-gonzaga/ingenieria-de-metalurgia": 0.3804,
+      "capacita-t/excel-basico-quechua": 0.3742,
+      "carlos-cueto-fernandini/metalurgia": 0.3716,
+      "carlos-salazar-romero/metalurgia": 0.3716,
+      "cenfomin-centro-de-formacion-en-mineria/metalurgia": 0.3716,
+      "jose-carlos-mariategui-mariscal-nieto/metalurgia": 0.3716,
+      "jose-pardo/metalurgia": 0.3716,
+      "la-oroya/metalurgia": 0.3716,
+      "san-francisco/metalurgia": 0.3716,
+      "victor-raul-haya-de-la-torre-trujillo/metalurgia": 0.3716,
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.369,
+      "universidad-nacional-daniel-alcides-carrion/ingenieria-metalurgica": 0.3666,
+      "universidad-nacional-de-ingenieria/ingenieria-metalurgica": 0.3666,
+      "universidad-nacional-de-san-agustin/ingenieria-metalurgica": 0.3666,
+      "universidad-nacional-de-san-antonio-abad-del-cusco/ingenieria-metalurgica": 0.3666,
+      "universidad-nacional-de-trujillo/ingenieria-metalurgica": 0.3666,
+      "universidad-nacional-del-altiplano/ingenieria-metalurgica": 0.3666
+    },
+    "semanticSignature": "a38a23aa21efb374944d4bc34070a75eb2f843ccc733ff8a85196584c82a5dea",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "a38a23aa21efb374944d4bc34070a75eb2f843ccc733ff8a85196584c82a5dea",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Preparación de curvas de calibración",
+          "advice": "Practica con datos históricos simulados para trazar el comportamiento del equipo, verificando la linealidad antes de analizar muestras, y documenta el coeficiente de correlación para evaluar la precisión de la lectura."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "herramientas de gestión",
+          "advice": "Solicita acceso a un tablero de control académico o de voluntariado para registrar el inventario de reactivos, aprendiendo a priorizar tareas y documentar la trazabilidad del consumo para el cierre mensual."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia de al menos 1 año en preparación de muestras",
+          "advice": "Si cuentas con pasantías previas en minería o laboratorios, resume en tu currículum el volumen de muestras procesadas y las técnicas de molienda utilizadas para acreditar la velocidad y rigor en tu trabajo."
+        }
+      ],
+      "company": "Revisa la mención de operaciones en Piura, Trujillo, Nazca y Arequipa para contextualizar la escala de la empresa y prepara una pregunta sobre el flujo de muestras entre estas plantas para evaluar la coordinación logística.",
+      "visit": "Pregunta a selección si la empresa cubre el traslado desde el campamento base de Vítor hacia el lugar de alojamiento asignado y cuál es el procedimiento de ingreso al área de laboratorio para el personal nuevo."
+    }
+  },
+  "nv-BMPE-1118713215": {
+    "semantic": {
+      "jovenes-productivos/almacen-despacho-y-reposicion-de-mercaderia": 0.5504,
+      "universidad-nacional-daniel-alcides-carrion/administracion": 0.5244,
+      "cetpro-cesar-vallejo-ucayali/logistica-y-almacenes": 0.5128,
+      "cetpro-juana-iris-cuadros-rivera-lima/logistica-y-almacenes": 0.5128,
+      "cetpro-r-f-s-de-yugoslavia-ancash/logistica-y-almacenes": 0.5128,
+      "capacita-t/logistica-de-un-restaurante": 0.4436,
+      "capacita-t/logistica-360-claves-para-una-gestion-moderna-y-eficiente": 0.4363,
+      "cetpro-virgen-de-las-mercedes-tacna/logistica-y-manualidades": 0.4049
+    },
+    "semanticSignature": "a8a1b9ed46877311f32aa250bce7ccaa279fafad168bfc8f01dabe13c15874b7",
+    "generatedAt": "2026-12-30T12:13:44.232Z"
+  },
+  "nv-BMPE-1118714581": {
+    "semantic": {
+      "capacita-t/recursos-humanos-en-epocas-de-transformacion-digital": 0.4864,
+      "cetpro-san-jeronimo-apurimac/curso-de-excel-nivel-avanzado": 0.4017,
+      "capacita-t/word-y-excel-para-el-trabajo-nivel-basico": 0.3961,
+      "capacita-t/excel-intermedio-aimara": 0.3956,
+      "capacita-t/excel-basico-lengua-de-senas-peruana-lsp": 0.3835,
+      "capacita-t/excel-basico-aimara": 0.3781,
+      "capacita-t/excel-intermedio": 0.377,
+      "capacita-t/excel-intermedio-2": 0.377,
+      "capacita-t/excel-basico-quechua": 0.3745,
+      "capacita-t/excel-intermedio-lengua-de-senas-peruana-lsp": 0.3738,
+      "capacita-t/excel-basico": 0.3703,
+      "capacita-t/excel-basico-2": 0.3703,
+      "capacita-t/excel-intermedio-quechua": 0.3638
+    },
+    "semanticSignature": "4ce4b5795abfab5f30c33659b87da64e175e682a62222c2cb8a1d460ffc6c767",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "4ce4b5795abfab5f30c33659b87da64e175e682a62222c2cb8a1d460ffc6c767",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Generar de altas y bajas de personal",
+          "advice": "Explica cómo registrar la entrada o salida de un colaborador en el sistema de la empresa y en el T-REGISTRO de SUNAT. Esta acción documenta el vínculo laboral vigente y asegura que la información fiscal esté actualizada para evitar observaciones en auditorías internas."
+        },
+        {
+          "evidence": "Gestionar la documentación y procesos requeridos para auditorías",
+          "advice": "Detalla cómo ordenas y verificas los expedientes laborales previos a una revisión. Esta tarea permite comprobar el cumplimiento de la normativa vigente y respalda la decisión de aprobar o corregir procedimientos antes de presentarlos ante un cliente o entidad fiscal."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "dominio de Ms. Office Excel a nivel avanzado",
+          "advice": "Practica la creación de tablas dinámicas y fórmulas de conciliación para tabular horas o beneficios. Prepara un archivo demostrativo que resuma un cálculo de liquidación para mostrar tu capacidad de análisis de datos sin error."
+        },
+        {
+          "evidence": "Manejo en sistemas de administración de personal",
+          "advice": "Busca formación básica en lógica de sistemas de nómina o recursos humanos. Realiza ejercicios académicos de simulación de carga de datos para entender cómo fluye la información entre el módulo de personal y la contabilidad."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia previa de 01 año ocupando cargos similares",
+          "advice": "Documenta tu año de experiencia anterior listando las tareas específicas de registro de personal o trámites laborales realizadas. Si es tu primera vez, ofrece realizar una práctica supervisada o un voluntariado en un sector afín para acreditar el conocimiento operativo."
+        },
+        {
+          "evidence": "sectores de construcción, pesquera y/o minería",
+          "advice": "Identifica si tu trayectoria pasada incluye entornos industriales o de alto volumen operativo. Describe un caso donde hayas administrado personal en esos sectores, distinguiendo entre la experiencia real adquirida y las habilidades teóricas estudiadas en cursos."
+        }
+      ],
+      "company": "Investiga el posicionamiento de Explomin como parte de Major Drilling Group y su certificación Great Place To Work. Esto te permitirá formular una pregunta en la entrevista sobre cómo se integra el equipo de personal de la sede de Villa El Salvador con las estándares de su grupo global.",
+      "visit": "Consulta ante la selección el detalle del régimen de trabajo en la sede de Villa El Salvador y confirma si los buses de acercamiento cubren trayectos específicos desde tu domicilio para planificar tu logística de traslado diaria."
+    }
+  },
+  "nv-BMPE-1118714534": {
+    "semantic": {},
+    "semanticSignature": "55616a63fe1ce5ffbf579db16cc6972383e0c8406036985d764effe62c4aab79",
+    "generatedAt": "2026-12-30T12:13:44.232Z"
+  },
+  "nv-BMPE-1118713699": {
+    "semantic": {
+      "cetpro-escuela-tecnica-paramonga-lima/electricidad-industrial": 0.4119,
+      "cetpro-acolla-junin/electricidad": 0.3687,
+      "cetpro-alejandro-taboada-piura/electricidad": 0.3687,
+      "cetpro-aucayo-loreto/electricidad": 0.3687,
+      "cetpro-buenos-aires-lima/electricidad": 0.3687,
+      "cetpro-cesar-vallejo-ucayali/electricidad": 0.3687,
+      "cetpro-chimbote-ancash/electricidad": 0.3687,
+      "cetpro-inca-garcilaso-de-la-vega-huanuco/electricidad": 0.3687,
+      "cetpro-indiana-loreto/electricidad": 0.3687,
+      "cetpro-jose-antonio-encinas-franco-lima/electricidad": 0.3687,
+      "cetpro-juan-pablo-mori-del-aguila-san-martin/electricidad": 0.3687,
+      "cetpro-kotosh-huanuco/electricidad": 0.3687,
+      "cetpro-naciones-unidas-callao/electricidad": 0.3687,
+      "cetpro-nuestra-sra-de-fatima-arequipa/electricidad": 0.3687,
+      "cetpro-pedro-ronceros-calderon-ica/electricidad": 0.3687,
+      "cetpro-san-jeronimo-cusco/electricidad": 0.3687,
+      "cetpro-santa-clotilde-loreto/electricidad": 0.3687,
+      "cetpro-ventanilla-callao/electricidad": 0.3687,
+      "cetpro-victor-bustamante-gamboa-huancavelica/electricidad": 0.3687,
+      "cetpro-yurimaguas-loreto/electricidad": 0.3687,
+      "cetpro-zana-lambayeque/electricidad": 0.3687,
+      "cetpro-santa-rosa-de-lima-junin/electricidad-y-electronica": 0.2896,
+      "cetpro-escuela-tecnica-paramonga-lima/electricidad-automotriz": 0.2678
+    },
+    "semanticSignature": "8225f2959cae0efa5717f2172a3c259daaee8a3b0b837a9f6773d46d7d8203f1",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "8225f2959cae0efa5717f2172a3c259daaee8a3b0b837a9f6773d46d7d8203f1",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Atender la cartera de clientes asignada",
+          "advice": "Esta tarea consiste en mantener el contacto continuo con los clientes activos en tu zona para identificar necesidades técnicas. Sirve para asegurar la retención y detectar nuevas oportunidades de venta que alimentan los indicadores de gestión del cargo."
+        },
+        {
+          "evidence": "Identificación y registro (CRM) de oportunidades",
+          "advice": "Documentar cada posible venta en el sistema permite al equipo comercial evaluar el ciclo de vida del negocio y documentar el avance. Esta acción facilita la comparación del pipeline real contra los objetivos fijados por la gerencia."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Portafolio Automatización y equipos eléctricos",
+          "advice": "Estudia las especificaciones de los equipos que PRECISION comercializa para poder asesorar técnicamente. Realiza un ejercicio académico comparando proveedores y redacta una ficha técnica de un equipo automatizado para demostrar dominio del producto."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Ingeniería Eléctrica, Electrónica, Mecatrónica, Mecánica, Industrial",
+          "advice": "Si cumples el perfil académico, destaca tu formación técnica como base para la asesoría profesional. Documenta prácticas supervisadas en empresas que usen estos sistemas y aclara que la experiencia mínima de tres años es un requisito laboral, no sustituable por cursos."
+        }
+      ],
+      "company": "Investiga el alcance de PRECISION en Chile, Perú, Ecuador y Bolivia para entender su mercado. Prepara una pregunta sobre cómo el equipo de Lima se coordina con la gerencia comercial para alcanzar las cuotas de ventas, basada en el objetivo de crecimiento y transformación digital del aviso.",
+      "visit": "Consulta qué sede u operación específica cubres al momento de trasladarte. Pregunta también por el rango de sueldo base y cómo se cubren los viáticos o bonos, ya que el aviso no detalla la estructura salarial ni el destino exacto de los viajes dentro de la zona asignada."
+    }
+  },
+  "nv-BMPE-1118714507": {
+    "semantic": {
+      "cetpro-carabayllo-lima/asistencia-en-contabilidad": 0.4714,
+      "cetpro-mariscal-caceres-tacna/asistencia-en-contabilidad": 0.4714,
+      "cetpro-pedro-paulet-lima/asistencia-en-contabilidad": 0.4512,
+      "capacita-t/finanzas-para-emprender": 0.4127,
+      "jose-carlos-mariategui/contabilidad": 0.408,
+      "capacita-t/finanzas-personales-para-emprendedores-quechua": 0.4075,
+      "capacita-t/finanzas-personales-para-emprendedores-lengua-de-senas-peruana-lsp": 0.396,
+      "capacita-t/contabilidad-de-costos": 0.3684,
+      "capacita-t/contabilidad-financiera-basica": 0.3658,
+      "capacita-t/introduccion-y-conceptos-generales-de-finanzas": 0.3549,
+      "capacita-t/finanzas": 0.3069
+    },
+    "semanticSignature": "76720da1dca3c711357f33c0a053f5f0441502d9c4064426e127fe9622b3bc89",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "76720da1dca3c711357f33c0a053f5f0441502d9c4064426e127fe9622b3bc89",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Preparar y analizar información relacionada con obligaciones tributarias del sector minero, como regalías mineras e Impuesto Especial a la Minería",
+          "advice": "Explique cómo cuantifica las regalías mineras usando la producción declarada y el precio promedio, verificando que el cálculo coincida con la normativa y documentando cualquier discrepancia para la revisión interna."
+        },
+        {
+          "evidence": "Ejecutar y documentar controles internos tributarios, incluyendo controles SOX, identificando desviaciones y oportunidades de mejora",
+          "advice": "Detalle cómo verifica el cierre mensual de impuestos, identificando diferencias entre registros contables y declaraciones presentadas, para respaldar la decisión de corregir errores antes del envío a SUNAT."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Deseable conocimiento de SAP R/3 – módulo FI",
+          "advice": "Practique extraer reportes de cuentas contables tributarias en SAP FI usando un ejercicio simulado con datos ficticios para familiarizarse con la estructura de los módulos de contabilidad financiera."
+        },
+        {
+          "evidence": "Conocimientos de normativa tributaria peruana, NIIF y tributación minera",
+          "advice": "Estudie las reglas de IGV, detracciones y el Impuesto Especial a la Minería, resolviendo casos hipotéticos de cálculo para documentar la aplicación correcta de la normativa en transacciones comerciales."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia mínima de 3 años en posiciones similares",
+          "advice": "Si tiene menos de tres años, destaque cualquier tarea supervisada donde haya preparado declaraciones mensuales de impuestos o conciliado cuentas contables para acreditar la capacidad técnica básica."
+        },
+        {
+          "evidence": "Experiencia en gestión tributaria, declaraciones mensuales y anuales",
+          "advice": "Desarrolle un proyecto académico o voluntario donde gestione el calendario tributario de una pequeña entidad, documentando el proceso de preparación y envío de declaraciones para demostrar cumplimiento."
+        }
+      ],
+      "company": "Investigue el modelo de negocio de Minera Bateas como subsidiaria de Fortuna Mining y su enfoque en la extracción de polimetálicos, para formular una pregunta sobre cómo la unidad de Caylloma integra los informes tributarios con la producción minera.",
+      "visit": "Pregunte a selección si el traslado desde Lima a la unidad minera de Caylloma incluye transporte de ida y regreso, y si el alojamiento está disponible en todo momento durante la permanencia en la operación."
+    }
+  },
+  "nv-BMPE-1118713352": {
+    "semantic": {},
+    "semanticSignature": "3de1ed59f9ae0f344bcced36fd28111f7e4aeaba4275ecb0e474a9aed5d13c04",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "tipId": "role",
+    "questionIds": [
+      "placement",
+      "salary-missing"
+    ],
+    "trainingIds": [
+      "universidad-catolica-de-santa-maria",
+      "universidad-nacional-de-san-agustin",
+      "cetpro-dean-valdivia-arequipa"
+    ],
+    "opportunityIds": [],
+    "careerSignature": "f370c8db7f973cbb2e180176d285f824e8aba06dd0d4b416052e9b3091ff947b",
+    "analysisSignature": "3de1ed59f9ae0f344bcced36fd28111f7e4aeaba4275ecb0e474a9aed5d13c04",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Controlar de forma continua los parámetros del proceso de cianuración",
+          "advice": "En la práctica, verifica el nivel de cianuro libre y pH para ajustar dosajes y decidir si el proceso mantiene estabilidad para recuperar oro."
+        },
+        {
+          "evidence": "Registrar y completar las herramientas de gestión",
+          "advice": "Documenta cada medición y evento del turno para trazar tendencias de rendimiento y servir como base para auditorías operativas."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Aplicar conocimientos operativos del área de cianuración",
+          "advice": "Estudia la química básica de la lixiviación con cianuro y practica simulaciones de balances de proceso para entender cómo interactúan las variables de planta."
+        },
+        {
+          "evidence": "usar sus EPPs",
+          "advice": "Realiza un ejercicio de análisis de riesgos donde identifiques los EPPs específicos para cada tarea y justifique por qué cada pieza previene una lesión concreta."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia de al menos 3 meses en puestos similares",
+          "advice": "Busca pasantías supervisadas en plantas metalúrgicas o realiza voluntariado en organizaciones ambientales donde registres operaciones y documentes procedimientos estandarizados."
+        },
+        {
+          "evidence": "régimen minero (20x10)",
+          "advice": "Crea un cronograma de turnos simulados para familiarizarte con la logística de 20 días y 10, y documenta cómo gestionarías tu descanso y preparación física."
+        }
+      ],
+      "company": "Investiga el grupo Corporativo Lomas y sus plantas en Piura, Trujillo, Nazca y Arequipa para preparar una pregunta sobre cómo se coordinan las operaciones entre sedes al manejar el mismo proceso de cianuración.",
+      "visit": "Pregunta a selección por qué se elige el canal de comunicación específico entre el radio, el teléfono o el correo para coordinar el turno según la situación, y cuál es la ruta de atención ante fallas de comunicación."
+    }
+  },
+  "nv-BMPE-1118713312": {
+    "semantic": {
+      "capacita-t/recursos-humanos-en-epocas-de-transformacion-digital": 0.4663,
+      "universidad-nacional-ciro-alegria/ingenieria-de-minas-y-maquinaria-pesada": 0.454,
+      "pontificia-universidad-catolica-del-peru/ingenieria-de-minas": 0.4445,
+      "universidad-catolica-de-santa-maria/ingenieria-de-minas": 0.4445,
+      "universidad-catolica-de-trujillo-benedicto-xvi/ingenieria-de-minas": 0.4445,
+      "universidad-continental/ingenieria-de-minas": 0.4445,
+      "universidad-nacional-daniel-alcides-carrion/ingenieria-de-minas": 0.4445,
+      "universidad-nacional-de-huancavelica/ingenieria-de-minas": 0.4445,
+      "universidad-nacional-de-ingenieria/ingenieria-de-minas": 0.4445,
+      "universidad-nacional-de-moquegua/ingenieria-de-minas": 0.4445,
+      "universidad-nacional-de-piura/ingenieria-de-minas": 0.4445,
+      "universidad-nacional-de-san-agustin/ingenieria-de-minas": 0.4445,
+      "universidad-nacional-de-san-antonio-abad-del-cusco/ingenieria-de-minas": 0.4445,
+      "universidad-nacional-de-san-cristobal-de-huamanga/ingenieria-de-minas": 0.4445,
+      "universidad-nacional-de-trujillo/ingenieria-de-minas": 0.4445,
+      "universidad-nacional-del-altiplano/ingenieria-de-minas": 0.4445,
+      "universidad-nacional-del-centro-del-peru/ingenieria-de-minas": 0.4445,
+      "universidad-nacional-jorge-basadre-grohmann/ingenieria-de-minas": 0.4445,
+      "universidad-nacional-mayor-de-san-marcos/ingenieria-de-minas": 0.4445,
+      "universidad-nacional-micaela-bastidas-de-apurimac/ingenieria-de-minas": 0.4445,
+      "universidad-nacional-san-luis-gonzaga/ingenieria-de-minas": 0.4445,
+      "universidad-nacional-santiago-antunez-de-mayolo/ingenieria-de-minas": 0.4445,
+      "universidad-privada-del-norte/ingenieria-de-minas": 0.4445,
+      "capacita-t/excel-intermedio-quechua": 0.3531
+    },
+    "semanticSignature": "0fdf8961856b2dd6e005ff60d8b68b49daef0a6689e36fd94de3d695ba4a1575",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "0fdf8961856b2dd6e005ff60d8b68b49daef0a6689e36fd94de3d695ba4a1575",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Elaborar, revisar y sustentar valorizaciones",
+          "advice": "Prepara un ejemplo de validación de horas y costos, explicando qué registros validas y qué decisión de pago respalda esa revisión."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Manejo de Excel a nivel intermedio o avanzado",
+          "advice": "Crea tablas dinámicas para modelar costos de personal y practica fórmulas de conciliación de horas extras en ejercicios académicos."
+        }
+      ],
+      "experience": [],
+      "company": "Revisa el enfoque de ManpowerGroup en servicios tercerizados para minas en Arequipa. Investiga sus compromisos de inclusión e inserción laboral para formular una pregunta sobre su política de desarrollo de talento.",
+      "visit": "Consulta a selección el régimen de traslado hacia las operaciones mineras asignadas en Arequipa, aclarando quién asume los costos de movilización para el puesto."
+    }
+  },
+  "nv-BMPE-1118714253": {
+    "semantic": {
+      "capacita-t/contabilidad-de-costos": 0.4882,
+      "capacita-t/gestion-y-analisis-de-datos": 0.48,
+      "cetpro-pedro-paulet-lima/asistencia-en-contabilidad": 0.4673,
+      "cetpro-carabayllo-lima/asistencia-en-contabilidad": 0.4591,
+      "cetpro-mariscal-caceres-tacna/asistencia-en-contabilidad": 0.4591,
+      "capacita-t/finanzas-para-emprender": 0.4584,
+      "capacita-t/finanzas-personales-para-emprendedores-lengua-de-senas-peruana-lsp": 0.4487,
+      "capacita-t/analisis-de-datos-con-power-bi": 0.4368,
+      "capacita-t/finanzas-personales-para-emprendedores-quechua": 0.4299,
+      "capacita-t/introduccion-y-conceptos-generales-de-finanzas": 0.4212,
+      "capacita-t/contabilidad-financiera-basica": 0.4093,
+      "capacita-t/introduccion-al-power-bi": 0.3962,
+      "jose-carlos-mariategui/contabilidad": 0.3933,
+      "capacita-t/finanzas": 0.3264
+    },
+    "semanticSignature": "8be105d826aa8cb70cd714beae2346ead98f2a0223d551538d71874e3d0aec26",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "8be105d826aa8cb70cd714beae2346ead98f2a0223d551538d71874e3d0aec26",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "seguimiento mensual de la ejecución presupuestal",
+          "advice": "Practicar el análisis de desviaciones entre presupuesto real y forecast permite comparar variaciones financieras y documentar la causa de cada diferencia. El resultado técnico es un informe que respalda decisiones de ajuste operativo."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "dashboards en Power BI",
+          "advice": "Construye un reporte simulado con datos ficticios en Power BI para visualizar costos unitarios. El entregable es una vista interactiva que muestra tendencias mensuales y permite comparar escenarios financieros."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "análisis de variaciones de OPEX y CAPEX",
+          "advice": "Realiza un ejercicio de simulación donde compares el costo proyectado contra el histórico de un minero hipotético. El resultado es un análisis que identifica puntos de desviación y propone ajustes en el plan de inversión."
+        }
+      ],
+      "company": "Investiga cómo Minera Bateas se estructura como subsidiaria de Fortuna Mining Corp. y su foco en minerales polimetálicos. Prepara una pregunta sobre cómo la Dirección de Administración y Finanzas coordina los lineamientos corporativos con la ejecución local en Lima.",
+      "visit": "Pregunta a selección sobre la logística de las visitas periódicas a la unidad minera, indicando si se cubren viáticos y qué documentos se requieren para el traslado desde la oficina de Lima."
+    }
+  },
+  "nv-BMPE-1118713244": {
+    "semantic": {},
+    "semanticSignature": "d20e364841067e581147ca0c31db90eff0b7a56673a60f84221d6c11d37297c6",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "d20e364841067e581147ca0c31db90eff0b7a56673a60f84221d6c11d37297c6",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Evaluar y monitorizar el estado de salud",
+          "advice": "Documenta una lista de verificación de signos vitales para triaje de trabajadores en campo. Este ejercicio permite establecer parámetros de alerta que respaldan decisiones clínicas inmediatas y facilita el registro de hallazgos críticos para el seguimiento médico."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Brindar atención de enfermería primaria y de emergencia",
+          "advice": "Practica protocolos de estabilización básica en simulacros de trauma o paro cardiorrespiratorio. Esto te permitirá ejecutar maniobras correctivas ante urgencias médicas sin supervisión directa, garantizando la respuesta oportuna en zonas aisladas."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia comprobable en enfermería asistencial",
+          "advice": "Solicita certificados de práctica o trabajo en servicios de urgencia de hospitales regionales. Estos documentos acreditan tu capacidad de manejo de pacientes críticos y confirman que posees el historial clínico necesario para asumir responsabilidad asistencial plena."
+        }
+      ],
+      "company": "Investiga la historia de operaciones de U.M Paraíso en la región de Camaná. Busca información sobre sus proyectos activos y su modelo de gestión sanitaria para preparar preguntas sobre su protocolo de atención en campo y la estructura de su equipo médico local.",
+      "visit": "Pregunta a selección cómo está organizado el sistema de rotación de personal médico en el campamento y qué mecanismos de coordinación existen con la sede central para emergencias complejas."
+    }
+  },
+  "nv-BMPE-1118714209": {
+    "semantic": {},
+    "semanticSignature": "9078fcd54a3789d551438b2def886457d7da68dcfd6d31e1754d899f2711e7b5",
+    "generatedAt": "2026-12-30T12:13:44.232Z",
+    "analysisSignature": "9078fcd54a3789d551438b2def886457d7da68dcfd6d31e1754d899f2711e7b5",
+    "analysis": {
+      "role": [
+        {
+          "evidence": "Realizar inspecciones en campo para identificar riesgos y vulnerabilidades",
+          "advice": "Explica cómo registras hallazgos de seguridad en campo para documentar vulnerabilidades y respaldar la toma de decisiones correctivas ante la gerencia."
+        },
+        {
+          "evidence": "Supervisar al personal de seguridad patrimonial en puestos de control, accesos y rondas de vigilancia",
+          "advice": "Describe una experiencia supervisando agentes en accesos para mostrar cómo verificas el cumplimiento de protocolos y mantienes el control operativo de la unidad."
+        }
+      ],
+      "skills": [
+        {
+          "evidence": "Conocimiento en gestión de riesgos, control de accesos",
+          "advice": "Estudia marcos de gestión de riesgos básicos y practica diseñando checklists de control de accesos para un simulacro académico de planta industrial."
+        }
+      ],
+      "experience": [
+        {
+          "evidence": "Experiencia mínima de 3 a 5 años en seguridad patrimonial",
+          "advice": "Documenta tus años previos en seguridad de minería o industria con certificados laborales y describe tu rol específico en la supervisión de equipos operativos."
+        },
+        {
+          "evidence": "Experiencia liderando personal de seguridad (agentes o supervisores)",
+          "advice": "Si tienes menos años de experiencia oficial, destaca prácticas supervisadas o proyectos académicos donde hayas coordinado equipos para evidenciar liderazgo operativo inicial."
+        }
+      ],
+      "company": "Investiga el enfoque inclusivo de Veta Dorada mencionado en el anuncio para preparar una pregunta sobre cómo el equipo de seguridad integra la diversidad en sus operaciones diarias.",
+      "visit": "Pregunta a selección por el régimen de trabajo en mina específico y quién cubre el traslado hacia la ubicación de Chala, Arequipa."
+    }
+  },
+  "nv-BMPE-1118344815": {
+    "semantic": {},
+    "semanticSignature": "ebd6914ae82f9b08f5720991f24ca0107789e5b641330bb3714865ae8a1da74a",
+    "generatedAt": "2026-12-30T12:13:44.232Z"
+  },
+  "nv-BMPE-1118714530": {
+    "semantic": {
+      "universidad-nacional-de-san-antonio-abad-del-cusco/ingenieria-geologica": 0.6171,
+      "universidad-nacional-mayor-de-san-marcos/ingenieria-geologica": 0.6094,
+      "universidad-nacional-jorge-basadre-grohmann/ingenieria-de-geologia-geotecnia": 0.503
+    },
+    "semanticSignature": "a6a347386973fa8bd54e3cf84b221ff46c1a661d7bdab597d0b4b7043347bcf1",
+    "generatedAt": "2026-12-30T12:13:44.232Z"
+  },
+  "nv-BMPE-1118714512": {
+    "semantic": {
+      "universidad-nacional-de-san-antonio-abad-del-cusco/ingenieria-geologica": 0.628,
+      "universidad-nacional-mayor-de-san-marcos/ingenieria-geologica": 0.6104,
+      "universidad-nacional-jorge-basadre-grohmann/ingenieria-de-geologia-geotecnia": 0.5102
+    },
+    "semanticSignature": "810aeb5317e983d2c2f7fd15e2545e9f5458a0462d1cb37ad47e90a6ce1d0ec9",
+    "generatedAt": "2026-12-30T12:13:44.232Z"
+  },
+  "nv-BMPE-1118714502": {
+    "semantic": {
+      "universidad-nacional-mayor-de-san-marcos/ingenieria-geologica": 0.6139,
+      "universidad-nacional-de-san-antonio-abad-del-cusco/ingenieria-geologica": 0.61,
+      "universidad-nacional-jorge-basadre-grohmann/ingenieria-de-geologia-geotecnia": 0.5002,
+      "jose-carlos-mariategui/electronica-industrial": 0.4051
+    },
+    "semanticSignature": "b3eb8c0ffcf6e4727ee40c0be6b3ef29416b5227248f16e391898e85fbc81779",
+    "generatedAt": "2026-12-30T12:13:44.232Z"
+  },
+  "nv-BMPE-1118714500": {
+    "semantic": {
+      "universidad-nacional-ciro-alegria/ingenieria-de-minas-y-maquinaria-pesada": 0.5246,
+      "cetpro-huancayo-junin/mantenimiento-y-operacion-de-equipo-pesado-vehicular": 0.5056,
+      "cetpro-escuela-tecnica-paramonga-lima/maquinaria-pesada": 0.4757,
+      "cetpro-guaman-poma-arequipa/mecanica-de-equipos-pesados": 0.4723,
+      "cetpro-mariscal-caceres-tacna/transporte-terrestre-y-operacion-de-equipos-pesados": 0.4236
+    },
+    "semanticSignature": "0de6254cfe3a25437a07c720a3e1be129f4c847df4320590e95db92a668e5aaa",
+    "generatedAt": "2026-12-30T12:13:44.232Z"
+  },
+  "nv-BMPE-1118714392": {
+    "semantic": {
+      "cetpro-huancayo-junin/mantenimiento-y-operacion-de-equipo-pesado-vehicular": 0.5126,
+      "universidad-nacional-ciro-alegria/ingenieria-de-minas-y-maquinaria-pesada": 0.4757,
+      "cetpro-mariscal-caceres-tacna/transporte-terrestre-y-operacion-de-equipos-pesados": 0.4591,
+      "cetpro-escuela-tecnica-paramonga-lima/maquinaria-pesada": 0.4485,
+      "cetpro-guaman-poma-arequipa/mecanica-de-equipos-pesados": 0.4036
+    },
+    "semanticSignature": "31f8fd9f7d33ec9bdbaf2a6e8bb952dae0ffa02c9a9b23a0a1694974d6d4fab7",
+    "generatedAt": "2026-12-30T12:13:44.232Z"
   }
 }
